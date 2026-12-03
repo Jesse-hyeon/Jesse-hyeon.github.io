@@ -415,8 +415,128 @@ const english = {
       ]
     },
     "sk-hynix-phase-2": {
-      title: "SK hynix 2nd PoC (Impactive AI Intern)",
-      summary: "A second industrial AI PoC completed during the Impactive AI internship",
+      "title": "SK hynix Phase 2 PoC (Impactive AI Internship)",
+      "summary": "Causal structure analysis that explains, quarter by quarter, what pushed DRAM prices up or down",
+      "detailRole": "Causal analysis · Visualization",
+      "skills": [
+        "LPCMCI",
+        "Tigramite",
+        "Python"
+      ],
+      "domain": "Semiconductors · DRAM prices",
+      "source": {
+        "label": "Client",
+        "title": "SK hynix",
+        "venue": "Impactive AI data science team · run in parallel with forecasting model work"
+      },
+      "hero": {
+        "src": "./assets/projects/sk-hynix-phase-2/inventory-impact.webp",
+        "width": 2000,
+        "height": 1898,
+        "alt": "Chart overlaying quarterly DRAM price change (black line) with the inventory Impact Score (orange bars) from 2015 to 2025, annotated at 2021 Q1 and 2022 Q4–2023 Q2, above a table of market events compiled by practitioners.",
+        "caption": "Inventory Impact Score against actual price change. The table below lists market events compiled by practitioners, highlighting where the model's reading matches."
+      },
+      "sections": [
+        {
+          "title": "Brief",
+          "heading": "Brief: a forecast that explains why",
+          "blocks": [
+            {
+              "p": "Phase 2 aimed for a DRAM price outlook on par with external market research. Alongside numeric targets, **market reasoning was a hard requirement**."
+            },
+            {
+              "list": [
+                "**One quarter ahead:** 95% direction accuracy, 4% error",
+                "**Two quarters ahead:** 75% direction accuracy, 10% error",
+                "**Qualitative bar:** market reasoning practitioners can use as is"
+              ]
+            },
+            {
+              "p": "The team ran forecasting work (separate trend, direction and turning-point models) in parallel with causal structure analysis. I owned the **causal structure track**, from method design through visualization to validation with practitioners."
+            }
+          ]
+        },
+        {
+          "title": "Model setup",
+          "heading": "Model setup: allowing for causes we cannot see",
+          "blocks": [
+            {
+              "list": [
+                "**Chose LPCMCI:** not every cause of DRAM prices is observed, so I used LPCMCI, which allows hidden common causes and relaxes the causal sufficiency assumption.",
+                "**pc_alpha = 0.1:** set too low, the conditioning variables that block spurious links drop out first and false positives rise; I confirmed this by comparing edge counts.",
+                "**20-quarter sliding window:** five years covers the roughly four-year price cycle and the minimum sample size, so the causal structure can be tracked as it shifts.",
+                "**Stricter significance:** instead of relying on the MCI p-value alone, I kept only links that also survived the PC step as parent candidates, filtering out links created by a common cause."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Impact Score",
+          "heading": "Impact Score: reading the push, not just the sign",
+          "blocks": [
+            {
+              "p": "A causal coefficient alone could only say that supply and price move in opposite directions. It could not say whether supply actually **pushed prices up or down** in a given quarter."
+            },
+            {
+              "quote": "Impact Score = causal strength × Z(change in the cause at t − lag)"
+            },
+            {
+              "list": [
+                "Borrowed historical decomposition from the SVAR literature, but decomposed only along the structure LPCMCI had validated.",
+                "Standardized **within each window** rather than over the full period, so the factor that mattered most at a turning point stands out.",
+                "Summed upward and downward pushes **separately**, so opposing factors no longer cancel into a single direction."
+              ]
+            },
+            {
+              "p": "In the 2018 Q1–2022 Q4 window, for example, inventory had a causal strength of −0.661 and a three-quarter-lagged change of +1.03σ, giving an Impact Score of −0.674: **rising inventory pulled prices down**."
+            }
+          ]
+        },
+        {
+          "title": "Validation",
+          "heading": "Validation: about 70% quarterly agreement with practitioners",
+          "blocks": [
+            {
+              "p": "I compared the per-category Impact Scores with practitioners' quarterly answers on whether demand, inventory or macro factors moved prices. In about **70% of quarters with a signal, the direction of the push matched their judgment**, and in the 2022 Q3–2023 Q1 slump both inventory and macro factors registered as pulling prices down."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/expert-agreement.webp",
+                  "width": 2048,
+                  "height": 1661,
+                  "alt": "Table of quarterly ASP change, the practitioners' answer and Impact Scores for demand, supply, inventory and macro from 2020 Q1 to 2024 Q1, with cells whose direction matched highlighted in brown.",
+                  "caption": "Practitioners' answers against per-category Impact Scores; brown cells are matches."
+                }
+              ]
+            },
+            {
+              "p": "Split into demand and supply, demand held steady while supply changes drove the swings: a **supply-driven** market."
+            }
+          ]
+        },
+        {
+          "title": "Regime shifts and next steps",
+          "heading": "Detecting regime shifts, and what comes next",
+          "blocks": [
+            {
+              "p": "I measured how much the causal structure changed by computing the **Jaccard similarity** of the edge sets into DRAM price between windows. Similarity fell close to zero when the market turned from rising to falling, and the continuing change after 2024 pointed to new drivers, such as AI demand, that the existing variables did not capture."
+            },
+            {
+              "list": [
+                "**Limit:** the Impact Score shows the direction and size of influence, not an effect size such as how many percent prices fall when A rises 1%.",
+                "**Next:** regress on the parents confirmed by the causal graph to get quantitative contributions, and connect them to the forecasting model.",
+                "**Data diagnosis:** lag correlation, noise normality and linearity tests showed strong nonlinearity, so nonlinear tests such as GPDC and CMIknn are the next candidates."
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "sk-hynix-phase-1"
+        }
+      ]
     },
     "impactive-ai": {
       title: "Impactive-ai Causal Analysis Solution Planning and Development",

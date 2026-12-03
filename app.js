@@ -285,6 +285,7 @@ function articleSection(block, number, numbered) {
   return node;
 }
 let tocObserver = null;
+let tocLocked = false;
 function showDetail() {
   tocObserver?.disconnect();
   figureCount = 0;
@@ -380,6 +381,22 @@ function showDetail() {
   for (const item of tocItems) {
     const row = element("li");
     const anchor = link("", item.label, "#" + item.id);
+    anchor.addEventListener("click", event => {
+      const target = document.getElementById(item.id);
+      if (!target) return;
+      event.preventDefault();
+      const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      tocLocked = true;
+      const unlock = () => { tocLocked = false; };
+      window.addEventListener("scrollend", unlock, { once: true });
+      setTimeout(unlock, 1200);
+      target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      history.replaceState(null, "", location.pathname + location.search + "#" + item.id);
+      for (const [id, other] of tocLinks) {
+        if (id === item.id) other.setAttribute("aria-current", "true");
+        else other.removeAttribute("aria-current");
+      }
+    });
     tocLinks.set(item.id, anchor);
     row.append(anchor);
     list.append(row);
@@ -420,7 +437,7 @@ function showDetail() {
         if (item.isIntersecting) visible.add(item.target.id); else visible.delete(item.target.id);
       }
       const current = tocItems.find(item => visible.has(item.id));
-      if (!current) return;
+      if (!current || tocLocked) return;
       for (const [id, anchor] of tocLinks) {
         if (id === current.id) anchor.setAttribute("aria-current", "true");
         else anchor.removeAttribute("aria-current");

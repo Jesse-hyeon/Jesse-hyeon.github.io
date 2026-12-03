@@ -36,6 +36,11 @@ const english = {
     relatedAchievements: "Related Achievements",
     parentActivity: "Parent activity",
     overview: "Overview",
+    contents: "Contents",
+    metaPeriod: "Period",
+    metaRole: "Role",
+    metaMethods: "Methods",
+    metaDomain: "Domain",
     period: "Duration",
     skills: "Key skills",
     domain: "Domain",
@@ -108,79 +113,183 @@ const english = {
       ],
     },
     "causal-discovery": {
-      title: "Korean Association of Data Science (KADS) Best Paper Award",
-      summary: "Best Paper Award for a framework that turns time-series causal discovery results into interpretable price-driver signals",
-      projectTitle: "Causal Discovery Research",
-      projectSummary: "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
-      detailRole: "First author · End-to-end research",
-      skills: ["LPCMCI", "Tigramite", "Python"],
-      domain: "Commodity prices · Time series",
-      sections: [
-        { title: "Problem", text: "The conditional independence test statistic (val) produced by PCMCI-family causal discovery shows how clearly two variables are linked, but not how much a driver actually moved at a given point in time or in which direction. That makes it hard to answer practical questions such as why prices rose this month." },
-        {
-          title: "Approach",
-          items: [
-            "Ran LPCMCI, which accounts for latent confounders, over 36-month sliding windows to capture causal structure that shifts over time",
-            "Designed a dynamic driver contribution score: each lagged edge's val multiplied by the driver's within-window standardized value at that lag",
-            "Aggregated the scores into demand, supply, inventory, and macro groups to decompose monthly price movements",
-          ],
-          figures: [
-            { src: "./assets/papers/kads2026/framework.webp", width: 1182, height: 616, alt: "Four-step framework diagram: input data definition, sliding-window LPCMCI causal estimation, extraction of edges into the target variable, and dynamic driver contribution scoring", caption: "Overall framework (Figure 1 of the paper, Korean labels)" },
-          ],
-        },
-        {
-          title: "Results",
-          text: "Compared three scoring methods against the actual month-over-month change in copper prices. The proposed dynamic driver contribution score was the most consistent on all three measures.",
-          chart: {
-            title: "Agreement with price movements by scoring method",
-            groupLabel: "Measure",
-            max: 1,
-            series: [
-              { label: "val only" },
-              { label: "val × raw driver value" },
-              { label: "Dynamic driver contribution (proposed)", emphasis: true },
-            ],
-            groups: [
-              { label: "Pearson correlation", values: [0.16, 0.46, 0.75] },
-              { label: "Spearman correlation", values: [0.20, 0.43, 0.68] },
-              { label: "Directional agreement", values: [0.62, 0.62, 0.75] },
-            ],
-          },
-          figures: [
-            { src: "./assets/papers/kads2026/val-only.webp", width: 597, height: 396, alt: "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.", caption: "Before: val-only score vs. copper price change (Figure 3, Korean labels)" },
-            { src: "./assets/papers/kads2026/dynamic-contribution.webp", width: 597, height: 396, alt: "Time series from 2019 to 2025 overlaying the dynamic driver contribution score and copper price change; the lines move together in most periods, with stacked demand, supply, inventory and macro contributions below.", caption: "After: dynamic driver contribution and group breakdown (Figure 5, Korean labels)" },
-          ],
-        },
-        {
-          title: "Driver groups",
-          text: "Aggregated by group, inventory and demand appeared most often in explaining price movements. Directional agreement stayed within 64–66% for all four groups, so no single group carried the result.",
-          chart: {
-            type: "bars",
-            title: "How often each driver group appeared",
-            groupLabel: "Driver group",
-            detailLabel: "Directional agreement",
-            max: 100,
-            format: "percent",
-            series: [{ label: "Appearance frequency" }],
-            groups: [
-              { label: "Inventory", values: [76.5], detail: "64.5% direction match" },
-              { label: "Demand", values: [75.3], detail: "65.6% direction match" },
-              { label: "Macro", values: [65.4], detail: "66.0% direction match" },
-              { label: "Supply", values: [44.4], detail: "63.9% direction match" },
-            ],
-          },
-        },
-        {
-          title: "Data & tools",
-          items: [
-            "13 monthly time series including LME copper spot price, Jan 2016–Aug 2025 (116 months)",
-            "Python, Tigramite (LPCMCI, ParCorr)",
-          ],
-        },
+      "title": "Korean Association of Data Science (KADS) Best Paper Award",
+      "subtitle": "An LPCMCI-Based Dynamic Driver Contribution Score",
+      "summary": "",
+      "projectTitle": "Causal Discovery Research",
+      "projectSummary": "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
+      "detailRole": "First author · End-to-end",
+      "skills": [
+        "LPCMCI",
+        "Tigramite"
       ],
-      links: [
-        { label: "Read the paper (PDF, Korean)", url: "./assets/papers/KADS2026_LPCMCI_Dynamic_Driver_Contribution.pdf" },
+      "domain": "Commodity time series",
+      "overviewTitle": "Overview & framework",
+      "hero": {
+        "src": "./assets/papers/kads2026/framework.webp",
+        "width": 1182,
+        "height": 616,
+        "alt": "Four-step framework diagram: input data definition, sliding-window LPCMCI causal estimation, extraction of edges into the target variable, and dynamic driver contribution scoring",
+        "caption": "Full pipeline: LPCMCI causal graph estimation over 36-month sliding windows and dynamic driver contribution scoring (Korean labels)."
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: why the existing statistic falls short",
+          "blocks": [
+            {
+              "p": "The conditional independence test statistic (`val`) produced by PCMCI-family causal discovery measures how clearly two variables are linked, but not how much a driver actually moved at a given point in time, or in which direction."
+            },
+            {
+              "p": "So even with a causal graph in hand, it could not directly answer the question practitioners ask most: **“Why did copper prices rise this month?”**"
+            }
+          ]
+        },
+        {
+          "title": "Method",
+          "heading": "Method: the dynamic driver contribution score",
+          "blocks": [
+            {
+              "p": "I designed an interpretable contribution measure that combines the strength of the causal structure with how much each driver actually moved at its lag."
+            },
+            {
+              "list": [
+                "Ran **LPCMCI**, which accounts for latent confounders, over 36-month sliding windows to estimate causal structure that shifts over time.",
+                "Multiplied each lagged edge's `val` by the driver's within-window standardized value at that lag to get the dynamic driver contribution score.",
+                "Aggregated the scores into demand, supply, inventory, and macro groups to decompose what drove each month's price move."
+              ]
+            },
+            {
+              "p": "Data: 13 monthly time series including the LME copper spot price, Jan 2016–Aug 2025 (116 months)."
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "heading": "Results: agreement with actual price moves",
+          "blocks": [
+            {
+              "p": "Compared against the actual month-over-month change in copper prices, the proposed score reached a Pearson correlation of ==0.75== and was the most consistent of the three scoring methods on every measure."
+            },
+            {
+              "chart": {
+                "title": "Agreement with price moves by scoring method",
+                "tag": "Copper Monthly Δ",
+                "rowLabel": "Scoring method",
+                "valueLabel": "Value",
+                "max": 1,
+                "series": [
+                  {
+                    "label": "val only"
+                  },
+                  {
+                    "label": "val × raw driver value"
+                  },
+                  {
+                    "label": "Dynamic contribution (proposed)",
+                    "emphasis": true
+                  }
+                ],
+                "groups": [
+                  {
+                    "label": "Pearson r",
+                    "values": [
+                      0.16,
+                      0.46,
+                      0.75
+                    ]
+                  },
+                  {
+                    "label": "Spearman ρ",
+                    "values": [
+                      0.2,
+                      0.43,
+                      0.68
+                    ]
+                  },
+                  {
+                    "label": "Directional agreement",
+                    "values": [
+                      0.62,
+                      0.62,
+                      0.75
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/papers/kads2026/val-only.webp",
+                  "width": 597,
+                  "height": 396,
+                  "alt": "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.",
+                  "caption": "Before: val-only score vs. copper price change. The lines often diverge (Korean labels)."
+                },
+                {
+                  "src": "./assets/papers/kads2026/dynamic-contribution.webp",
+                  "width": 597,
+                  "height": 396,
+                  "alt": "Time series from 2019 to 2025 overlaying the dynamic driver contribution score and copper price change; the lines move together in most periods, with stacked group contributions below.",
+                  "caption": "After: dynamic driver contribution and its group breakdown, moving with the price (Korean labels)."
+                }
+              ]
+            },
+            {
+              "p": "By group, inventory and demand appeared most often in explaining price moves. Directional agreement stayed within 64–66% for all four groups, so no single group carried the result."
+            },
+            {
+              "chart": {
+                "type": "bars",
+                "title": "How often each driver group appeared",
+                "tag": "Appearance rate",
+                "rowLabel": "Driver group",
+                "valueLabel": "Appearance",
+                "detailLabel": "Directional agreement",
+                "max": 100,
+                "format": "percent",
+                "groups": [
+                  {
+                    "label": "Inventory",
+                    "values": [
+                      76.5
+                    ],
+                    "detail": "64.5% direction"
+                  },
+                  {
+                    "label": "Demand",
+                    "values": [
+                      75.3
+                    ],
+                    "detail": "65.6% direction"
+                  },
+                  {
+                    "label": "Macro",
+                    "values": [
+                      65.4
+                    ],
+                    "detail": "66.0% direction"
+                  },
+                  {
+                    "label": "Supply",
+                    "values": [
+                      44.4
+                    ],
+                    "detail": "63.9% direction"
+                  }
+                ]
+              }
+            }
+          ]
+        }
       ],
+      "links": [
+        {
+          "label": "Read the paper (PDF, Korean)",
+          "url": "./assets/papers/KADS2026_LPCMCI_Dynamic_Driver_Contribution.pdf"
+        }
+      ]
     },
     "sk-hynix-phase-2": {
       title: "SK hynix 2nd PoC (Impactive AI Intern)",

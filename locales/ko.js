@@ -36,6 +36,11 @@ const korean = {
     "relatedAchievements": "관련 성과",
     "parentActivity": "상위 활동",
     "overview": "개요",
+    "contents": "Contents",
+    "metaPeriod": "Period",
+    "metaRole": "Role",
+    "metaMethods": "Methods",
+    "metaDomain": "Domain",
     "period": "진행 기간",
     "skills": "핵심 기술",
     "domain": "도메인",
@@ -109,77 +114,181 @@ const korean = {
     },
     "causal-discovery": {
       "title": "한국데이터사이언스학회 우수논문상",
+      "subtitle": "LPCMCI 기반 동적 요인 기여 점수 연구",
       "summary": "",
       "projectTitle": "인과발견 연구",
       "projectSummary": "LPCMCI 기반 동적 요인 기여 프레임워크로 구리 가격 변동 요인 해석",
-      "detailRole": "제1저자 · 연구 전 과정 수행",
-      "skills": ["LPCMCI", "Tigramite", "Python"],
-      "domain": "원자재 가격 · 시계열",
+      "detailRole": "제1저자 · 전 과정",
+      "skills": [
+        "LPCMCI",
+        "Tigramite"
+      ],
+      "domain": "원자재 시계열",
+      "overviewTitle": "개요 및 프레임워크",
+      "hero": {
+        "src": "./assets/papers/kads2026/framework.webp",
+        "width": 1182,
+        "height": 616,
+        "alt": "입력 데이터 정의, 슬라이딩 윈도우 기반 LPCMCI 인과 추정, 대상 변수로 유입되는 간선 추출, 동적 요인 기여 점수 산출로 이어지는 4단계 프레임워크 도식",
+        "caption": "36개월 슬라이딩 윈도우 LPCMCI 인과 그래프 추정 및 동적 요인 기여 점수 산출 전체 구조."
+      },
       "sections": [
-        { "title": "문제", "text": "PCMCI 계열 인과발견이 산출하는 조건부 독립성 검정 통계값(val)은 변수 간 관계가 얼마나 뚜렷한지를 보여줄 뿐, 특정 시점에 원인 변수가 실제로 어느 방향으로 얼마나 변했는지는 반영하지 못합니다. 그래서 '이번 달 가격이 왜 올랐는가' 같은 실무 질문에 바로 답하기 어렵습니다." },
         {
-          "title": "접근",
-          "items": [
-            "잠재 교란을 고려하는 LPCMCI를 36개월 슬라이딩 윈도우로 반복 적용해 시기별로 달라지는 인과구조를 추정",
-            "각 지연 간선의 val에 해당 시차 원인 변수의 윈도우 내 표준화 값을 곱한 '동적 요인 기여 점수'를 설계",
-            "점수를 수요·공급·재고·거시 4개 요인군으로 집계해 월별 가격 변동 요인을 분해"
-          ],
-          "figures": [
-            { "src": "./assets/papers/kads2026/framework.webp", "width": 1182, "height": 616, "alt": "입력 데이터 정의, 슬라이딩 윈도우 기반 LPCMCI 인과 추정, 대상 변수로 유입되는 간선 추출, 동적 요인 기여 점수 산출로 이어지는 4단계 프레임워크 도식", "caption": "제안 프레임워크 전체 구조 (논문 그림 1)" }
+          "title": "문제 정의",
+          "heading": "문제 정의: 왜 기존 통계량만으로는 부족한가",
+          "blocks": [
+            {
+              "p": "PCMCI 계열 인과발견 알고리즘이 산출하는 조건부 독립성 검정 통계값(`val`)은 두 변수 간 관계가 얼마나 뚜렷한지를 측정할 뿐, 특정 시점에 원인 변수가 실제로 어느 방향으로 얼마나 변했는지는 반영하지 못합니다."
+            },
+            {
+              "p": "그 결과 인과 그래프를 찾아내더라도, 현업에서 가장 자주 묻는 **“이번 달 구리 가격이 왜 올랐는가?”**와 같은 시점별 변동 요인 설명에는 직접 답하기 어렵다는 한계가 있었습니다."
+            }
           ]
         },
         {
-          "title": "결과",
-          "text": "세 가지 점수화 방식을 실제 구리 가격 전월 대비 변동률과 비교했습니다. 제안한 동적 요인 기여 점수가 세 지표 모두에서 가장 높은 정합성을 보였습니다.",
-          "chart": {
-            "title": "점수화 방식별 가격 변동 정합성",
-            "groupLabel": "지표",
-            "max": 1,
-            "series": [
-              { "label": "val 단독 점수" },
-              { "label": "val × 원인 변수값" },
-              { "label": "동적 요인 기여 점수 (제안)", "emphasis": true }
-            ],
-            "groups": [
-              { "label": "피어슨 상관계수", "values": [0.16, 0.46, 0.75] },
-              { "label": "스피어만 상관계수", "values": [0.20, 0.43, 0.68] },
-              { "label": "방향 일치율", "values": [0.62, 0.62, 0.75] }
-            ]
-          },
-          "figures": [
-            { "src": "./assets/papers/kads2026/val-only.webp", "width": 597, "height": 396, "alt": "val 단독 점수와 구리 가격 변동률을 겹쳐 그린 2019년부터 2025년까지의 시계열. 두 선의 흐름이 자주 어긋난다.", "caption": "기존: val 단독 점수와 구리 가격 변동률 (논문 그림 3)" },
-            { "src": "./assets/papers/kads2026/dynamic-contribution.webp", "width": 597, "height": 396, "alt": "동적 요인 기여 점수와 구리 가격 변동률을 겹쳐 그린 2019년부터 2025년까지의 시계열. 두 선이 대부분의 구간에서 함께 움직이고, 아래에 수요·공급·재고·거시 요인군별 기여가 누적 영역으로 표시된다.", "caption": "제안: 동적 요인 기여 점수와 요인군별 기여 (논문 그림 5)" }
+          "title": "제안 방법론",
+          "heading": "제안 방법론: 동적 요인 기여 점수",
+          "blocks": [
+            {
+              "p": "인과 구조의 강도와 실제 원인 변수의 시차 변화량을 결합해, 해석 가능한 기여도 지표를 설계했습니다."
+            },
+            {
+              "list": [
+                "잠재 교란을 고려하는 **LPCMCI**를 36개월 슬라이딩 윈도우로 반복 적용해 시기별로 변화하는 동적 인과구조를 추정했습니다.",
+                "각 지연 간선의 `val`에 해당 시차 원인 변수의 윈도우 내 표준화 값을 곱해 ‘동적 요인 기여 점수’를 도출했습니다.",
+                "점수를 수요·공급·재고·거시 4개 요인군으로 집계해 월별 가격 등락의 핵심 동인을 분해했습니다."
+              ]
+            },
+            {
+              "p": "데이터는 LME 구리 현물가격 등 13개 월별 시계열(2016.01–2025.08, 116개월)을 사용했습니다."
+            }
           ]
         },
         {
-          "title": "요인군 분석",
-          "text": "요인군 단위로 집계했을 때 재고와 수요가 가격 변동 해석에 가장 자주 등장했습니다. 방향 일치율은 네 요인군 모두 64–66% 범위로, 특정 요인군에 치우치지 않고 비슷하게 안정적이었습니다.",
-          "chart": {
-            "type": "bars",
-            "title": "요인군별 등장 빈도",
-            "groupLabel": "요인군",
-            "detailLabel": "방향 일치율",
-            "max": 100,
-            "format": "percent",
-            "series": [{ "label": "등장 빈도" }],
-            "groups": [
-              { "label": "재고", "values": [76.5], "detail": "방향 일치 64.5%" },
-              { "label": "수요", "values": [75.3], "detail": "방향 일치 65.6%" },
-              { "label": "거시", "values": [65.4], "detail": "방향 일치 66.0%" },
-              { "label": "공급", "values": [44.4], "detail": "방향 일치 63.9%" }
-            ]
-          }
-        },
-        {
-          "title": "데이터 및 기술",
-          "items": [
-            "LME 구리 현물가격 등 13개 월별 시계열, 2016.01–2025.08(116개월)",
-            "Python, Tigramite(LPCMCI, ParCorr)"
+          "title": "실증 결과",
+          "heading": "실증 결과: 가격 변동 정합성 비교",
+          "blocks": [
+            {
+              "p": "세 가지 점수화 방식을 실제 구리 가격 전월 대비 변동률과 비교한 결과, 제안한 동적 요인 기여 점수가 피어슨 상관계수 ==0.75==를 기록하며 모든 비교 지표에서 가장 높은 정합성을 보였습니다."
+            },
+            {
+              "chart": {
+                "title": "점수화 방식별 가격 변동 정합성",
+                "tag": "Copper Monthly Δ",
+                "rowLabel": "점수화 방식",
+                "valueLabel": "값",
+                "max": 1,
+                "series": [
+                  {
+                    "label": "val 단독 점수"
+                  },
+                  {
+                    "label": "val × 원인 변수값"
+                  },
+                  {
+                    "label": "동적 요인 기여 (제안)",
+                    "emphasis": true
+                  }
+                ],
+                "groups": [
+                  {
+                    "label": "Pearson r",
+                    "values": [
+                      0.16,
+                      0.46,
+                      0.75
+                    ]
+                  },
+                  {
+                    "label": "Spearman ρ",
+                    "values": [
+                      0.2,
+                      0.43,
+                      0.68
+                    ]
+                  },
+                  {
+                    "label": "방향 일치율",
+                    "values": [
+                      0.62,
+                      0.62,
+                      0.75
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/papers/kads2026/val-only.webp",
+                  "width": 597,
+                  "height": 396,
+                  "alt": "val 단독 점수와 구리 가격 변동률을 겹쳐 그린 2019년부터 2025년까지의 시계열. 두 선의 흐름이 자주 어긋난다.",
+                  "caption": "기존 val 단독 점수와 구리 가격 변동률. 흐름이 자주 어긋납니다."
+                },
+                {
+                  "src": "./assets/papers/kads2026/dynamic-contribution.webp",
+                  "width": 597,
+                  "height": 396,
+                  "alt": "동적 요인 기여 점수와 구리 가격 변동률을 겹쳐 그린 2019년부터 2025년까지의 시계열. 두 선이 대부분의 구간에서 함께 움직이고, 아래에 요인군별 기여가 누적 영역으로 표시된다.",
+                  "caption": "제안한 동적 요인 기여 점수와 요인군별 기여. 가격 변동과 함께 움직입니다."
+                }
+              ]
+            },
+            {
+              "p": "요인군 단위로 집계하면 재고와 수요가 가격 변동 해석에 가장 자주 등장했습니다. 방향 일치율은 네 요인군 모두 64–66% 범위로, 특정 요인군에 치우치지 않고 안정적이었습니다."
+            },
+            {
+              "chart": {
+                "type": "bars",
+                "title": "요인군별 등장 빈도",
+                "tag": "Appearance rate",
+                "rowLabel": "요인군",
+                "valueLabel": "등장 빈도",
+                "detailLabel": "방향 일치율",
+                "max": 100,
+                "format": "percent",
+                "groups": [
+                  {
+                    "label": "재고",
+                    "values": [
+                      76.5
+                    ],
+                    "detail": "방향 일치 64.5%"
+                  },
+                  {
+                    "label": "수요",
+                    "values": [
+                      75.3
+                    ],
+                    "detail": "방향 일치 65.6%"
+                  },
+                  {
+                    "label": "거시",
+                    "values": [
+                      65.4
+                    ],
+                    "detail": "방향 일치 66.0%"
+                  },
+                  {
+                    "label": "공급",
+                    "values": [
+                      44.4
+                    ],
+                    "detail": "방향 일치 63.9%"
+                  }
+                ]
+              }
+            }
           ]
         }
       ],
       "links": [
-        { "label": "논문 PDF 보기", "url": "./assets/papers/KADS2026_LPCMCI_Dynamic_Driver_Contribution.pdf" }
+        {
+          "label": "논문 PDF 보기",
+          "url": "./assets/papers/KADS2026_LPCMCI_Dynamic_Driver_Contribution.pdf"
+        }
       ]
     },
     "sk-hynix-phase-2": {

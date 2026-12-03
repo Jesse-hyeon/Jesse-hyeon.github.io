@@ -143,101 +143,151 @@ function showProjects() {
   other.append(entryList(selectedEntries(portfolioViews.otherProjects), { project: true, compact: true }));
   main.append(featured, industry, other);
 }
-function fact(label, value) {
+function richText(node, value) {
+  for (const part of String(value).split(/(\*\*[^*]+\*\*|==[^=]+==|`[^`]+`)/)) {
+    if (!part) continue;
+    if (part.startsWith("**")) node.append(element("strong", "", part.slice(2, -2)));
+    else if (part.startsWith("==")) node.append(element("strong", "text-accent", part.slice(2, -2)));
+    else if (part.startsWith("`")) node.append(element("code", "", part.slice(1, -1)));
+    else node.append(part);
+  }
+  return node;
+}
+function metaItem(label, value) {
   const row = element("div", "detail-fact");
-  row.append(element("dt", "", label), value);
+  const term = element("dt", "", label);
+  const description = element("dd");
+  const corner = element("span", "meta-corner");
+  corner.setAttribute("aria-hidden", "true");
+  description.append(corner, value);
+  row.append(term, description);
   return row;
+}
+function compactRange(entry) {
+  const range = element("span", "meta-range");
+  const start = entry.startDate;
+  const end = entry.endDate || (entry.ongoing ? null : "");
+  const startNode = element("time", "", start.replaceAll("-", "."));
+  startNode.dateTime = start;
+  range.append(startNode);
+  if (end === null) range.append(" – " + text("labels.present"));
+  else if (end) {
+    const sameYear = end.slice(0, 4) === start.slice(0, 4);
+    const endNode = element("time", "", sameYear ? end.slice(5).replaceAll("-", ".") : end.replaceAll("-", "."));
+    endNode.dateTime = end;
+    range.append(" – ", endNode);
+  }
+  return range;
 }
 function formatValue(value, format) {
   return format === "percent" ? value + "%" : value.toFixed(2);
 }
-function barChart(chart) {
-  const figure = element("figure", "chart chart--" + (chart.type === "bars" ? "bars" : "grouped"));
-  figure.append(element("figcaption", "chart-title", chart.title));
+function chartCard(chart) {
+  const figure = element("figure", "chart-card");
+  const head = element("figcaption", "chart-card-head");
+  head.append(element("span", "chart-title", chart.title));
+  if (chart.tag) head.append(element("span", "chart-tag", chart.tag));
+  figure.append(head);
   const series = chart.series || [];
-  let tone = 0;
-  const tones = series.map(item => item.emphasis || series.length === 1 ? "is-emphasis" : "tone-" + tone++);
-  if (series.length > 1) {
-    const legend = element("ul", "chart-legend");
-    legend.setAttribute("aria-hidden", "true");
-    series.forEach((item, index) => {
-      const key = element("li", tones[index]);
-      key.append(element("span", "chart-swatch"), item.label);
-      legend.append(key);
-    });
-    figure.append(legend);
-  }
+  const sets = chart.type === "bars"
+    ? [{ rows: (chart.groups || []).map(group => ({ label: group.label, value: group.values[0], detail: group.detail, tone: "tone-1" })) }]
+    : (chart.groups || []).map(group => ({
+      label: group.label,
+      rows: series.map((item, index) => ({
+        label: item.label, value: group.values[index], tone: item.emphasis ? "is-emphasis" : "tone-" + Math.min(index, 1),
+      })),
+    }));
   const table = element("table", "chart-table");
   table.append(element("caption", "visually-hidden", chart.title));
-  const head = element("thead", "visually-hidden");
+  const head2 = element("thead", "visually-hidden");
   const headRow = element("tr");
-  headRow.append(element("th", "", chart.groupLabel || ""));
-  for (const item of series) headRow.append(element("th", "", item.label));
+  headRow.append(element("th", "", chart.rowLabel || ""), element("th", "", chart.valueLabel || ""));
   if (chart.detailLabel) headRow.append(element("th", "", chart.detailLabel));
-  head.append(headRow);
-  const body = element("tbody");
-  for (const group of chart.groups || []) {
-    const row = element("tr");
-    const label = element("th", "chart-label", group.label);
-    label.setAttribute("scope", "row");
-    row.append(label);
-    group.values.forEach((value, index) => {
-      const cell = element("td", "chart-cell " + tones[index]);
-      cell.setAttribute("title", (series[index]?.label ? series[index].label + " · " : "") + formatValue(value, chart.format));
+  head2.append(headRow);
+  table.append(head2);
+  for (const set of sets) {
+    const body = element("tbody");
+    if (set.label) {
+      const groupRow = element("tr", "chart-group");
+      const groupHead = element("th", "", set.label);
+      groupHead.setAttribute("colspan", chart.detailLabel ? "3" : "2");
+      groupHead.setAttribute("scope", "rowgroup");
+      groupRow.append(groupHead);
+      body.append(groupRow);
+    }
+    for (const row of set.rows) {
+      const tr = element("tr", "chart-row " + row.tone);
+      const label = element("th", "chart-label", row.label);
+      label.setAttribute("scope", "row");
+      const cell = element("td", "chart-cell");
+      cell.setAttribute("title", row.label + " · " + formatValue(row.value, chart.format));
       const track = element("span", "chart-track");
       const bar = element("span", "chart-bar");
-      bar.setAttribute("style", "--share: " + Math.max(0, Math.min(1, value / chart.max)));
+      bar.setAttribute("style", "--share: " + Math.max(0, Math.min(1, row.value / chart.max)));
       track.append(bar);
-      cell.append(track, element("span", "chart-value", formatValue(value, chart.format)));
-      row.append(cell);
-    });
-    if (chart.detailLabel) row.append(element("td", "chart-detail", group.detail || ""));
-    body.append(row);
+      cell.append(track, element("span", "chart-value", formatValue(row.value, chart.format)));
+      tr.append(label, cell);
+      if (chart.detailLabel) tr.append(element("td", "chart-detail", row.detail || ""));
+      body.append(tr);
+    }
+    table.append(body);
   }
-  table.append(head, body);
   figure.append(table);
-  if (chart.note) figure.append(element("p", "chart-note", chart.note));
   return figure;
 }
-function paperFigure(item) {
-  const figure = element("figure", "detail-figure");
-  const zoom = link("detail-figure-link", "", item.src);
-  zoom.target = "_blank";
-  zoom.rel = "noopener noreferrer";
+let figureCount = 0;
+function articleFigure(item, className = "article-figure") {
+  const figure = element("figure", className);
+  const frame = link("article-figure-frame", "", item.src);
+  frame.target = "_blank";
+  frame.rel = "noopener noreferrer";
   const image = element("img");
   image.src = item.src;
   image.alt = item.alt || "";
-  image.loading = "lazy";
   image.decoding = "async";
+  if (className === "article-figure") image.loading = "lazy";
   if (item.width) image.setAttribute("width", String(item.width));
   if (item.height) image.setAttribute("height", String(item.height));
-  zoom.append(image);
-  figure.append(zoom);
-  if (item.caption) figure.append(element("figcaption", "", item.caption));
+  frame.append(image);
+  figure.append(frame);
+  figureCount += 1;
+  if (item.caption) {
+    const caption = element("figcaption");
+    caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
+    figure.append(caption);
+  }
   return figure;
 }
-function detailSection(block) {
-  const hasContent = block.text?.trim() || block.items?.length || block.chart || block.figures?.length;
-  if (!hasContent) return null;
-  const node = element("section", "detail-section");
-  node.append(element("h2", "", block.title));
-  const body = element("div", "detail-section-body");
-  if (block.text?.trim()) body.append(element("p", "detail-copy", block.text));
-  if (block.items?.length) {
-    const list = element("ul", "detail-items");
-    for (const item of block.items) list.append(element("li", "", item));
-    body.append(list);
+function sectionBlocks(block) {
+  if (block.blocks) return block.blocks;
+  const blocks = [];
+  if (block.text?.trim()) blocks.push({ p: block.text });
+  if (block.items?.length) blocks.push({ list: block.items });
+  if (block.chart) blocks.push({ chart: block.chart });
+  if (block.figures?.length) blocks.push({ figures: block.figures });
+  return blocks;
+}
+function articleSection(block, number, numbered) {
+  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length);
+  if (!blocks.length) return null;
+  const node = element("section", "article-section");
+  node.id = "section-" + number;
+  node.append(element("h2", "", (numbered ? number + ". " : "") + (block.heading || block.title)));
+  for (const item of blocks) {
+    if (item.p) node.append(richText(element("p", "article-copy"), item.p));
+    else if (item.list) {
+      const list = element("ul", "article-list");
+      for (const value of item.list) list.append(richText(element("li"), value));
+      node.append(list);
+    } else if (item.chart) node.append(chartCard(item.chart));
+    else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
   }
-  if (block.chart) body.append(barChart(block.chart));
-  if (block.figures?.length) {
-    const figures = element("div", block.figures.length > 1 ? "detail-figures detail-figures--pair" : "detail-figures");
-    for (const item of block.figures) figures.append(paperFigure(item));
-    body.append(figures);
-  }
-  node.append(body);
   return node;
 }
+let tocObserver = null;
 function showDetail() {
+  tocObserver?.disconnect();
+  figureCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
   const from = params.get("from") === "projects" ? "projects" : "experience";
   const back = link("back-link", "", pageUrl(from));
@@ -246,52 +296,50 @@ function showDetail() {
   const backIcon = element("span", "back-icon");
   backIcon.setAttribute("aria-hidden", "true");
   back.append(backIcon);
-  main.append(back);
   if (!source) {
-    main.append(element("h1", "page-title", text("labels.missing")));
+    main.append(back, element("h1", "page-title", text("labels.missing")));
     return;
   }
   const entry = localizedEntry(source);
   document.title = entry.title + " | " + text("profile.name");
+  const layout = element("div", "article-layout");
+  const toc = element("nav", "article-toc");
+  toc.setAttribute("aria-label", text("ui.contents"));
+  const article = element("article", "article-body");
+  article.append(back);
+
   const header = element("header", "detail-header");
-  header.append(element("h1", "page-title", entry.title));
+  header.id = "overview";
+  const title = element("h1", "page-title article-title", entry.title + (entry.subtitle ? ":" : ""));
+  if (entry.subtitle) title.append(element("span", "article-subtitle", entry.subtitle));
+  header.append(title);
   if (entry.summary) header.append(element("p", "detail-summary", entry.summary));
   const facts = element("dl", "detail-facts");
-  const period = element("dd", "fact-period");
-  period.append(entryDate(entry));
+  facts.append(metaItem(text("ui.metaPeriod"), compactRange(entry)));
   const role = entry.detailRole || entry.role;
-  if (role) facts.append(fact(text("ui.role"), element("dd", "", role)));
-  facts.append(fact(text("ui.period"), period));
-  if (entry.skills?.length) facts.append(fact(text("ui.skills"), element("dd", "", entry.skills.join(", "))));
-  if (entry.domain) facts.append(fact(text("ui.domain"), element("dd", "", entry.domain)));
+  if (role) facts.append(metaItem(text("ui.metaRole"), role));
+  if (entry.skills?.length) facts.append(metaItem(text("ui.metaMethods"), entry.skills.join(", ")));
+  if (entry.domain) facts.append(metaItem(text("ui.metaDomain"), entry.domain));
   header.append(facts);
-  const actions = (entry.links || []).filter(item => item.url);
-  if (actions.length) {
-    const list = element("ul", "detail-actions");
-    for (const item of actions) {
-      const row = element("li");
-      const anchor = link("detail-action", item.label || item.url, item.url);
-      if (/\.pdf$/i.test(item.url) || /^https?:/.test(item.url)) {
-        anchor.target = "_blank";
-        anchor.rel = "noopener noreferrer";
-      }
-      row.append(anchor);
-      list.append(row);
-    }
-    header.append(list);
-  }
-  main.append(header);
-  for (const block of entry.sections || []) {
-    const node = detailSection(block);
-    if (node) main.append(node);
-  }
+  article.append(header);
+  if (entry.hero?.src) article.append(articleFigure(entry.hero, "article-figure article-hero"));
+
+  const tocItems = [{ id: "overview", label: entry.overviewTitle || text("ui.overview") }];
+  const sections = entry.sections || [];
+  const numbered = sections.length > 1;
+  sections.forEach((block, index) => {
+    const node = articleSection(block, index + 1, numbered);
+    if (!node) return;
+    article.append(node);
+    tocItems.push({ id: node.id, label: (numbered ? index + 1 + ". " : "") + block.title });
+  });
   if (entry.qa?.length) {
     const node = section(text("ui.projectDetails"));
     const list = element("dl", "detail-qa");
     for (const item of entry.qa) {
       if (item.question && item.answer) list.append(element("dt", "", item.question), element("dd", "", item.answer));
     }
-    if (list.childElementCount) { node.append(list); main.append(node); }
+    if (list.childElementCount) { node.append(list); article.append(node); }
   }
   for (const media of entry.media || []) {
     if (!media.src || !["image", "video"].includes(media.type)) continue;
@@ -302,26 +350,85 @@ function showDetail() {
     else { asset.controls = true; asset.preload = "metadata"; }
     figure.append(asset);
     if (media.caption) figure.append(element("figcaption", "", media.caption));
-    main.append(figure);
+    article.append(figure);
   }
+  const actions = (entry.links || []).filter(item => item.url);
   const children = childrenOf(entry.id);
   if (children.length) {
-    const title = children.some(item => item.category === "project") ? text("ui.relatedProjects") : text("ui.relatedAchievements");
-    const related = section(title);
+    const heading = children.some(item => item.category === "project") ? text("ui.relatedProjects") : text("ui.relatedAchievements");
+    const related = section(heading);
     related.append(entryList(children));
-    main.append(related);
+    article.append(related);
   }
   if (entry.related?.length) {
     const related = section(text("labels.related"));
     related.append(entryList(selectedEntries(entry.related.map(item => item.id))));
-    main.append(related);
+    article.append(related);
   }
   if (entry.parentId) {
     const parent = entries.find(item => item.id === entry.parentId);
     if (parent) {
       const related = section(text("ui.parentActivity"));
       related.append(entryList([parent]));
-      main.append(related);
+      article.append(related);
+    }
+  }
+
+  toc.append(element("p", "toc-label", text("ui.contents")));
+  const list = element("ol", "toc-list");
+  const tocLinks = new Map();
+  for (const item of tocItems) {
+    const row = element("li");
+    const anchor = link("", item.label, "#" + item.id);
+    tocLinks.set(item.id, anchor);
+    row.append(anchor);
+    list.append(row);
+  }
+  tocLinks.get("overview").setAttribute("aria-current", "true");
+  toc.append(list);
+  if (actions.length) {
+    const docs = element("ul", "toc-docs");
+    for (const item of actions) {
+      const row = element("li");
+      const anchor = link("toc-doc", item.label || item.url, item.url);
+      if (/\.pdf$/i.test(item.url) || /^https?:/.test(item.url)) {
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+      }
+      row.append(anchor);
+      docs.append(row);
+    }
+    toc.append(docs);
+    const endLinks = element("ul", "detail-actions");
+    for (const item of actions) {
+      const row = element("li");
+      const anchor = link("detail-action", item.label || item.url, item.url);
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+      row.append(anchor);
+      endLinks.append(row);
+    }
+    article.append(endLinks);
+  }
+  layout.append(toc, article);
+  main.append(layout);
+
+  if (typeof IntersectionObserver === "function" && tocItems.length > 1) {
+    const visible = new Set();
+    tocObserver = new IntersectionObserver(observed => {
+      for (const item of observed) {
+        if (item.isIntersecting) visible.add(item.target.id); else visible.delete(item.target.id);
+      }
+      const current = tocItems.find(item => visible.has(item.id));
+      if (!current) return;
+      for (const [id, anchor] of tocLinks) {
+        if (id === current.id) anchor.setAttribute("aria-current", "true");
+        else anchor.removeAttribute("aria-current");
+      }
+    }, { rootMargin: "-96px 0px -55% 0px" });
+    for (const item of tocItems) {
+      const target = document.getElementById(item.id);
+      if (target) tocObserver.observe(target);
     }
   }
 }

@@ -794,8 +794,154 @@ const english = {
       ]
     },
     "sk-siltron": {
-      title: "SK Siltron Project PoC",
-      summary: "Participated in an industrial AI PoC for SK Siltron",
+      "title": "SK siltron Project PoC",
+      "summary": "Causal analysis to pick, from 1,500+ variables, those that lead wafer demand",
+      "detailRole": "Causal analysis · Feature selection",
+      "skills": [
+        "PCMCI+",
+        "PCMCI",
+        "Elastic Net",
+        "LightGBM"
+      ],
+      "domain": "Silicon wafers · Demand forecasting",
+      "source": {
+        "label": "Client",
+        "title": "SK siltron",
+        "venue": "Impactive AI data science team · monthly wafer demand"
+      },
+      "hero": {
+        "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
+        "width": 1764,
+        "height": 410,
+        "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
+        "caption": "The same causal feature selection framework as the SK hynix PoC, applied to wafer demand."
+      },
+      "sections": [
+        {
+          "title": "Brief",
+          "heading": "Brief: 1,565 variables, 123 samples",
+          "blocks": [
+            {
+              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find which of **1,565 variables** (semiconductor shipments and revenue, economic indicators, customer wafer input, company financials) move ahead of demand. My role here was closer to **explaining and applying** the causal method refined in the SK hynix PoC."
+            },
+            {
+              "p": "Missing-data analysis showed the variable pool only became usable from 2015, leaving **123 monthly samples** to work with."
+            }
+          ]
+        },
+        {
+          "title": "Algorithm",
+          "heading": "Choosing the algorithm: few samples, many variables, nonlinearity",
+          "blocks": [
+            {
+              "p": "I compared causal discovery algorithms against three constraints."
+            },
+            {
+              "list": [
+                "**Small-sample identifiability:** can it recover structure from 123 samples?",
+                "**High-dimensional regularization:** is it stable when variables far outnumber samples?",
+                "**Nonlinear detection:** can it pick up nonlinear relationships?"
+              ]
+            },
+            {
+              "p": "Granger causality does not handle conditional independence rigorously, so it produces spurious links and struggles with autocorrelation; VARLiNGAM and DYNOTEARS cannot detect nonlinear links. **PCMCI and PCMCI+**, which prune candidates in a PC step and verify them in an MCI step, held up best on all three, so I used them."
+            }
+          ]
+        },
+        {
+          "title": "Feature selection",
+          "heading": "Feature selection: screen with correlation, confirm with causality",
+          "blocks": [
+            {
+              "list": [
+                "**Correlation screen:** checked linear (Pearson) and nonlinear (mutual information) relationships and used Elastic Net to drop overlapping variables, leaving **136**.",
+                "**Causal analysis:** estimated each variable's causal coefficient and lead time with PCMCI and PCMCI+.",
+                "**Selection rule:** kept variables whose causal and correlation coefficients share a sign, taking the most recent lag when several qualified."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "heading": "Results: error down from 7.1% to 3.8% with PCMCI+ features",
+          "blocks": [
+            {
+              "p": "I fed different feature sets into the same LightGBM model and compared errors over ten rolling test windows from 2024.03 to 2025.02, each forecasting one to three months ahead."
+            },
+            {
+              "chart": {
+                "type": "bars",
+                "title": "Forecast error by feature set",
+                "tag": "MAPE · lower is better",
+                "rowLabel": "Feature set",
+                "valueLabel": "MAPE",
+                "max": 8,
+                "format": "percent",
+                "groups": [
+                  {
+                    "label": "All variables",
+                    "values": [
+                      7.1
+                    ]
+                  },
+                  {
+                    "label": "Correlation-based",
+                    "values": [
+                      5.5
+                    ]
+                  },
+                  {
+                    "label": "PCMCI (linear)",
+                    "values": [
+                      5.0
+                    ]
+                  },
+                  {
+                    "label": "Granger-based",
+                    "values": [
+                      4.7
+                    ]
+                  },
+                  {
+                    "label": "PCMCI (nonlinear)",
+                    "values": [
+                      4.5
+                    ]
+                  },
+                  {
+                    "label": "PCMCI+ (nonlinear)",
+                    "values": [
+                      4.3
+                    ]
+                  },
+                  {
+                    "label": "PCMCI+ (linear)",
+                    "values": [
+                      3.8
+                    ],
+                    "emphasis": true
+                  }
+                ]
+              }
+            },
+            {
+              "p": "The 38 variables chosen with **PCMCI+ and a linear test** gave the lowest error, consistent with prior work showing linear tests are more powerful than nonlinear ones when samples are few and dimensions are high."
+            },
+            {
+              "list": [
+                "**24 semiconductor product variables:** shipments and revenue for displays, image sensors, NOR flash and more, by product and region",
+                "**8 customer input variables:** 300mm wafer input by customer",
+                "**5 economic indicators and 1 financial variable:** equipment spending, the US leading index and others"
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "sk-hynix-phase-1"
+        }
+      ]
     },
     "sk-on": {
       title: "SK ON Battery Demand Forecasting Project",

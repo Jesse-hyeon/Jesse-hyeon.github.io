@@ -180,7 +180,7 @@ function compactRange(entry) {
   return range;
 }
 function formatValue(value, format) {
-  return format === "percent" ? value + "%" : value.toFixed(2);
+  return format === "percent" ? value.toFixed(1) + "%" : value.toFixed(2);
 }
 function chartCard(chart) {
   const figure = element("figure", "chart-card");
@@ -190,7 +190,7 @@ function chartCard(chart) {
   figure.append(head);
   const series = chart.series || [];
   const sets = chart.type === "bars"
-    ? [{ rows: (chart.groups || []).map(group => ({ label: group.label, value: group.values[0], detail: group.detail, tone: "tone-1" })) }]
+    ? [{ rows: (chart.groups || []).map(group => ({ label: group.label, value: group.values[0], detail: group.detail, tone: group.emphasis ? "is-emphasis" : "tone-1" })) }]
     : (chart.groups || []).map(group => ({
       label: group.label,
       rows: series.map((item, index) => ({

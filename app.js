@@ -259,10 +259,11 @@ function showDetail() {
   const facts = element("dl", "detail-facts");
   const period = element("dd");
   period.append(entryDate(entry));
-  facts.append(fact(text("ui.period"), period));
-  facts.append(fact(text("ui.category"), element("dd", "", entry.label || text("filters." + entry.category))));
   const role = entry.detailRole || entry.role;
   if (role) facts.append(fact(text("ui.role"), element("dd", "", role)));
+  facts.append(fact(text("ui.period"), period));
+  if (entry.skills?.length) facts.append(fact(text("ui.skills"), element("dd", "", entry.skills.join(", "))));
+  if (entry.domain) facts.append(fact(text("ui.domain"), element("dd", "", entry.domain)));
   header.append(facts);
   const actions = (entry.links || []).filter(item => item.url);
   if (actions.length) {

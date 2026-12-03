@@ -540,7 +540,72 @@ const korean = {
     },
     "impactive-ai": {
       "title": "Impactive-ai 인과 분석 솔루션 기획 및 개발",
-      "summary": "인과분석 기반 솔루션 기획 및 개발 참여"
+      "summary": "Impact Score를 원자재 가격 예측 서비스의 인과분석 차트로 구현",
+      "detailRole": "인과분석 차트 구현",
+      "skills": [
+        "Impact Score",
+        "인과분석"
+      ],
+      "domain": "원자재 가격 예측 서비스",
+      "source": {
+        "label": "Product",
+        "title": "Deepflow Materials",
+        "venue": "Impactive AI 원자재 가격 예측 서비스"
+      },
+      "hero": {
+        "src": "./assets/projects/impactive-ai/causal-chart.webp",
+        "width": 938,
+        "height": 1108,
+        "alt": "Deepflow Materials 소개 페이지의 '상세 분석 제공' 섹션. 위쪽 차트는 2024년 월별 가격 추이와 요인 구성을, 아래쪽 차트는 공급·수요·거시·재고·지수·환율·기타 요인의 Impact Score를 양수와 음수로 나눠 쌓은 막대로 보여준다. 6M·1Y·2Y 기간 선택이 있다.",
+        "caption": "Deepflow Materials의 인과분석 차트. 아래 막대가 월별 요인별 Impact Score입니다."
+      },
+      "sections": [
+        {
+          "title": "서비스 소개",
+          "heading": "서비스 소개: 원자재 구매 기업을 위한 가격 예측",
+          "blocks": [
+            {
+              "p": "Deepflow Materials는 철강, 비철금속, 에너지, 화학, 농산물 가격을 6–12개월 앞까지 예측해 구매 담당자의 의사결정을 돕는 Impactive AI의 서비스입니다. 예측값만으로는 “왜 오르는가”에 답할 수 없어, 가격을 움직인 요인을 함께 보여 줄 장치가 필요했습니다."
+            }
+          ]
+        },
+        {
+          "title": "구현한 기능",
+          "heading": "구현한 기능: 요인별 Impact Score 차트",
+          "blocks": [
+            {
+              "p": "서비스의 ‘상세 분석’ 화면에 들어간 **인과분석 차트**를 구현했습니다. 매월 가격을 끌어올린 요인과 끌어내린 요인을 공급·수요·거시·재고·지수·환율·기타로 묶어 0을 기준으로 위아래에 쌓아 보여 줍니다."
+            },
+            {
+              "list": [
+                "**상승·하락 분리:** 요인이 서로 상쇄되지 않도록 견인 방향별로 따로 쌓았습니다.",
+                "**가격과 나란히:** 위쪽 가격 추이와 같은 시간축에 두어 어느 달에 무엇이 작용했는지 바로 읽히도록 했습니다.",
+                "**기간 선택:** 6개월·1년·2년 범위로 볼 수 있습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "연구에서 제품으로",
+          "heading": "연구에서 제품으로",
+          "blocks": [
+            {
+              "p": "Impact Score는 SK 하이닉스 2차 PoC에서 DRAM 가격의 상승·하락 견인 요인을 설명하려고 설계한 지표입니다. 이를 원자재 전반으로 넓혀, 컨설팅 보고서에서만 보던 분석을 **고객이 매달 직접 확인하는 제품 기능**으로 옮겼습니다."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "서비스 페이지 보기",
+          "url": "https://www.impactive-ai.com/deepflow-materials"
+        }
+      ],
+      "related": [
+        {
+          "id": "sk-hynix-phase-2"
+        }
+      ]
     },
     "milan-football": {
       "title": "H-밀란 축구팀 소속",

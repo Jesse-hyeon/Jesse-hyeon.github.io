@@ -539,8 +539,73 @@ const english = {
       ]
     },
     "impactive-ai": {
-      title: "Impactive-ai Causal Analysis Solution Planning and Development",
-      summary: "Participated in planning and developing a causal analysis solution",
+      "title": "Impactive-ai Causal Analysis Solution Planning and Development",
+      "summary": "Turned the Impact Score into the causal analysis chart of a commodity price forecasting product",
+      "detailRole": "Causal analysis chart",
+      "skills": [
+        "Impact Score",
+        "Causal analysis"
+      ],
+      "domain": "Commodity price forecasting",
+      "source": {
+        "label": "Product",
+        "title": "Deepflow Materials",
+        "venue": "Impactive AI's commodity price forecasting service"
+      },
+      "hero": {
+        "src": "./assets/projects/impactive-ai/causal-chart.webp",
+        "width": 938,
+        "height": 1108,
+        "alt": "The 'Detailed analysis' section of the Deepflow Materials page. The top chart shows monthly 2024 prices with their factor mix; the bottom chart stacks Impact Scores for supply, demand, macro, inventory, index, FX and other factors above and below zero, with 6M, 1Y and 2Y range options.",
+        "caption": "The causal analysis chart in Deepflow Materials; the lower bars are monthly Impact Scores by factor."
+      },
+      "sections": [
+        {
+          "title": "Product",
+          "heading": "Product: price forecasts for commodity buyers",
+          "blocks": [
+            {
+              "p": "Deepflow Materials is Impactive AI's service that forecasts steel, non-ferrous metal, energy, chemical and agricultural prices six to twelve months ahead for procurement teams. A forecast alone cannot answer why a price is rising, so the product needed a way to show what moved it."
+            }
+          ]
+        },
+        {
+          "title": "What I built",
+          "heading": "What I built: an Impact Score chart by factor",
+          "blocks": [
+            {
+              "p": "I built the **causal analysis chart** in the product's detailed analysis view. For each month it groups the factors that pushed the price up or down into supply, demand, macro, inventory, index, FX and other, stacked above and below zero."
+            },
+            {
+              "list": [
+                "**Up and down kept apart:** pushes are stacked by direction so opposing factors do not cancel out.",
+                "**Aligned with price:** shares a time axis with the price chart above, so the reader sees which factor acted in which month.",
+                "**Range selector:** view six months, one year or two years."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Research to product",
+          "heading": "From research to product",
+          "blocks": [
+            {
+              "p": "I designed the Impact Score in the SK hynix phase 2 PoC to explain what pushed DRAM prices up or down. Extending it to commodities in general moved that analysis out of a consulting report and into **a product feature customers check every month**."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "View product page",
+          "url": "https://www.impactive-ai.com/deepflow-materials"
+        }
+      ],
+      "related": [
+        {
+          "id": "sk-hynix-phase-2"
+        }
+      ]
     },
     "milan-football": {
       title: "Member of H-Milan Football Team",

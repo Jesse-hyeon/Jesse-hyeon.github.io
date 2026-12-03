@@ -107,12 +107,129 @@ const english = {
       summary: "",
     },
     "causal-x": {
-      title: "Causal X",
-      summary: "A procurement support service analyzing the causes of commodity price changes and their time-lagged effects.",
-      label: "Startup",
-      sections: [
-        { title: "Responsibilities", text: "A time-series causal analysis service that examines the drivers of commodity price fluctuations and the lags in their impact to support corporate procurement and risk management decisions\nInterviewed manufacturing companies to understand procurement and contract decision processes\nTranslated causal analysis findings into product features and analysis reports" },
+      "title": "Causal X",
+      "summary": "A procurement support service analyzing the causes of commodity price changes and their time-lagged effects.",
+      "label": "Startup",
+      "detailRole": "Modeling · Product · Sales",
+      "skills": [
+        "PCMCI+",
+        "DoWhy",
+        "Python"
       ],
+      "domain": "Commodity procurement · Time series",
+      "hero": {
+        "src": "",
+        "width": 16,
+        "height": 9,
+        "caption": "Causal X web dashboard: key price drivers and their lags for a commodity."
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: buyers needed the why, not just a forecast",
+          "blocks": [
+            {
+              "p": "During an eight-month internship at a demand forecasting company, I worked on three commodity analysis projects for a major Korean semiconductor manufacturer. Our causal model matched domain experts' market interpretation **more than 70% of the time each quarter**, and the PoC led to a follow-on contract."
+            },
+            {
+              "p": "Along the way I saw that practitioners cared less about the forecast itself than about **evidence linking the key drivers, their timing, and what to do about them**. Forecasting models could not explain how variables influence each other or with what lag, and I started Causal X to close that gap with time-series causal analysis."
+            },
+            {
+              "p": "The problem is widespread: ==49.5%== of Korean small and mid-sized manufacturers name rising raw material prices as their biggest business difficulty (Korea Federation of SMEs, Oct 2026)."
+            }
+          ]
+        },
+        {
+          "title": "Customer interviews",
+          "heading": "Customer interviews: where purchasing decisions get stuck",
+          "blocks": [
+            {
+              "p": "I met purchasing managers at manufacturers and procurement software companies to map how buying decisions are actually made."
+            },
+            {
+              "list": [
+                "**KPX Chemical** purchasing manager (in person): buying is constrained by production and sales plans, inventory, contract terms and lead times, so a price outlook has to be turned into an executable plan.",
+                "**LS MnM** purchasing manager (in person): actual prices combine benchmark, premium, processing fees and FX, and contract and hedging structures change price exposure, so customer selection matters.",
+                "**Purchasing and SCM practitioner** (LinkedIn): what matters is how much a market signal moves prices within the buying window, tied to inventory, open orders and lead times.",
+                "**PLYN** CEO (one-hour meeting): a procurement AI automation company for manufacturers, which proposed working together on Causal X's causal analysis."
+              ]
+            },
+            {
+              "p": "I also reached purchasing and data practitioners at Hankook Tire, Toss Securities research, SK AX and others through LinkedIn and cold email."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/causal-x/purchase-process.webp",
+                  "width": 1024,
+                  "height": 533,
+                  "alt": "Purchasing decision flowchart from production and sales planning through supplier selection, contract checks, purchase plan, approval and execution; the market information review and purchase plan steps are marked as where Causal X applies.",
+                  "caption": "Purchasing decision process mapped from interviews; red boxes mark where Causal X contributes (Korean labels)."
+                }
+              ]
+            },
+            {
+              "p": "Two core problems came out of the interviews."
+            },
+            {
+              "list": [
+                "Purchasing and contract structures differ by company, so how much they can respond to market changes differs too.",
+                "There is no quantitative basis that measures the strength and lag of market signals and connects them to internal purchasing conditions."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "heading": "Solution: turning drivers and lags into decision evidence",
+          "blocks": [
+            {
+              "p": "Causal X focuses on the **market information review** and **purchase plan** steps, giving quantitative evidence for when to fix prices and how to split orders."
+            },
+            {
+              "list": [
+                "**Unified data:** more than 8,000 market indicators (prices, demand, supply, inventory, FX, macro) and 250+ news sources, organized by commodity.",
+                "**Drivers and lags:** time-series causal discovery identifies candidate causes, influence paths and lags, and quantifies each driver's direction and contribution.",
+                "**Simulation and regime matching:** simulates how a change in one driver would move prices and compares the current market with similar past regimes to surface risks."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Team & role",
+          "heading": "Team & role",
+          "blocks": [
+            {
+              "p": "We are a team of two. We both do a bit of everything, but each of us leads different areas."
+            },
+            {
+              "list": [
+                "**Me:** causal modeling and experiment design, product planning, business development and sales (customer interviews, LinkedIn outbound, partnership meetings)",
+                "**Teammate:** data collection and preprocessing, news crawling pipeline"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Progress",
+          "heading": "Progress and next steps",
+          "blocks": [
+            {
+              "list": [
+                "**Built:** commodity and market data infrastructure, a causal-discovery driver analysis framework, and a web dashboard",
+                "**Validating:** comparing causal analysis results with price drivers extracted from about 900,000 news articles (copper)",
+                "**Technical milestones:** best paper award and a provisional patent application",
+                "**Next:** technical partnership and joint PoC with PLYN, 30 more buyer interviews, and expanding to corn, coffee and crude oil"
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "causal-discovery"
+        }
+      ]
     },
     "causal-discovery": {
       "title": "Korean Association of Data Science (KADS) Best Paper Award",

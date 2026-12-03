@@ -238,6 +238,19 @@ function chartCard(chart) {
 let figureCount = 0;
 function articleFigure(item, className = "article-figure") {
   const figure = element("figure", className);
+  if (!item.src) {
+    const slot = element("div", "article-figure-frame article-figure-slot");
+    slot.setAttribute("style", "aspect-ratio: " + (item.width || 16) + " / " + (item.height || 9));
+    slot.append(element("span", "", item.placeholder || text("ui.figurePending")));
+    figure.append(slot);
+    figureCount += 1;
+    if (item.caption) {
+      const caption = element("figcaption");
+      caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
+      figure.append(caption);
+    }
+    return figure;
+  }
   const frame = link("article-figure-frame", "", item.src);
   frame.target = "_blank";
   frame.rel = "noopener noreferrer";
@@ -268,7 +281,7 @@ function sectionBlocks(block) {
   return blocks;
 }
 function articleSection(block, number, numbered) {
-  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length);
+  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length || item.quote?.trim());
   if (!blocks.length) return null;
   const node = element("section", "article-section");
   node.id = "section-" + number;
@@ -281,6 +294,7 @@ function articleSection(block, number, numbered) {
       node.append(list);
     } else if (item.chart) node.append(chartCard(item.chart));
     else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
+    else if (item.quote) node.append(richText(element("blockquote", "article-quote"), item.quote));
   }
   return node;
 }
@@ -323,16 +337,17 @@ function showDetail() {
   if (entry.domain) facts.append(metaItem(text("ui.metaDomain"), entry.domain));
   header.append(facts);
   article.append(header);
-  if (entry.paper?.title) {
+  const citation = entry.source || entry.paper;
+  if (citation?.title) {
     const paper = element("div", "article-paper");
-    paper.append(element("p", "article-paper-label", text("ui.metaPaper")));
+    paper.append(element("p", "article-paper-label", citation.label || text("ui.metaPaper")));
     const body = element("div", "article-paper-body");
-    body.append(element("p", "article-paper-title", entry.paper.title));
-    if (entry.paper.venue) body.append(element("p", "article-paper-venue", entry.paper.venue));
+    body.append(element("p", "article-paper-title", citation.title));
+    if (citation.venue) body.append(element("p", "article-paper-venue", citation.venue));
     paper.append(body);
     article.append(paper);
   }
-  if (entry.hero?.src) article.append(articleFigure(entry.hero, "article-figure article-hero"));
+  if (entry.hero) article.append(articleFigure(entry.hero, "article-figure article-hero"));
 
   const tocItems = [{ id: "overview", label: entry.overviewTitle || text("ui.overview") }];
   const sections = entry.sections || [];

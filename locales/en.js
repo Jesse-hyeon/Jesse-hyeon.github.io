@@ -42,6 +42,7 @@ const english = {
     metaMethods: "Methods",
     metaDomain: "Domain",
     metaPaper: "Paper",
+    figurePending: "Image coming soon",
     period: "Duration",
     skills: "Key skills",
     domain: "Domain",
@@ -115,7 +116,8 @@ const english = {
     },
     "causal-discovery": {
       "title": "Korean Association of Data Science (KADS) Best Paper Award",
-      "paper": {
+      "source": {
+        "label": "Paper",
         "title": "A Dynamic Driver Contribution Framework Based on LPCMCI for Practical Interpretation of Time-Series Causal Discovery Results",
         "venue": "KADS 2026 Summer Conference · First author"
       },

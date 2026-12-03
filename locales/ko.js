@@ -42,6 +42,7 @@ const korean = {
     "metaMethods": "Methods",
     "metaDomain": "Domain",
     "metaPaper": "Paper",
+    "figurePending": "이미지 준비 중",
     "period": "진행 기간",
     "skills": "핵심 기술",
     "domain": "도메인",
@@ -115,7 +116,8 @@ const korean = {
     },
     "causal-discovery": {
       "title": "한국데이터사이언스학회 우수논문상",
-      "paper": {
+      "source": {
+        "label": "Paper",
         "title": "시계열 인과발견 결과의 실무적 해석을 위한 LPCMCI 기반 동적 요인 기여 프레임워크",
         "venue": "2026 한국데이터사이언스학회 하계종합학술대회 · 제1저자"
       },

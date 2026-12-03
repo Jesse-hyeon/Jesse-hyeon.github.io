@@ -257,7 +257,7 @@ function showDetail() {
   header.append(element("h1", "page-title", entry.title));
   if (entry.summary) header.append(element("p", "detail-summary", entry.summary));
   const facts = element("dl", "detail-facts");
-  const period = element("dd");
+  const period = element("dd", "fact-period");
   period.append(entryDate(entry));
   const role = entry.detailRole || entry.role;
   if (role) facts.append(fact(text("ui.role"), element("dd", "", role)));

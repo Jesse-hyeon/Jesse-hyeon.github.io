@@ -113,8 +113,8 @@ const english = {
       projectTitle: "Causal Discovery Research",
       projectSummary: "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
       detailRole: "First author · Led the full research process",
-      skills: ["Time-series causal discovery (LPCMCI)", "Python", "Tigramite"],
-      domain: "Commodity price analysis (copper)",
+      skills: ["LPCMCI", "Tigramite", "Python"],
+      domain: "Commodity prices · Time series",
       sections: [
         { title: "Paper", text: "A Dynamic Driver Contribution Framework Based on LPCMCI for Practical Interpretation of Time-Series Causal Discovery Results\nKADS 2026 Summer Conference · Best Paper Award\nAs first author, led everything from the idea and score design to implementation, experiments, and writing" },
         { title: "Problem", text: "The conditional independence test statistic (val) produced by PCMCI-family causal discovery shows how clearly two variables are linked, but not how much a driver actually moved at a given point in time or in which direction. That makes it hard to answer practical questions such as why prices rose this month." },

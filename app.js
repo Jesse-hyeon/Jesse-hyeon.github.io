@@ -143,6 +143,100 @@ function showProjects() {
   other.append(entryList(selectedEntries(portfolioViews.otherProjects), { project: true, compact: true }));
   main.append(featured, industry, other);
 }
+function fact(label, value) {
+  const row = element("div", "detail-fact");
+  row.append(element("dt", "", label), value);
+  return row;
+}
+function formatValue(value, format) {
+  return format === "percent" ? value + "%" : value.toFixed(2);
+}
+function barChart(chart) {
+  const figure = element("figure", "chart chart--" + (chart.type === "bars" ? "bars" : "grouped"));
+  figure.append(element("figcaption", "chart-title", chart.title));
+  const series = chart.series || [];
+  let tone = 0;
+  const tones = series.map(item => item.emphasis || series.length === 1 ? "is-emphasis" : "tone-" + tone++);
+  if (series.length > 1) {
+    const legend = element("ul", "chart-legend");
+    legend.setAttribute("aria-hidden", "true");
+    series.forEach((item, index) => {
+      const key = element("li", tones[index]);
+      key.append(element("span", "chart-swatch"), item.label);
+      legend.append(key);
+    });
+    figure.append(legend);
+  }
+  const table = element("table", "chart-table");
+  table.append(element("caption", "visually-hidden", chart.title));
+  const head = element("thead", "visually-hidden");
+  const headRow = element("tr");
+  headRow.append(element("th", "", chart.groupLabel || ""));
+  for (const item of series) headRow.append(element("th", "", item.label));
+  if (chart.detailLabel) headRow.append(element("th", "", chart.detailLabel));
+  head.append(headRow);
+  const body = element("tbody");
+  for (const group of chart.groups || []) {
+    const row = element("tr");
+    const label = element("th", "chart-label", group.label);
+    label.setAttribute("scope", "row");
+    row.append(label);
+    group.values.forEach((value, index) => {
+      const cell = element("td", "chart-cell " + tones[index]);
+      cell.setAttribute("title", (series[index]?.label ? series[index].label + " · " : "") + formatValue(value, chart.format));
+      const track = element("span", "chart-track");
+      const bar = element("span", "chart-bar");
+      bar.setAttribute("style", "--share: " + Math.max(0, Math.min(1, value / chart.max)));
+      track.append(bar);
+      cell.append(track, element("span", "chart-value", formatValue(value, chart.format)));
+      row.append(cell);
+    });
+    if (chart.detailLabel) row.append(element("td", "chart-detail", group.detail || ""));
+    body.append(row);
+  }
+  table.append(head, body);
+  figure.append(table);
+  if (chart.note) figure.append(element("p", "chart-note", chart.note));
+  return figure;
+}
+function paperFigure(item) {
+  const figure = element("figure", "detail-figure");
+  const zoom = link("detail-figure-link", "", item.src);
+  zoom.target = "_blank";
+  zoom.rel = "noopener noreferrer";
+  const image = element("img");
+  image.src = item.src;
+  image.alt = item.alt || "";
+  image.loading = "lazy";
+  image.decoding = "async";
+  if (item.width) image.setAttribute("width", String(item.width));
+  if (item.height) image.setAttribute("height", String(item.height));
+  zoom.append(image);
+  figure.append(zoom);
+  if (item.caption) figure.append(element("figcaption", "", item.caption));
+  return figure;
+}
+function detailSection(block) {
+  const hasContent = block.text?.trim() || block.items?.length || block.chart || block.figures?.length;
+  if (!hasContent) return null;
+  const node = element("section", "detail-section");
+  node.append(element("h2", "", block.title));
+  const body = element("div", "detail-section-body");
+  if (block.text?.trim()) body.append(element("p", "detail-copy", block.text));
+  if (block.items?.length) {
+    const list = element("ul", "detail-items");
+    for (const item of block.items) list.append(element("li", "", item));
+    body.append(list);
+  }
+  if (block.chart) body.append(barChart(block.chart));
+  if (block.figures?.length) {
+    const figures = element("div", block.figures.length > 1 ? "detail-figures detail-figures--pair" : "detail-figures");
+    for (const item of block.figures) figures.append(paperFigure(item));
+    body.append(figures);
+  }
+  node.append(body);
+  return node;
+}
 function showDetail() {
   const source = entries.find(entry => entry.id === params.get("id"));
   const from = params.get("from") === "projects" ? "projects" : "experience";
@@ -159,23 +253,36 @@ function showDetail() {
   }
   const entry = localizedEntry(source);
   document.title = entry.title + " | " + text("profile.name");
-  main.append(element("h1", "page-title", entry.title));
-  if (entry.summary) main.append(element("p", "detail-summary", entry.summary));
-  const overview = section(text("ui.overview"));
+  const header = element("header", "detail-header");
+  header.append(element("h1", "page-title", entry.title));
+  if (entry.summary) header.append(element("p", "detail-summary", entry.summary));
   const facts = element("dl", "detail-facts");
   const period = element("dd");
   period.append(entryDate(entry));
-  facts.append(element("dt", "", text("ui.period")), period);
-  facts.append(element("dt", "", text("ui.category")),
-    element("dd", "", entry.label || text("filters." + entry.category)));
-  if (entry.role) facts.append(element("dt", "", text("ui.role")), element("dd", "", entry.role));
-  overview.append(facts);
-  main.append(overview);
+  facts.append(fact(text("ui.period"), period));
+  facts.append(fact(text("ui.category"), element("dd", "", entry.label || text("filters." + entry.category))));
+  const role = entry.detailRole || entry.role;
+  if (role) facts.append(fact(text("ui.role"), element("dd", "", role)));
+  header.append(facts);
+  const actions = (entry.links || []).filter(item => item.url);
+  if (actions.length) {
+    const list = element("ul", "detail-actions");
+    for (const item of actions) {
+      const row = element("li");
+      const anchor = link("detail-action", item.label || item.url, item.url);
+      if (/\.pdf$/i.test(item.url) || /^https?:/.test(item.url)) {
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+      }
+      row.append(anchor);
+      list.append(row);
+    }
+    header.append(list);
+  }
+  main.append(header);
   for (const block of entry.sections || []) {
-    if (!block.text?.trim()) continue;
-    const node = section(block.title);
-    node.append(element("p", "detail-copy", block.text));
-    main.append(node);
+    const node = detailSection(block);
+    if (node) main.append(node);
   }
   if (entry.qa?.length) {
     const node = section(text("ui.projectDetails"));
@@ -195,16 +302,6 @@ function showDetail() {
     figure.append(asset);
     if (media.caption) figure.append(element("figcaption", "", media.caption));
     main.append(figure);
-  }
-  if (entry.links?.length) {
-    const list = element("ul", "resource-links");
-    for (const item of entry.links) {
-      if (!item.url) continue;
-      const row = element("li");
-      row.append(link("", item.label || item.url, item.url));
-      list.append(row);
-    }
-    if (list.childElementCount) main.append(list);
   }
   const children = childrenOf(entry.id);
   if (children.length) {

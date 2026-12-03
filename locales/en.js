@@ -822,7 +822,7 @@ const english = {
           "heading": "Brief: 1,565 variables, 123 samples",
           "blocks": [
             {
-              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find which of **1,565 variables** (semiconductor shipments and revenue, economic indicators, customer wafer input, company financials) move ahead of demand. My role here was closer to **explaining and applying** the causal method refined in the SK hynix PoC."
+              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find which of **1,565 variables** (semiconductor shipments and revenue, economic indicators, customer wafer input, company financials) move ahead of demand. This was a study-style PoC: I **explained the causal method** refined in the SK hynix PoC **and demonstrated it on their data**, and the client looked into applying it to its own data."
             },
             {
               "p": "Missing-data analysis showed the variable pool only became usable from 2015, leaving **123 monthly samples** to work with."

@@ -193,7 +193,7 @@ html[lang="ko"] .profile-description { word-break: keep-all; }
 .detail-section-body > * + * { margin-top: 20px; }
 .detail-items { max-width: 42rem; margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .detail-items li { position: relative; padding-left: 18px; font-size: 0.9375rem; color: var(--body); line-height: 1.75; word-break: keep-all; }
-.detail-items li::before { content: ""; position: absolute; left: 2px; top: 0.85em; width: 6px; height: 1.5px; background: var(--accent); }
+.detail-items li::before { content: ""; position: absolute; left: 2px; top: 0.8em; width: 6px; height: 2px; background: var(--accent); }
 .detail-section + .content-section { margin-top: 0; padding-top: 28px; border-top: 1px solid var(--line); }
 
 /* Paper figures open at full size in a new tab. */
@@ -292,7 +292,7 @@ html[lang="ko"] .profile-description { word-break: keep-all; }
 }
 
 
-.detail-facts { display: flex; flex-wrap: wrap; gap: 20px 48px; margin: 32px 0 0; }
+.detail-facts { display: flex; flex-wrap: wrap; gap: 20px 40px; margin: 32px 0 0; }
 .detail-fact { display: grid; align-content: start; gap: 6px; min-width: 0; }
 .detail-facts dt { color: var(--muted); font-size: 0.75rem; font-weight: 500; }
 .detail-facts dd { margin: 0; color: var(--ink); font-size: 0.9375rem; word-break: keep-all; }

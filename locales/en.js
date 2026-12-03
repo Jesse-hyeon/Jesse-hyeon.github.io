@@ -112,11 +112,10 @@ const english = {
       summary: "Best Paper Award for a framework that turns time-series causal discovery results into interpretable price-driver signals",
       projectTitle: "Causal Discovery Research",
       projectSummary: "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
-      detailRole: "First author · Led the full research process",
+      detailRole: "First author · End-to-end research",
       skills: ["LPCMCI", "Tigramite", "Python"],
       domain: "Commodity prices · Time series",
       sections: [
-        { title: "Paper", text: "A Dynamic Driver Contribution Framework Based on LPCMCI for Practical Interpretation of Time-Series Causal Discovery Results\nKADS 2026 Summer Conference · Best Paper Award\nAs first author, led everything from the idea and score design to implementation, experiments, and writing" },
         { title: "Problem", text: "The conditional independence test statistic (val) produced by PCMCI-family causal discovery shows how clearly two variables are linked, but not how much a driver actually moved at a given point in time or in which direction. That makes it hard to answer practical questions such as why prices rose this month." },
         {
           title: "Approach",

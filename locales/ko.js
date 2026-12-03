@@ -41,6 +41,7 @@ const korean = {
     "metaRole": "Role",
     "metaMethods": "Methods",
     "metaDomain": "Domain",
+    "metaPaper": "Paper",
     "period": "진행 기간",
     "skills": "핵심 기술",
     "domain": "도메인",
@@ -114,7 +115,10 @@ const korean = {
     },
     "causal-discovery": {
       "title": "한국데이터사이언스학회 우수논문상",
-      "subtitle": "LPCMCI 기반 동적 요인 기여 점수 연구",
+      "paper": {
+        "title": "시계열 인과발견 결과의 실무적 해석을 위한 LPCMCI 기반 동적 요인 기여 프레임워크",
+        "venue": "2026 한국데이터사이언스학회 하계종합학술대회 · 제1저자"
+      },
       "summary": "",
       "projectTitle": "인과발견 연구",
       "projectSummary": "LPCMCI 기반 동적 요인 기여 프레임워크로 구리 가격 변동 요인 해석",

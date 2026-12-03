@@ -41,6 +41,7 @@ const english = {
     metaRole: "Role",
     metaMethods: "Methods",
     metaDomain: "Domain",
+    metaPaper: "Paper",
     period: "Duration",
     skills: "Key skills",
     domain: "Domain",
@@ -114,7 +115,10 @@ const english = {
     },
     "causal-discovery": {
       "title": "Korean Association of Data Science (KADS) Best Paper Award",
-      "subtitle": "An LPCMCI-Based Dynamic Driver Contribution Score",
+      "paper": {
+        "title": "A Dynamic Driver Contribution Framework Based on LPCMCI for Practical Interpretation of Time-Series Causal Discovery Results",
+        "venue": "KADS 2026 Summer Conference · First author"
+      },
       "summary": "",
       "projectTitle": "Causal Discovery Research",
       "projectSummary": "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",

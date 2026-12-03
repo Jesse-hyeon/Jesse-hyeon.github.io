@@ -188,7 +188,7 @@ html[lang="ko"] .profile-description { word-break: keep-all; }
 .article-title { font-size: clamp(1.625rem, 2.6vw, 2rem); font-weight: 700; line-height: 1.35; letter-spacing: -0.03em; text-wrap: balance; }
 .article-subtitle { display: block; }
 .detail-header { padding-bottom: 28px; border-bottom: 1px solid var(--line); scroll-margin-top: 96px; }
-.detail-facts { display: flex; flex-wrap: wrap; gap: 16px 48px; margin: 28px 0 0; }
+.detail-facts { display: flex; flex-wrap: wrap; gap: 16px 32px; margin: 28px 0 0; }
 .detail-fact { display: grid; align-content: start; gap: 6px; min-width: 0; }
 .detail-facts dd { display: flex; align-items: baseline; gap: 6px; margin: 0; color: var(--ink); font-size: 0.875rem; line-height: 1.5; word-break: keep-all; }
 .meta-corner { flex: none; width: 7px; height: 7px; border-left: 1px solid #9a9a9a; border-bottom: 1px solid #9a9a9a; transform: translateY(-2px); }
@@ -318,3 +318,10 @@ html[lang="ko"] .profile-description { word-break: keep-all; }
 .article-copy { white-space: pre-line; }
 /* One PDF link at a time: the contents rail on wide screens, the end-of-article button when the rail is hidden. */
 @media (min-width: 1024px) { .article-body > .detail-actions { display: none; } }
+/* Paper citation sits directly above the framework figure it introduces. */
+.article-paper { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 16px; margin-top: 32px; }
+.article-paper-label { margin: 0; padding-top: 3px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.article-paper-title { margin: 0; font-size: 0.9375rem; font-weight: 600; line-height: 1.6; color: var(--ink); word-break: keep-all; text-wrap: pretty; }
+.article-paper-venue { margin: 4px 0 0; font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
+.article-paper + .article-hero { margin-top: 16px; }
+@media (max-width: 560px) { .article-paper { grid-template-columns: minmax(0, 1fr); gap: 6px; } }

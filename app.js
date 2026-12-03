@@ -323,6 +323,15 @@ function showDetail() {
   if (entry.domain) facts.append(metaItem(text("ui.metaDomain"), entry.domain));
   header.append(facts);
   article.append(header);
+  if (entry.paper?.title) {
+    const paper = element("div", "article-paper");
+    paper.append(element("p", "article-paper-label", text("ui.metaPaper")));
+    const body = element("div", "article-paper-body");
+    body.append(element("p", "article-paper-title", entry.paper.title));
+    if (entry.paper.venue) body.append(element("p", "article-paper-venue", entry.paper.venue));
+    paper.append(body);
+    article.append(paper);
+  }
   if (entry.hero?.src) article.append(articleFigure(entry.hero, "article-figure article-hero"));
 
   const tocItems = [{ id: "overview", label: entry.overviewTitle || text("ui.overview") }];

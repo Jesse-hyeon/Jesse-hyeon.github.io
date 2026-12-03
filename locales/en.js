@@ -541,10 +541,10 @@ const english = {
     "impactive-ai": {
       "title": "Impactive-ai Causal Analysis Solution Planning and Development",
       "summary": "Turned the Impact Score into the causal analysis chart of a commodity price forecasting product",
-      "detailRole": "Causal analysis chart",
+      "detailRole": "Scoring logic · Chart UI",
       "skills": [
-        "Impact Score",
-        "Causal analysis"
+        "Constraint-based causal discovery",
+        "Impact Score"
       ],
       "domain": "Commodity price forecasting",
       "source": {
@@ -574,7 +574,7 @@ const english = {
           "heading": "What I built: an Impact Score chart by factor",
           "blocks": [
             {
-              "p": "I built the **causal analysis chart** in the product's detailed analysis view. For each month it groups the factors that pushed the price up or down into supply, demand, macro, inventory, index, FX and other, stacked above and below zero."
+              "p": "I owned the scoring logic and chart UI of the **causal analysis chart** in the product's detailed analysis view, computing per-factor Impact Scores on a causal structure found with constraint-based discovery and visualizing them. For each month it groups the factors that pushed the price up or down into supply, demand, macro, inventory, index, FX and other, stacked above and below zero."
             },
             {
               "list": [

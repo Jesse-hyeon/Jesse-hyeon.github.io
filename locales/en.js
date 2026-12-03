@@ -107,12 +107,19 @@ const english = {
     },
     "causal-discovery": {
       title: "Korean Association of Data Science (KADS) Best Paper Award",
-      summary: "Best Paper Award for causal discovery research",
+      summary: "Best Paper Award for a framework that turns time-series causal discovery results into interpretable price-driver signals",
       projectTitle: "Causal Discovery Research",
-      projectSummary: "Research and writing on causal discovery",
+      projectSummary: "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
       sections: [
-        { title: "Conference", text: "Korean Association of Data Science (KADS) Summer Conference" },
-        { title: "Authorship", text: "First author" },
+        { title: "Paper", text: "A Dynamic Driver Contribution Framework Based on LPCMCI for Practical Interpretation of Time-Series Causal Discovery Results\nKADS 2026 Summer Conference · Best Paper Award" },
+        { title: "Authorship", text: "First author\nLed the full process: idea, score design, implementation, experiments, and writing" },
+        { title: "Problem", text: "The conditional independence test statistic (val) produced by PCMCI-family causal discovery shows how clearly two variables are linked, but not how much a driver actually moved at a given point in time or in which direction. That makes it hard to answer practical questions such as why prices rose this month." },
+        { title: "Approach", text: "Ran LPCMCI, which accounts for latent confounders, over 36-month sliding windows to capture causal structure that shifts over time\nDesigned a dynamic driver contribution score: each lagged edge's val multiplied by the driver's within-window standardized value at that lag\nAggregated the scores into demand, supply, inventory, and macro groups to decompose monthly price movements" },
+        { title: "Results", text: "Compared each score against the actual month-over-month change in copper prices. Versus the val-only score:\nPearson correlation 0.16 → 0.75\nSpearman correlation 0.20 → 0.68\nDirectional agreement 62% → 75%\nBy group, inventory (76.5%) and demand (75.3%) appeared most often in explaining price movements." },
+        { title: "Data & tools", text: "13 monthly time series including LME copper spot price, Jan 2016–Aug 2025 (116 months)\nPython, Tigramite (LPCMCI, ParCorr)" },
+      ],
+      links: [
+        { label: "Read the paper (PDF, Korean)", url: "./assets/papers/KADS2026_LPCMCI_Dynamic_Driver_Contribution.pdf" },
       ],
     },
     "sk-hynix-phase-2": {

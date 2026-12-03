@@ -427,8 +427,186 @@ const english = {
       summary: "",
     },
     "sk-hynix-phase-1": {
-      title: "SK hynix Phase 1 PoC (Impactive AI Internship)",
-      summary: "An initial industrial AI PoC completed during the Impactive AI internship",
+      "title": "SK hynix Phase 1 PoC (Impactive AI Internship)",
+      "summary": "A first PoC that used causal analysis to find leading signals of sharp DRAM price moves",
+      "detailRole": "Causal analysis · Visualization",
+      "skills": [
+        "PCMCI",
+        "ParCorr",
+        "Python"
+      ],
+      "domain": "Semiconductors · DRAM prices",
+      "source": {
+        "label": "Client",
+        "title": "SK hynix",
+        "venue": "Impactive AI data science team · quarterly DRAM ASP data"
+      },
+      "hero": {
+        "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
+        "width": 1764,
+        "height": 410,
+        "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
+        "caption": "Causal feature selection framework: data analysis, modeling, finalized feature set."
+      },
+      "sections": [
+        {
+          "title": "Brief",
+          "heading": "Brief: find the variables that warn of sharp DRAM price moves",
+          "blocks": [
+            {
+              "p": "SK hynix asked for two things to forecast quarterly DRAM average selling price (ASP): a search for the best ML/DL model, and **causal analysis to select key variables at each point in time**. The targets were a next-quarter (M+3) error under 10% and selection logic that **practitioners would agree with**."
+            },
+            {
+              "p": "I owned the causal analysis: I designed the method and **proposed and built the visual formats** so that practitioners could read the results directly."
+            },
+            {
+              "list": [
+                "**Risk signals:** variables found by causal analysis that move ahead of sharp price changes",
+                "**Predictive features:** variables that improve accuracy, found with xAI (Integrated Gradients)",
+                "**Final features:** model inputs chosen by combining both analyses with domain feedback"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Method",
+          "heading": "Method: filtering for usable variables with causal and correlation coefficients",
+          "blocks": [
+            {
+              "list": [
+                "Used **PCMCI** (conditional independence tests with ParCorr) to estimate which variables lead DRAM ASP, with their **lag and causal coefficient**.",
+                "Ran correlation analysis alongside and kept only variables whose causal and regression coefficients **had the same sign**.",
+                "When several lags shared the sign, kept **the lag with the largest causal coefficient**."
+              ]
+            },
+            {
+              "p": "With these rules I ran three analyses: **point-in-time** (for a given forecast quarter), **turning point** (where prices broke), and **regime** (comparing past surges and drops)."
+            }
+          ]
+        },
+        {
+          "title": "Point in time",
+          "heading": "Point in time: leading variables for the 2022 Q4 forecast",
+          "blocks": [
+            {
+              "p": "Using 2017 Q4–2022 Q3 data, I identified the variables that mattered ahead of 2022 Q4. **Oversupply signals** such as total inventory (−0.86) and quarterly industry inventory value (−0.86) appeared together with **weakening demand** such as DRAM revenue, pointing to a sharp drop."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/point-in-time-2022q4.webp",
+                  "width": 1914,
+                  "height": 682,
+                  "alt": "Timeline from 2021 Q4 to 2022 Q2 placing each variable that influenced DRAM ASP at its lag with its causal coefficient; red is positive, blue negative.",
+                  "caption": "Leading variables by lag; red is a positive and blue a negative causal link."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Turning point",
+          "heading": "Turning point: the signals before the 2022 Q3 drop",
+          "blocks": [
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/dram-asp-downturn.webp",
+                  "width": 1484,
+                  "height": 384,
+                  "alt": "DRAM ASP from 2020 Q1 to 2024 Q3 with the 2022 Q2–2023 Q2 downturn shaded.",
+                  "caption": "DRAM ASP and the 2022–2023 downturn."
+                }
+              ]
+            },
+            {
+              "p": "Anchoring on the 2022 Q3 break, I traced which causes moved first and read them as demand or supply. DRAM market revenue, for instance, peaked in 2022 Q1 and turned down a quarter before prices did."
+            },
+            {
+              "chart": {
+                "type": "bars",
+                "title": "Main causes of the 2022 Q3 drop",
+                "tag": "|causal coef.|",
+                "rowLabel": "Variable",
+                "valueLabel": "Coefficient size",
+                "detailLabel": "Type · lag · sign",
+                "max": 1,
+                "groups": [
+                  {
+                    "label": "DRAM revenue",
+                    "values": [
+                      0.79
+                    ],
+                    "detail": "Demand · t−1 · +"
+                  },
+                  {
+                    "label": "Global DRAM supply",
+                    "values": [
+                      0.74
+                    ],
+                    "detail": "Supply · t−3 · −"
+                  },
+                  {
+                    "label": "Desktop PC bit demand",
+                    "values": [
+                      0.64
+                    ],
+                    "detail": "Demand · t−1 · +"
+                  },
+                  {
+                    "label": "MCU days of inventory",
+                    "values": [
+                      0.61
+                    ],
+                    "detail": "Supply · t−3 · −"
+                  }
+                ]
+              }
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/asp-vs-revenue.webp",
+                  "width": 2048,
+                  "height": 758,
+                  "alt": "Quarterly DRAM ASP and DRAM revenue; revenue turns down after 2022 Q1 and ASP follows, annotated with a causal coefficient of +0.79.",
+                  "caption": "DRAM revenue (orange) turns first and ASP (blue) follows; causal coefficient +0.79."
+                },
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/causal-graph-2022q3.webp",
+                  "width": 1746,
+                  "height": 1174,
+                  "alt": "Lagged causal graph from t−3 to t among ASP, desktop PC bit demand, IDM inventory, industry operating income and global supply; edge colour shows the sign and size of the ParCorr statistic.",
+                  "caption": "Lagged causal graph at 2022 Q3 (PCMCI, ParCorr)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Regimes",
+          "heading": "Regimes: what drives surges and drops",
+          "blocks": [
+            {
+              "p": "I counted how often each variable appeared in past surges (2016 Q4–2017 Q2, 2023 Q4–2024 Q2) and drops (2019 Q1–Q3, 2022 Q3–2023 Q1). A variable counted as a surge or drop driver only if it was **selected in at least 40% of that regime's analysis points** and appeared **at least 20 points more often than in the other regimes**."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/surge-drivers.webp",
+                  "width": 2048,
+                  "height": 720,
+                  "alt": "Timeline of surge drivers from t−3 to t−1 with average causal coefficients, including IDM inventory (0.73), end-user spending (0.72) and industry operating income (0.69) at t−1.",
+                  "caption": "Surge drivers and their average causal coefficients; falling inventory and rising end-user spending lead by a quarter."
+                }
+              ]
+            },
+            {
+              "p": "In drops, **supply expansion** variables such as production-based supply (0.75) and total DRAM shipments kept appearing two to three quarters ahead."
+            }
+          ]
+        }
+      ]
     },
     "sk-siltron": {
       title: "SK Siltron Project PoC",

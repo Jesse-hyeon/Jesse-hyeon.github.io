@@ -316,3 +316,5 @@ html[lang="ko"] .profile-description { word-break: keep-all; }
 .article-figure + .article-copy, .article-figure + .chart-card { margin-top: 32px; }
 .detail-header + .article-section { margin-top: 36px; padding-top: 0; border-top: 0; }
 .article-copy { white-space: pre-line; }
+/* One PDF link at a time: the contents rail on wide screens, the end-of-article button when the rail is hidden. */
+@media (min-width: 1024px) { .article-body > .detail-actions { display: none; } }

@@ -145,6 +145,9 @@ const korean = {
           "blocks": [
             {
               "p": "공식 동아리가 아니라, 악기 연주와 노래를 좋아하는 친구들이 모여 **직접 공연을 만든** 활동입니다."
+            },
+            {
+              "p": "저는 **건반**을 맡았고, **약 120석** 규모의 공연을 **두 차례** 열었습니다."
             }
           ]
         },
@@ -164,6 +167,62 @@ const korean = {
           ]
         },
         {
+          "title": "1차 공연",
+          "heading": "1차 공연",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/sabong-band/first-1.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "1차 공연 무대에서 악기를 들고 찍은 단체 사진"
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "2차 공연",
+          "heading": "2차 공연",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "title": "합주 사진",
           "heading": "합주 사진",
           "blocks": [
@@ -171,58 +230,26 @@ const korean = {
               "gallery": [
                 {
                   "src": "",
-                  "width": 16,
-                  "height": 9,
+                  "width": 3,
+                  "height": 2,
                   "alt": ""
                 },
                 {
                   "src": "",
-                  "width": 16,
-                  "height": 9,
+                  "width": 3,
+                  "height": 2,
                   "alt": ""
                 }
               ]
             }
           ]
-        },
+        }
+      ],
+      "detailRole": "건반 · 공연 기획",
+      "links": [
         {
-          "title": "공연 사진",
-          "heading": "공연 사진",
-          "blocks": [
-            {
-              "gallery": [
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "공연 영상",
-          "heading": "공연 영상",
-          "blocks": [
-            {
-              "gallery": [
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": "",
-                  "placeholder": "YouTube 링크 준비 중"
-                }
-              ]
-            }
-          ]
+          "label": "공연 영상 보기 (YouTube)",
+          "url": "https://www.youtube.com/@thesabong/videos"
         }
       ]
     },

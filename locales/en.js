@@ -145,6 +145,9 @@ const english = {
           "blocks": [
             {
               "p": "Not an official club: friends who enjoy playing and singing came together to **make our own shows**."
+            },
+            {
+              "p": "I played **keyboard**, and we staged **two shows** of about **120 seats**."
             }
           ]
         },
@@ -164,6 +167,62 @@ const english = {
           ]
         },
         {
+          "title": "First show",
+          "heading": "First show",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/sabong-band/first-1.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "Group photo with instruments on stage at the first show"
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Second show",
+          "heading": "Second show",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 2,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "title": "Rehearsal photos",
           "heading": "Rehearsal photos",
           "blocks": [
@@ -171,58 +230,26 @@ const english = {
               "gallery": [
                 {
                   "src": "",
-                  "width": 16,
-                  "height": 9,
+                  "width": 3,
+                  "height": 2,
                   "alt": ""
                 },
                 {
                   "src": "",
-                  "width": 16,
-                  "height": 9,
+                  "width": 3,
+                  "height": 2,
                   "alt": ""
                 }
               ]
             }
           ]
-        },
+        }
+      ],
+      "detailRole": "Keyboard · Event planning",
+      "links": [
         {
-          "title": "Performance photos",
-          "heading": "Performance photos",
-          "blocks": [
-            {
-              "gallery": [
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Performance videos",
-          "heading": "Performance videos",
-          "blocks": [
-            {
-              "gallery": [
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": "",
-                  "placeholder": "YouTube link coming soon"
-                }
-              ]
-            }
-          ]
+          "label": "Watch the performances (YouTube)",
+          "url": "https://www.youtube.com/@thesabong/videos"
         }
       ]
     },

@@ -202,6 +202,16 @@ const english = {
             }
           ]
         }
+      ],
+      "links": [
+        {
+          "label": "2023 performance (YouTube)",
+          "url": "https://www.youtube.com/watch?v=5SFd6tbXEw4&t=377s"
+        },
+        {
+          "label": "2024 performance (YouTube)",
+          "url": "https://www.youtube.com/watch?v=atCg1DYnSHM&t=2s"
+        }
       ]
     },
     "causal-x": {

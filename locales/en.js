@@ -1153,8 +1153,88 @@ const english = {
       summary: "",
     },
     "g-star-award": {
-      title: "G-star Startup Competition — Top Excellence Award",
-      summary: "",
+      "title": "G-star Startup Competition — Top Excellence Award",
+      "summary": "commit, a service that helps students learn for themselves instead of outsourcing their thinking to AI",
+      "detailRole": "PM · Planning · Frontend · Pitch",
+      "domain": "EdTech · AI learning tool",
+      "source": {
+        "label": "Competition",
+        "title": "G-STAR Startup Competition",
+        "venue": "commit · Team of three · Nov 2025 · Top Excellence Award"
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: getting answers without learning",
+          "blocks": [
+            {
+              "p": "More students hand everything from assignments to exam preparation to AI. In a University of Pennsylvania study, students using GPT scored 48% higher on practice work but **17% lower on exams** taken without AI."
+            },
+            {
+              "quote": "What students need is not a smarter AI but a tool designed to keep them the ones doing the learning."
+            }
+          ]
+        },
+        {
+          "title": "Service",
+          "heading": "Service: supporting remembering, understanding and applying",
+          "blocks": [
+            {
+              "list": [
+                "**Remember:** course-level study history and concept-level understanding at a glance",
+                "**Understand:** upload a PDF to get quick notes beside it, and drag to ask about any passage",
+                "**Apply:** custom quizzes with chosen length, type and difficulty",
+                "**Knowledge tree:** structures how basic and advanced concepts connect"
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/dashboard.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "commit's course screen showing courses, understanding by concept and a yearly study log",
+                  "caption": "Course screen: understanding and study history"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/knowledge-tree.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Knowledge tree splitting hallucinogens, stimulants and depressants by class and mechanism",
+                  "caption": "Knowledge tree: concept structure of study material"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "My role",
+          "heading": "My role: from problem to screens",
+          "blocks": [
+            {
+              "list": [
+                "**Problem definition, research and service planning**",
+                "**Service flow and UX:** my main focus; I worked with the designer and wrote the **screen definitions and specifications**",
+                "**Frontend development** (teammates handled core features and backend)",
+                "**Pitching**"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Result",
+          "heading": "Result",
+          "blocks": [
+            {
+              "p": "The project received the **Top Excellence Award** at the G-STAR Startup Competition."
+            }
+          ]
+        }
+      ]
     },
     "demo-day-award": {
       title: "Startup Demo Day — Top Excellence Award",

@@ -1336,8 +1336,31 @@ const english = {
       ]
     },
     "rpm-award-2025": {
-      title: "RPM Startup Competition — Excellence Award",
-      summary: "",
+      "title": "RPM Startup Competition — Excellence Award",
+      "summary": "Entered with the learning service commit",
+      "detailRole": "PM · Planning · Frontend · Pitch",
+      "domain": "EdTech · AI learning tool",
+      "source": {
+        "label": "Competition",
+        "title": "RPM Startup Competition",
+        "venue": "commit · Nov 2025 · Excellence Award"
+      },
+      "sections": [
+        {
+          "title": "Overview",
+          "heading": "Overview",
+          "blocks": [
+            {
+              "p": "We entered **commit**, a service that helps students learn for themselves instead of outsourcing their thinking to AI, and received the **Excellence Award**. The problem, features and my role are described on the page for the G-STAR competition, entered around the same time."
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "g-star-award"
+        }
+      ]
     },
     "404-edition": {
       title: "404 Edition",

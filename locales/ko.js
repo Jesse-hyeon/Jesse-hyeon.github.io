@@ -1337,7 +1337,30 @@ const korean = {
     },
     "rpm-award-2025": {
       "title": "RPM 창업경진대회 우수상",
-      "summary": ""
+      "summary": "학습 서비스 commit으로 참가",
+      "detailRole": "PM · 기획 · 프론트엔드 · 피칭",
+      "domain": "에듀테크 · AI 학습 도구",
+      "source": {
+        "label": "Competition",
+        "title": "RPM 창업경진대회",
+        "venue": "commit · 2025.11 · 우수상"
+      },
+      "sections": [
+        {
+          "title": "개요",
+          "heading": "개요",
+          "blocks": [
+            {
+              "p": "AI에게 생각을 맡기지 않고 스스로 학습하도록 돕는 서비스 **commit**으로 참가해 **우수상**을 받았습니다. 문제 정의와 기능, 맡은 역할은 비슷한 시기에 참가한 G-STAR 창업경진대회 페이지에 정리했습니다."
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "g-star-award"
+        }
+      ]
     },
     "404-edition": {
       "title": "404 Edition",

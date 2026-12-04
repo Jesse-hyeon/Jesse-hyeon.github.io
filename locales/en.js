@@ -135,8 +135,96 @@ const english = {
       ]
     },
     "sabong-band": {
-      title: "Sabong Band — Performance Planning & Participation",
-      summary: "",
+      "title": "Sabong Band — Performance Planning & Participation",
+      "summary": "Band performances planned and staged by friends who love music",
+      "domain": "Event planning · Music",
+      "sections": [
+        {
+          "title": "About",
+          "heading": "About",
+          "blocks": [
+            {
+              "p": "Not an official club: friends who enjoy playing and singing came together to **make our own shows**."
+            }
+          ]
+        },
+        {
+          "title": "What we did",
+          "heading": "What we did",
+          "blocks": [
+            {
+              "list": [
+                "**Planning** the show",
+                "**Booking the venue**",
+                "**Design** and decorating the space",
+                "**Sound setup**",
+                "Rehearsals and the **performance**"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rehearsal photos",
+          "heading": "Rehearsal photos",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Performance photos",
+          "heading": "Performance photos",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Performance videos",
+          "heading": "Performance videos",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": "",
+                  "placeholder": "YouTube link coming soon"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "choir-competition": {
       "title": "College Choir Competition — Music Director",

@@ -136,7 +136,95 @@ const korean = {
     },
     "sabong-band": {
       "title": "사봉밴드 공연 기획 및 참여",
-      "summary": ""
+      "summary": "음악을 좋아하는 친구들과 직접 기획하고 연 밴드 공연",
+      "domain": "공연 기획 · 음악",
+      "sections": [
+        {
+          "title": "소개",
+          "heading": "소개",
+          "blocks": [
+            {
+              "p": "공식 동아리가 아니라, 악기 연주와 노래를 좋아하는 친구들이 모여 **직접 공연을 만든** 활동입니다."
+            }
+          ]
+        },
+        {
+          "title": "한 일",
+          "heading": "한 일",
+          "blocks": [
+            {
+              "list": [
+                "공연 **기획**",
+                "**장소 예약**",
+                "**디자인**과 공간 꾸미기",
+                "**음향 세팅**",
+                "합주와 **공연** 진행"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "합주 사진",
+          "heading": "합주 사진",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "공연 사진",
+          "heading": "공연 사진",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "공연 영상",
+          "heading": "공연 영상",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": "",
+                  "placeholder": "YouTube 링크 준비 중"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "choir-competition": {
       "title": "학부합창대회 음악 디렉터",

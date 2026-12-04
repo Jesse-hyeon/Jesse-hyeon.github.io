@@ -1484,8 +1484,124 @@ const english = {
       ]
     },
     "404-edition": {
-      title: "404 Edition",
-      summary: "",
+      "title": "404 Edition",
+      "summary": "A branding project creating football kits that don't exist, using generative AI",
+      "detailRole": "Planning · Image generation · Branding",
+      "skills": [
+        "Midjourney",
+        "Runway",
+        "Figma"
+      ],
+      "domain": "Generative AI · Branding · Social content",
+      "sections": [
+        {
+          "title": "Start",
+          "heading": "Start: wanting to use new tools well",
+          "blocks": [
+            {
+              "p": "A **hobby project** started when image-generating AI was booming, out of a wish to make good use of new services such as Midjourney and Runway."
+            }
+          ]
+        },
+        {
+          "title": "Concept",
+          "heading": "Concept: 404, kits that don't exist",
+          "blocks": [
+            {
+              "quote": "If 404 means 'not found', let's make kits that don't exist."
+            },
+            {
+              "p": "The name stands for an **Unfound Vision**: not merely something unseen but a space no one has seen yet. We imagined pairings that never happened, such as Chelsea meeting Mercedes-Benz. These are personal concept works, unaffiliated with any club or brand."
+            }
+          ]
+        },
+        {
+          "title": "Workflow",
+          "heading": "Workflow: one shared format",
+          "blocks": [
+            {
+              "list": [
+                "**Copy first:** post title, hashtags and caption",
+                "**Format:** feed (1080×1080) or story and reels (1080×1920)",
+                "**Storyboard:** images and text in swipe order, no design needed"
+              ]
+            },
+            {
+              "p": "Images were archived in one place and the selected ones finished into posts, with a **brand guideline** covering logo, color and naming."
+            }
+          ]
+        },
+        {
+          "title": "Works",
+          "heading": "Works",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 1,
+                  "height": 1,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "sw-festival": {
       title: "Smart SW Contest",

@@ -41,12 +41,14 @@
     { "list": ["목록 항목", "목록 항목"] },
     { "quote": "인용이나 핵심 한 문장" },
     { "chart": { } },
+    { "gallery": [ { "src": "", "width": 1, "height": 1, "alt": "" } ] },
     { "figures": [ { "src": "", "width": 16, "height": 9, "caption": "그림 설명" } ] }
   ]
 }
 ```
 
 - `figures`의 `src`를 비워 두면 같은 비율의 "이미지 준비 중" 칸이 자리를 잡습니다. 파일이 생기면 `src`만 채우면 됩니다.
+- `gallery`는 이미지 여러 장을 2열 격자로 놓습니다. 항목 형식은 `figures`와 같습니다.
 - `chart`는 두 형식입니다.
   - 여러 방식 비교: `series`(방식 이름, 강조할 하나에 `"emphasis": true`) + `groups`(지표별 `values`)
   - 단일 막대: `"type": "bars"` + `groups`(`label`, `values: [값]`, 선택 `detail`)

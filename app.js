@@ -281,7 +281,7 @@ function sectionBlocks(block) {
   return blocks;
 }
 function articleSection(block, number, numbered) {
-  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length || item.quote?.trim());
+  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length || item.gallery?.length || item.quote?.trim());
   if (!blocks.length) return null;
   const node = element("section", "article-section");
   node.id = "section-" + number;
@@ -294,6 +294,11 @@ function articleSection(block, number, numbered) {
       node.append(list);
     } else if (item.chart) node.append(chartCard(item.chart));
     else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
+    else if (item.gallery) {
+      const gallery = element("div", "article-gallery");
+      for (const image of item.gallery) gallery.append(articleFigure(image));
+      node.append(gallery);
+    }
     else if (item.quote) node.append(richText(element("blockquote", "article-quote"), item.quote));
   }
   return node;

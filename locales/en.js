@@ -1149,8 +1149,129 @@ const english = {
       summary: "Top Excellence Award at the Central Hackathon",
     },
     "likelion-hackathon-award": {
-      title: "Like Lion Central Hackathon — Top Excellence Award",
-      summary: "",
+      "title": "LikeLion Central Hackathon — Top Excellence Award",
+      "summary": "Eoulrim, an online seafood auction platform built from problems found on site",
+      "detailRole": "PM · Planning · Design drafts · CNN model · Presentation",
+      "skills": [
+        "CNN",
+        "Image Classification"
+      ],
+      "domain": "Seafood auctions · Computer vision",
+      "source": {
+        "label": "Competition",
+        "title": "LikeLion Central Hackathon",
+        "venue": "Team Mobeom Taxi · 6 members · Aug 2025 · Top Excellence Award"
+      },
+      "links": [
+        {
+          "label": "Watch the presentation (YouTube)",
+          "url": "https://www.youtube.com/watch?v=SWfwf7zuypk"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Approach",
+          "heading": "Approach: a technology you have to show first",
+          "blocks": [
+            {
+              "p": "The theme was connecting local economy and life with AI, and real user interviews were required. AI is a **technology push** that people do not yet know how to use, so instead of waiting for clear demand we chose to empathize and **build something to show**."
+            },
+            {
+              "quote": "AI is not a product but infrastructure. Focus on problems that technical barriers left unsolved, not on small conveniences."
+            }
+          ]
+        },
+        {
+          "title": "Field",
+          "heading": "Field: problems seen at the dawn auction",
+          "blocks": [
+            {
+              "p": "After studying seafood auctions, we went to Jukdo Market early in the morning to watch and interview practitioners, **testing desk research on site**."
+            },
+            {
+              "list": [
+                "**Fishers:** little pricing power or market information, and opaque handwritten trades",
+                "**Auction managers (cooperative):** no digital trade data and difficulty countering fraud",
+                "**Middlemen:** daily dawn visits, prices set by intuition, records kept by hand"
+              ]
+            },
+            {
+              "p": "In a 2023 cooperative study (228 respondents), the top reason for opposing online auctions was **difficulty checking quality**. That is what we set out to solve with AI."
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "heading": "Solution: a transparent, quick online auction",
+          "blocks": [
+            {
+              "list": [
+                "**Fishers:** register catches in standard units, see recent prices, set a minimum price",
+                "**Managers:** AI screens flounder photos for disease, and a person gives final approval",
+                "**Middlemen:** join live auctions and manage purchases"
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/fisher.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Fisher screens for registering catches and settling sales, with four packaging units",
+                  "caption": "Fisher screens: registration, minimum price, settlement"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/disease-check.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Manager review screen and the CNN structure for disease screening",
+                  "caption": "Manager screen: CNN disease screening"
+                }
+              ]
+            },
+            {
+              "p": "I built the screening model with a CNN, focusing on not discarding healthy fish through false disease calls, with a human check afterwards."
+            }
+          ]
+        },
+        {
+          "title": "My role",
+          "heading": "My role: everything but the backend",
+          "blocks": [
+            {
+              "list": [
+                "**Planning and PM**",
+                "**Field research and interviews**",
+                "**Design drafts**",
+                "**CNN disease screening model**",
+                "**Presentation**"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lessons",
+          "heading": "Lessons: build fast, decide together",
+          "blocks": [
+            {
+              "list": [
+                "A **prototype** before long documents lets everyone contribute to each other's work.",
+                "You have to see and hear a field problem in person to understand it.",
+                "Meetings are for **deciding**: set a goal, write notes beforehand, assign tasks."
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "likelion-leadership"
+        }
+      ]
     },
     "g-star-award": {
       "title": "G-star Startup Competition — Top Excellence Award",

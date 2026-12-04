@@ -140,7 +140,7 @@ const english = {
     },
     "choir-competition": {
       "title": "College Choir Competition — Music Director",
-      "summary": "Music direction for the 2023, 2024 and 2026 college choir competitions",
+      "summary": "Music direction for the 2023 and 2024 college choir competitions",
       "detailRole": "Music director",
       "skills": [
         "Cubase",
@@ -163,7 +163,7 @@ const english = {
           "heading": "Music work: from recording to mixing",
           "blocks": [
             {
-              "p": "I served as music director three times: **2023, 2024 and 2026**."
+              "p": "I served as music director twice: **2023 and 2024**."
             },
             {
               "list": [

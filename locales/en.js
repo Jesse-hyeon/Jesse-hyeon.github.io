@@ -944,8 +944,97 @@ const english = {
       ]
     },
     "sk-on": {
-      title: "SK ON Battery Demand Forecasting Project",
-      summary: "Participated in a battery demand forecasting project",
+      "title": "SK ON Battery Demand Forecasting Project",
+      "summary": "Exploring battery shipment forecasting through lagged causal analysis of production, shipments, sales and inventory",
+      "detailRole": "Early data analysis · Causal analysis",
+      "skills": [
+        "PCMCI",
+        "PCMCI+",
+        "LPCMCI",
+        "Tigramite"
+      ],
+      "domain": "EV batteries · Demand forecasting",
+      "source": {
+        "label": "Client",
+        "title": "SK On",
+        "venue": "Impactive AI Data Science team · Capstone design"
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: customers don't take what they ordered",
+          "blocks": [
+            {
+              "p": "Carmakers announce battery demand months ahead but often take a different amount. Taking more causes **stockouts**, taking less causes **overstock**, and batteries cannot be stored for long, so both are costly."
+            },
+            {
+              "p": "The goal was to forecast battery shipments per vehicle program (PGM). I handled the groundwork: **data analysis and causal analysis**."
+            }
+          ]
+        },
+        {
+          "title": "Data",
+          "heading": "Data: understanding unfamiliar data first",
+          "blocks": [
+            {
+              "p": "I organized shipments, vehicle production and sales from research firms, and customer demand announced at different points in time by PGM and month, converting cell counts to vehicle units. I also checked whether the data could explain the month-over-month changes reported by the business team."
+            },
+            {
+              "list": [
+                "**Driver map:** mapped factors that could affect battery demand and expanded it through conversations with practitioners.",
+                "**Launch effect:** major models showed a ramp-up for 10–11 months after launch, followed by a decline.",
+                "**Reliability of customer demand:** forecasts closer to the target month were nearer to actual shipments, to a degree that differed by PGM."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Causal analysis",
+          "heading": "Causal analysis: inventory worked the opposite way",
+          "blocks": [
+            {
+              "p": "I estimated lagged causal structure over production, sales, shipments and customer demand, plus two derived variables: **cumulative cell inventory** (shipments − production) and **cumulative vehicle inventory** (production − sales). Rather than relying on one model's p-values, I kept relationships found by **at least two of** PCMCI, PCMCI+ and LPCMCI and checked confidence intervals."
+            },
+            {
+              "quote": "Cell inventory and shipments seemed to rise together, but the causal model showed cumulative cell inventory having a negative effect on shipments two quarters later."
+            },
+            {
+              "p": "Lags and directions for the same variables differed by customer. I suspect differences such as export versus domestic share, a hypothesis that still needs validation through interviews."
+            },
+            {
+              "figures": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "caption": "Lagged causal graph around battery shipments"
+                }
+              ]
+            },
+            {
+              "p": "**Limitations:** with monthly data the sample was small and p-values were unstable, and because the algorithms disagreed, filtering some relationships involved my own judgment."
+            }
+          ]
+        },
+        {
+          "title": "Baseline",
+          "heading": "Baseline: probing what could be forecast",
+          "blocks": [
+            {
+              "p": "Many PGMs had fewer than 100 rows and only internal variables were available, so modeling stopped at **baseline exploration**. Comparing univariate, tree, kernel and linear models showed that the best family differed by PGM. External variables and model refinement were left for follow-on work."
+            }
+          ]
+        },
+        {
+          "title": "Lessons",
+          "heading": "Lessons: working inside a closed network",
+          "blocks": [
+            {
+              "p": "The analysis had to be done on the client's **internal network**. No LLM was available inside; at most, short outputs obtained outside could be carried in. `pip install` did not work, so packages were brought in as wheel files. I learned that **checking environment constraints and planning around them** matters as much as the analysis method."
+            }
+          ]
+        }
+      ]
     },
     "commax-demand-forecasting": {
       title: "COMMAX Demand Forecasting Project",

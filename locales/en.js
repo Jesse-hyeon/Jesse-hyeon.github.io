@@ -1636,15 +1636,126 @@ const english = {
         },
         {
           "title": "Groom",
-          "heading": "② Groom: setlists and sheet music for bands",
+          "heading": "② Groom: scattered sheet music in one place",
           "blocks": [
             {
-              "p": "A service for **managing setlists and sheet music** for ensemble practice."
+              "p": "A **setlist and sheet music manager** for bands. In a **team of five**, I worked on planning, design and development."
+            },
+            {
+              "p": "In a survey of 178 people, three in five used digital sheet music, yet more than half did not store it. Over 91% of teams shared it through **KakaoTalk**, where files soon expired and chord changes had to be redone."
             },
             {
               "list": [
-                "**Team:** Groom (5 members)",
-                "**My role:** planning, design and development"
+                "**Library:** search by title, version and key, in list or gallery view",
+                "**Setlists:** group songs, track what was played when, and export to PDF",
+                "**Members:** invite to a workspace with a code"
+              ]
+            },
+            {
+              "p": "The first target was **church praise teams**, which meet most often and regularly. Before launch we **tested the idea for two months with the features built as a Notion page**, and all five participating teams kept using it."
+            }
+          ]
+        },
+        {
+          "title": "Screens",
+          "heading": "Groom: from whiteboard to current version",
+          "blocks": [
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/whiteboard.webp",
+                  "width": 1080,
+                  "height": 1440,
+                  "alt": "Hand-drawn sketches of sign-up, library and group screens on a whiteboard",
+                  "caption": "Early screen sketches"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/mvp.webp",
+                  "width": 761,
+                  "height": 423,
+                  "alt": "Early library screen for selecting scores into a setlist",
+                  "caption": "MVP sheet music library"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/current.webp",
+                  "width": 1600,
+                  "height": 689,
+                  "alt": "Current library with score thumbnails, search and key filter",
+                  "caption": "Library in the current version"
+                }
+              ]
+            },
+            {
+              "p": "The current version offers setlist PDF editing, chord transposition across 12 keys, a shared score library and member management."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/flow-1.webp",
+                  "width": 823,
+                  "height": 607,
+                  "alt": "Flow diagram of landing, onboarding and home screens",
+                  "caption": "Service flow: onboarding and home"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/flow-2.webp",
+                  "width": 873,
+                  "height": 814,
+                  "alt": "Flow diagram of library, setlist, member and settings screens",
+                  "caption": "Service flow: library, setlists, members"
+                }
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
               ]
             }
           ]

@@ -1603,8 +1603,53 @@ const korean = {
       ]
     },
     "sw-festival": {
-      "title": "스마트 SW 공모전",
-      "summary": ""
+      "title": "한동 SW Festival 스마트 SW 공모전 최우수상 2건",
+      "summary": "추천 종목 검증 서비스와 합주 콘티·악보 관리 서비스 Groom으로 각각 수상",
+      "detailRole": "기획 · 디자인 · 개발 · 발표",
+      "domain": "SW 융합 · 서비스 기획",
+      "source": {
+        "label": "Competition",
+        "title": "2024 한동 SW Festival 스마트 SW 공모전 (SW 융합 부문)",
+        "venue": "한동대학교 SW중심대학 · 2024.11 · 최우수상 2건"
+      },
+      "links": [
+        {
+          "label": "Groom 서비스 보기",
+          "url": "https://g-room.pages.dev/?landing=1#landing"
+        }
+      ],
+      "sections": [
+        {
+          "title": "추천 종목 검증",
+          "heading": "① 유튜브 추천 종목 검증: 리딩방 사기 예방",
+          "blocks": [
+            {
+              "p": "유튜브에서 과거에 추천한 종목이 **실제로 이후에 올랐는지** 확인할 수 있게 해, 리딩방 사기를 예방하려 한 서비스입니다."
+            },
+            {
+              "list": [
+                "**팀:** 똑똑한 개미 (2인)",
+                "**맡은 역할:** 서비스 기획, 발표"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Groom",
+          "heading": "② Groom: 합주 콘티와 악보 관리",
+          "blocks": [
+            {
+              "p": "합주에 필요한 **콘티와 악보를 관리**하는 서비스입니다."
+            },
+            {
+              "list": [
+                "**팀:** Groom (5인)",
+                "**맡은 역할:** 기획, 디자인, 개발"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "likelion-planning-track": {
       "title": "멋쟁이사자처럼 기획 트랙 수료",

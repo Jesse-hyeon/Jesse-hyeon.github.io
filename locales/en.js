@@ -1603,8 +1603,53 @@ const english = {
       ]
     },
     "sw-festival": {
-      title: "Smart SW Contest",
-      summary: "",
+      "title": "Handong SW Festival Smart SW Contest — Two Top Excellence Awards",
+      "summary": "Awarded for a stock-recommendation checker and for Groom, a setlist and sheet music manager",
+      "detailRole": "Planning · Design · Development · Presentation",
+      "domain": "Software convergence · Service planning",
+      "source": {
+        "label": "Competition",
+        "title": "2024 Handong SW Festival Smart SW Contest (SW Convergence)",
+        "venue": "Handong University SW-centered College · Nov 2024 · Two Top Excellence Awards"
+      },
+      "links": [
+        {
+          "label": "Visit Groom",
+          "url": "https://g-room.pages.dev/?landing=1#landing"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Stock checker",
+          "heading": "① Checking YouTube stock picks: preventing stock-tip scams",
+          "blocks": [
+            {
+              "p": "A service to check whether stocks recommended on YouTube **actually rose afterwards**, aimed at preventing stock-tip chat room scams."
+            },
+            {
+              "list": [
+                "**Team:** Smart Ants (2 members)",
+                "**My role:** service planning and presentation"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Groom",
+          "heading": "② Groom: setlists and sheet music for bands",
+          "blocks": [
+            {
+              "p": "A service for **managing setlists and sheet music** for ensemble practice."
+            },
+            {
+              "list": [
+                "**Team:** Groom (5 members)",
+                "**My role:** planning, design and development"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "likelion-planning-track": {
       title: "Completed the Like Lion Planning Track",

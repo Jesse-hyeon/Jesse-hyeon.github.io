@@ -92,11 +92,47 @@ const english = {
       summary: "G-STAR Startup Competition Gyeongsangbuk-do Governor's Award and multiple campus startup competition awards",
     },
     "impactive-internship": {
-      title: "Impactive AI Internship",
-      summary: "Participated in planning and developing a causal analysis solution for SK hynix, SK Siltron, SK ON, and COMMAX",
-      sections: [
-        { title: "Responsibilities", text: "Participated in SK hynix Phase 1 and 2 and SK Siltron industrial AI PoCs\nParticipated in SK ON battery and COMMAX demand forecasting projects\nParticipated in causal analysis solution planning and development" },
-      ],
+      "title": "Impactive AI Internship",
+      "summary": "Causal analysis and demand forecasting projects for SK hynix, SK Siltron, SK ON and COMMAX",
+      "detailRole": "Data Science team intern (business title: Manager)",
+      "domain": "Industrial AI · Causal analysis",
+      "sections": [
+        {
+          "title": "Responsibilities",
+          "heading": "Responsibilities",
+          "blocks": [
+            {
+              "list": [
+                "Causal analysis modeling",
+                "Forecasting model development",
+                "In-depth EDA",
+                "Service planning"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Key result",
+          "heading": "Key result",
+          "blocks": [
+            {
+              "p": "In the SK hynix PoC, the causal analysis approach reached **about 70% agreement** with practitioners on quarterly direction."
+            }
+          ]
+        },
+        {
+          "title": "Lessons",
+          "heading": "Lessons: a project from start to finish",
+          "blocks": [
+            {
+              "p": "Although I was an intern, I was given considerable authority and responsibility, so I experienced projects **from start to finish** rather than a single stage."
+            },
+            {
+              "p": "I also learned how to **communicate smoothly with practitioners** when requesting data and resolving questions."
+            }
+          ]
+        }
+      ]
     },
     "sabong-band": {
       title: "Sabong Band — Performance Planning & Participation",
@@ -1037,8 +1073,76 @@ const english = {
       ]
     },
     "commax-demand-forecasting": {
-      title: "COMMAX Demand Forecasting Project",
-      summary: "Participated in a demand forecasting project",
+      "title": "COMMAX Demand Forecasting Project",
+      "summary": "Forecasting monthly shipments by first screening which items were predictable from their demand patterns",
+      "detailRole": "Solo · analysis through presentation",
+      "skills": [
+        "ADI/CV",
+        "LightGBM",
+        "XGBoost",
+        "CatBoost",
+        "Random Forest"
+      ],
+      "domain": "Smart home devices · Demand forecasting",
+      "source": {
+        "label": "Client",
+        "title": "COMMAX",
+        "venue": "Impactive AI Data Science team · Monthly shipments by item"
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: forecasting shipments by item",
+          "blocks": [
+            {
+              "p": "To reduce overstock and shortages, the task was to forecast monthly shipments per item up to six months ahead. I handled data exploration, target selection, modeling, the report and the presentation on my own."
+            }
+          ]
+        },
+        {
+          "title": "Target selection",
+          "heading": "Target selection: start with what is predictable",
+          "blocks": [
+            {
+              "p": "Many items shipped rarely, so forecasting all of them the same way was impractical."
+            },
+            {
+              "list": [
+                "Excluded discontinued items and those with short or no recent history.",
+                "Focused on domestic items rather than irregular export items.",
+                "Classified patterns by demand interval (ADI) and variability (CV²) and excluded highly irregular ones."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Modeling",
+          "heading": "Modeling: features and model comparison",
+          "blocks": [
+            {
+              "p": "I added features derived from past shipments and external macro indicators, selected them by XGBoost importance, and compared LightGBM, XGBoost, CatBoost and Random Forest with time-ordered validation."
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "heading": "Results: about 17% better than baseline",
+          "blocks": [
+            {
+              "p": "On the top suitable items, NRMSE fell from **0.41 to 0.34**, meeting the target. Low-volume and spiky items remained hard to forecast."
+            }
+          ]
+        },
+        {
+          "title": "Lessons",
+          "heading": "Lessons: what to decide before the model",
+          "blocks": [
+            {
+              "p": "Setting **criteria for which items are predictable** came before improving accuracy."
+            }
+          ]
+        }
+      ]
     },
     "likelion-leadership": {
       title: "Like Lion 13th Cohort Representative",

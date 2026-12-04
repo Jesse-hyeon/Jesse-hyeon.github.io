@@ -101,7 +101,8 @@ const entries = [
     "order": 4,
     "category": "project",
     "startDate": "2025-11",
-    "parentId": "impactive-internship"
+    "parentId": "impactive-internship",
+    "detail": true
   },
   {
     "id": "likelion-leadership",

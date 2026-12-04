@@ -1375,8 +1375,66 @@ const english = {
       summary: "",
     },
     "rpm-award-2024": {
-      title: "RPM Startup Competition — Encouragement Award",
-      summary: "",
+      "title": "RPM Startup Competition — Encouragement Award",
+      "summary": "Alterz, an all-in-one planning solution helping small theater companies book venues and promote shows",
+      "detailRole": "Sales · Recommendation algorithm",
+      "skills": [
+        "Text Embedding",
+        "Clustering"
+      ],
+      "domain": "Performing arts · Recommender systems",
+      "source": {
+        "label": "Competition",
+        "title": "RPM Startup Competition",
+        "venue": "Team Alterz · 8 members · Nov 2024 · Encouragement Award"
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: understaffed show planning",
+          "blocks": [
+            {
+              "p": "In small theater companies, actors often handle planning too. In a **survey of 40** people in the field, promotion and marketing, administration and venue booking were the hardest tasks."
+            }
+          ]
+        },
+        {
+          "title": "Service",
+          "heading": "Service: booking and promotion in one place",
+          "blocks": [
+            {
+              "list": [
+                "**Curling:** search and compare venues by region, budget and equipment, then handle screening, booking and payment",
+                "**Spotlight:** a promotion channel recommending shows based on audience taste and viewing history"
+              ]
+            },
+            {
+              "p": "Recommendations were designed around OpenAI text embeddings and real-time clustering."
+            }
+          ]
+        },
+        {
+          "title": "My role",
+          "heading": "My role",
+          "blocks": [
+            {
+              "list": [
+                "**Sales**",
+                "**Developing the show recommendation algorithm**"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Result",
+          "heading": "Result",
+          "blocks": [
+            {
+              "p": "The team received the **Encouragement Award** at the RPM Startup Competition."
+            }
+          ]
+        }
+      ]
     },
     "addiction-psychology": {
       title: "Addiction Psychology Society",

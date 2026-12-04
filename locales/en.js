@@ -139,8 +139,58 @@ const english = {
       summary: "",
     },
     "choir-competition": {
-      title: "College Choir Competition — Music Director",
-      summary: "",
+      "title": "College Choir Competition — Music Director",
+      "summary": "Music direction, recording and mixing for the college choir competition",
+      "detailRole": "Music director",
+      "skills": [
+        "Cubase",
+        "Recording",
+        "Mixing"
+      ],
+      "domain": "Music production",
+      "sections": [
+        {
+          "title": "Music work",
+          "heading": "Music work: from recording to mixing",
+          "blocks": [
+            {
+              "list": [
+                "Basic **audio editing** and working in a DAW (**Cubase**)",
+                "Recording **vocals, keyboard and band**",
+                "**Mixing** the recorded tracks"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Work screens",
+          "heading": "Work screens",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "causal-x": {
       "title": "Causal X",

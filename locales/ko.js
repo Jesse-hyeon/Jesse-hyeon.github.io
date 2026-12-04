@@ -140,7 +140,57 @@ const korean = {
     },
     "choir-competition": {
       "title": "학부합창대회 음악 디렉터",
-      "summary": ""
+      "summary": "학부합창대회의 음악 디렉팅과 녹음·믹싱",
+      "detailRole": "음악 디렉터",
+      "skills": [
+        "Cubase",
+        "녹음",
+        "믹싱"
+      ],
+      "domain": "음악 제작",
+      "sections": [
+        {
+          "title": "음악 작업",
+          "heading": "음악 작업: 녹음부터 믹싱까지",
+          "blocks": [
+            {
+              "list": [
+                "간단한 **음원 편집**부터 DAW(**Cubase**) 사용",
+                "**보컬, 건반, 밴드 녹음**",
+                "녹음한 음원 **믹싱**"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "작업 화면",
+          "heading": "작업 화면",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                },
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "causal-x": {
       "title": "Causal X",

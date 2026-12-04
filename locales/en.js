@@ -1653,6 +1653,9 @@ const english = {
             },
             {
               "p": "The first target was **church praise teams**, which meet most often and regularly. Before launch we **tested the idea for two months with the features built as a Notion page**, and all five participating teams kept using it."
+            },
+            {
+              "p": "**Still running today.** I redesigned the service after the award, now run it on my own, and **about 20 churches** have signed up and use it."
             }
           ]
         },

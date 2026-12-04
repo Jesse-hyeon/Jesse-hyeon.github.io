@@ -1377,12 +1377,8 @@ const english = {
     "rpm-award-2024": {
       "title": "RPM Startup Competition — Encouragement Award",
       "summary": "Alterz, an all-in-one planning solution helping small theater companies book venues and promote shows",
-      "detailRole": "Sales · Recommendation algorithm",
-      "skills": [
-        "Text Embedding",
-        "Clustering"
-      ],
-      "domain": "Performing arts · Recommender systems",
+      "detailRole": "Practitioner interviews · Sales",
+      "domain": "Performing arts · Show planning and promotion",
       "source": {
         "label": "Competition",
         "title": "RPM Startup Competition",
@@ -1407,21 +1403,15 @@ const english = {
                 "**Curling:** search and compare venues by region, budget and equipment, then handle screening, booking and payment",
                 "**Spotlight:** a promotion channel recommending shows based on audience taste and viewing history"
               ]
-            },
-            {
-              "p": "Recommendations were designed around OpenAI text embeddings and real-time clustering."
             }
           ]
         },
         {
-          "title": "My role",
-          "heading": "My role",
+          "title": "Lessons",
+          "heading": "Lessons: meeting practitioners in person",
           "blocks": [
             {
-              "list": [
-                "**Sales**",
-                "**Developing the show recommendation algorithm**"
-              ]
+              "p": "I **met practitioners in person to interview and sell** to them. I learned how to approach customers by listening to their situation and explaining the service."
             }
           ]
         },
@@ -1433,6 +1423,12 @@ const english = {
               "p": "The team received the **Encouragement Award** at the RPM Startup Competition."
             }
           ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Example Artause show curation",
+          "url": "https://www.artause.com/blog/one-one-three"
         }
       ]
     },

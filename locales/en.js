@@ -140,7 +140,7 @@ const english = {
     },
     "choir-competition": {
       "title": "College Choir Competition — Music Director",
-      "summary": "Music direction, recording and mixing for the college choir competition",
+      "summary": "Music direction for the 2023, 2024 and 2026 college choir competitions",
       "detailRole": "Music director",
       "skills": [
         "Cubase",
@@ -150,9 +150,21 @@ const english = {
       "domain": "Music production",
       "sections": [
         {
+          "title": "About",
+          "heading": "About: singing together across majors",
+          "blocks": [
+            {
+              "p": "The Handong Global University **college choir competition** is a tradition of more than 20 years in which each school expresses its character on stage. It aims to build **community** across majors."
+            }
+          ]
+        },
+        {
           "title": "Music work",
           "heading": "Music work: from recording to mixing",
           "blocks": [
+            {
+              "p": "I served as music director three times: **2023, 2024 and 2026**."
+            },
             {
               "list": [
                 "Basic **audio editing** and working in a DAW (**Cubase**)",

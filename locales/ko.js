@@ -89,7 +89,7 @@ const korean = {
   "entries": {
     "t-lab": {
       "title": "기술창업학회 T-LAB",
-      "summary": "G-STAR 창업경진대회 경상북도지사상 수상 및 교내 창업경진대회 다수 수상"
+      "summary": "G-STAR 창업경진대회 최우수상(경상북도지사상) 수상 및 교내 창업경진대회 다수 수상"
     },
     "impactive-internship": {
       "title": "Impactive AI 인턴십",
@@ -1274,14 +1274,14 @@ const korean = {
       ]
     },
     "g-star-award": {
-      "title": "G-star 창업경진대회 최우수상",
+      "title": "G-STAR 창업경진대회 최우수상(경상북도지사상)",
       "summary": "AI에게 생각을 맡기지 않고 스스로 학습하도록 돕는 서비스 commit",
       "detailRole": "PM · 기획 · 프론트엔드 · 피칭",
       "domain": "에듀테크 · AI 학습 도구",
       "source": {
         "label": "Competition",
         "title": "G-STAR 창업경진대회",
-        "venue": "commit · 3인 팀 · 2025.11 · 최우수상"
+        "venue": "commit · 3인 팀 · 2025.11 · 최우수상(경상북도지사상)"
       },
       "sections": [
         {
@@ -1351,7 +1351,7 @@ const korean = {
           "heading": "결과",
           "blocks": [
             {
-              "p": "G-STAR 창업경진대회에서 **최우수상**을 받았습니다."
+              "p": "G-STAR 창업경진대회에서 **최우수상(경상북도지사상)**을 받았습니다."
             }
           ]
         }

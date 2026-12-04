@@ -89,7 +89,7 @@ const english = {
   entries: {
     "t-lab": {
       title: "T-LAB Technology Entrepreneurship Society",
-      summary: "G-STAR Startup Competition Gyeongsangbuk-do Governor's Award and multiple campus startup competition awards",
+      summary: "G-STAR Startup Competition Top Excellence Award (Gyeongsangbuk-do Governor's Award) and multiple campus startup competition awards",
     },
     "impactive-internship": {
       "title": "Impactive AI Internship",
@@ -1274,14 +1274,14 @@ const english = {
       ]
     },
     "g-star-award": {
-      "title": "G-star Startup Competition — Top Excellence Award",
+      "title": "G-STAR Startup Competition — Top Excellence Award (Gyeongsangbuk-do Governor's Award)",
       "summary": "commit, a service that helps students learn for themselves instead of outsourcing their thinking to AI",
       "detailRole": "PM · Planning · Frontend · Pitch",
       "domain": "EdTech · AI learning tool",
       "source": {
         "label": "Competition",
         "title": "G-STAR Startup Competition",
-        "venue": "commit · Team of three · Nov 2025 · Top Excellence Award"
+        "venue": "commit · Team of three · Nov 2025 · Top Excellence Award (Gyeongsangbuk-do Governor's Award)"
       },
       "sections": [
         {
@@ -1351,7 +1351,7 @@ const english = {
           "heading": "Result",
           "blocks": [
             {
-              "p": "The project received the **Top Excellence Award** at the G-STAR Startup Competition."
+              "p": "The project received the **Top Excellence Award (Gyeongsangbuk-do Governor's Award)** at the G-STAR Startup Competition."
             }
           ]
         }

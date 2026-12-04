@@ -96,13 +96,15 @@ function changeLanguage(page, language) {
     .find(button => button.dataset.language === language).events.click();
 }
 
-test("All independent routes render in both languages without accordion controls", () => {
+test("All independent routes render in both languages with accordions only for activity groups", () => {
   for (const route of ["index", "about", "experience", "projects"]) {
     for (const language of ["ko", "en"]) {
       const page = render("/" + route + ".html?lang=" + language);
       assert.equal(page.document.documentElement.lang, language);
       assert.equal(descendants(page.main).filter(node => node.tagName === "H1").length, 1);
-      assert(!descendants(page.main).some(node => ["DETAILS", "SUMMARY", "BUTTON"].includes(node.tagName)));
+      assert(!descendants(page.main).some(node => node.tagName === "BUTTON"));
+      const folded = descendants(page.main).filter(node => node.tagName === "DETAILS");
+      assert.equal(folded.length, route === "projects" ? 0 : 3);
       const active = page.document.querySelectorAll("[data-nav]")
         .filter(node => node.attributes["aria-current"] === "page");
       assert.equal(active.length, 1);

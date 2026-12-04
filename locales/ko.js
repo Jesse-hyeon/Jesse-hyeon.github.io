@@ -18,6 +18,7 @@ const korean = {
     "education": "학력",
     "military": "병역"
   },
+  "activityGroups": { "music": "음악", "study": "학회 · 교육", "hobby": "취미 · 창작" },
   "ui": {
     "navLabel": "주 메뉴",
     "about": "소개",

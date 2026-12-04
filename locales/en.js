@@ -18,6 +18,7 @@ const english = {
     education: "Education",
     military: "Military Service",
   },
+  activityGroups: { music: "Music", study: "Study & Learning", hobby: "Hobbies & Creative" },
   ui: {
     navLabel: "Primary navigation",
     about: "About",

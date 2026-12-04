@@ -331,3 +331,13 @@ html[lang="ko"] .profile-description { word-break: keep-all; }
 .article-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
 .article-gallery .article-figure { margin: 0; }
 @media (max-width: 560px) { .article-gallery { gap: 8px; } }
+
+.activity-group { border-bottom: 1px solid var(--line); }
+.activity-group summary { display: flex; align-items: center; gap: 10px; min-height: 52px; list-style: none; cursor: pointer; font-size: 0.9375rem; font-weight: 600; color: var(--ink); }
+.activity-group summary::-webkit-details-marker { display: none; }
+.activity-group summary::after { content: ""; width: 7px; height: 7px; margin-left: auto; margin-right: 4px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform 180ms ease; }
+.activity-group[open] summary::after { transform: rotate(225deg); }
+.activity-group-count { font-size: 0.8125rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.experience-columns #activities .activity-group .cv-list { gap: 22px; padding: 6px 0 22px; }
+@media (hover: hover) { .activity-group summary:hover .activity-group-title { text-decoration: underline; text-underline-offset: 4px; } }
+@media (prefers-reduced-motion: reduce) { .activity-group summary::after { transition: none; } }

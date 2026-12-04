@@ -101,6 +101,21 @@ function backgroundSection(key, records) {
   node.append(list);
   return node;
 }
+function activityGroups(records) {
+  const groups = portfolioViews.activityGroups;
+  const listed = groups.flatMap(group => group.ids);
+  return groups.map((group, index) => {
+    const members = records.filter(entry => group.ids.includes(entry.id) ||
+      (index === groups.length - 1 && !listed.includes(entry.id)));
+    if (!members.length) return null;
+    const node = element("details", "activity-group");
+    const summary = element("summary");
+    summary.append(element("span", "activity-group-title", text("activityGroups." + group.key)),
+      element("span", "activity-group-count", String(members.length)));
+    node.append(summary, entryList(members, { compact: true }));
+    return node;
+  }).filter(Boolean);
+}
 function showExperience() {
   const heading = element("h1", "page-title", text("ui.experience"));
   heading.id = "timeline";
@@ -114,9 +129,9 @@ function showExperience() {
   const awards = section(text("ui.honorsAwards"), "honors");
   awards.append(entryList(entries.filter(entry => entry.category === "award"), { compact: true }));
   const activities = section(text("ui.additionalActivities"), "activities");
-  activities.append(entryList(entries.filter(entry =>
+  activities.append(...activityGroups(entries.filter(entry =>
     entry.category === "activity" && !entry.parentId && !portfolioViews.careerLeadership.includes(entry.id)
-  ), { compact: true }));
+  )));
   const columns = element("div", "experience-columns");
   columns.append(awards, activities);
   main.append(career, columns, backgroundSection("education", education), backgroundSection("militaryService", militaryService));
@@ -528,7 +543,11 @@ document.querySelectorAll(".contact-icon").forEach(icon => {
 });
 function scrollToFragment() {
   const id = location.hash.slice(1);
-  if (id) document.getElementById(id)?.scrollIntoView();
+  if (!id) return;
+  const target = document.getElementById(id);
+  const group = target?.closest?.("details");
+  if (group) group.open = true;
+  target?.scrollIntoView();
 }
 requestAnimationFrame(scrollToFragment);
 window.addEventListener("hashchange", scrollToFragment);

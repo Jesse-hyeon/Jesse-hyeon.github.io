@@ -1237,8 +1237,103 @@ const english = {
       ]
     },
     "demo-day-award": {
-      title: "Startup Demo Day — Top Excellence Award",
-      summary: "",
+      "title": "Startup Demo Day — Top Excellence Award",
+      "summary": "Einstein, a learning support platform for students unsure how to study with AI",
+      "detailRole": "Interviews · Planning · Screen design · Frontend · Pitch",
+      "skills": [
+        "LangGraph",
+        "RAG"
+      ],
+      "domain": "EdTech · AI learning tool",
+      "source": {
+        "label": "Competition",
+        "title": "Handong University Startup Competition",
+        "venue": "Team of two · May 2025 · Top Excellence Award"
+      },
+      "sections": [
+        {
+          "title": "Problem",
+          "heading": "Problem: how do you actually study with AI?",
+          "blocks": [
+            {
+              "p": "Interviews showed that students wanted to use AI but did not know **how** to apply it to studying."
+            },
+            {
+              "quote": "I don't know how I'm supposed to study with AI."
+            },
+            {
+              "p": "We traced this to rote, exam-driven education that leaves little room to build **self-directed learning** skills."
+            }
+          ]
+        },
+        {
+          "title": "Service",
+          "heading": "Service: one flow from upload to review",
+          "blocks": [
+            {
+              "list": [
+                "Upload course material and it infers the course, creates a class and splits chapters",
+                "Chapter summaries, outlines and key-term flashcards",
+                "Quizzes generated from the uploaded material, with wrong answers saved for review",
+                "Audio learning that walks through key ideas as a conversation"
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/demo-day/upload.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Einstein screen recognizing courses from dragged files and creating classes",
+                  "caption": "Uploading material and creating classes"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/demo-day/wrong-notes.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Review screen collecting missed questions with explanations",
+                  "caption": "Wrong-answer notes for focused review"
+                }
+              ]
+            },
+            {
+              "p": "An open-source LLM with a LangGraph-based **RAG** structure kept answers grounded in the uploaded material."
+            }
+          ]
+        },
+        {
+          "title": "My role",
+          "heading": "My role",
+          "blocks": [
+            {
+              "list": [
+                "**User interviews and service planning**",
+                "**Screen design and frontend development**",
+                "**Pitching**",
+                "A teammate built the backend and RAG"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After",
+          "heading": "Result and what followed",
+          "blocks": [
+            {
+              "p": "We received the **Top Excellence Award**. We then sharpened the problem from 'not knowing how to use AI' to 'handing thinking over to AI', developed the service into **commit**, and entered the G-STAR Startup Competition."
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "g-star-award"
+        }
+      ]
     },
     "rpm-award-2025": {
       title: "RPM Startup Competition — Excellence Award",

@@ -149,7 +149,7 @@ const entries = [
     "id": "404-edition",
     "group": "2024",
     "order": 1,
-    "category": "project",
+    "category": "activity",
     "startDate": "2024-12",
     "detail": true
   },
@@ -157,7 +157,7 @@ const entries = [
     "id": "sw-festival",
     "group": "2024",
     "order": 2,
-    "category": "project",
+    "category": "award",
     "startDate": "2024-11",
     "detail": true
   },
@@ -252,7 +252,6 @@ const militaryService = [{ startDate: "2021-08-17", endDate: "2023-02-16" }];
 const portfolioViews = {
   careerLeadership: ["causal-x", "impactive-internship", "likelion-leadership", "t-lab"],
   featuredProjects: ["causal-x", "causal-discovery"],
-  otherProjects: ["404-edition", "sw-festival"],
 };
 const journey = [
   { year: "2020", key: "admission" },

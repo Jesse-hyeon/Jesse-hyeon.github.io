@@ -139,9 +139,7 @@ function showProjects() {
   featured.append(cards);
   const industry = section(text("ui.industryProjects"), "industry");
   industry.append(entryList(childrenOf("impactive-internship"), { project: true }));
-  const other = section(text("ui.otherProjects"), "other");
-  other.append(entryList(selectedEntries(portfolioViews.otherProjects), { project: true, compact: true }));
-  main.append(featured, industry, other);
+  main.append(featured, industry);
 }
 function richText(node, value) {
   for (const part of String(value).split(/(\*\*[^*]+\*\*|==[^=]+==|`[^`]+`)/)) {

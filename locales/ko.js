@@ -31,7 +31,6 @@ const korean = {
     "additionalActivities": "기타 활동",
     "featuredProjects": "주요 프로젝트",
     "industryProjects": "산업 프로젝트",
-    "otherProjects": "기타 프로젝트",
     "relatedProjects": "관련 프로젝트",
     "relatedAchievements": "관련 성과",
     "parentActivity": "상위 활동",

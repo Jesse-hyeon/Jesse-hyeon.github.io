@@ -31,7 +31,6 @@ const english = {
     additionalActivities: "Additional Activities",
     featuredProjects: "Featured Projects",
     industryProjects: "Industry Projects",
-    otherProjects: "Other Projects",
     relatedProjects: "Related Projects",
     relatedAchievements: "Related Achievements",
     parentActivity: "Parent activity",

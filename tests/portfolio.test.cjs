@@ -151,10 +151,10 @@ test("Resume PDFs open in a new tab for preview on every route", () => {
   }
 });
 
-test("Experience separates career, all six awards and additional activities", () => {
+test("Experience separates career, all seven awards and additional activities", () => {
   const page = render("/experience.html?lang=en");
   assert.equal(page.document.getElementById("career").children[1].children.length, 4);
-  assert.equal(page.document.getElementById("honors").children[1].children.length, 6);
+  assert.equal(page.document.getElementById("honors").children[1].children.length, 7);
   const activities = page.document.getElementById("activities");
   assert(activities.textContent.includes("Sabong Band"));
   assert(activities.textContent.includes("College Choir Competition"));
@@ -168,7 +168,7 @@ test("Projects references shared records and uses cards only for featured entrie
   const page = render("/projects.html?lang=en");
   assert.equal(page.document.getElementById("featured").children[1].children.length, 2);
   assert.equal(page.document.getElementById("industry").children[1].children.length, 6);
-  assert.equal(page.document.getElementById("other").children[1].children.length, 2);
+  assert(!page.main.textContent.includes("404 Edition"));
   assert.equal(descendants(page.main).filter(node => node.className.includes("project-card")).length, 2);
 });
 
@@ -246,7 +246,7 @@ test("Every award opens its own detail page in both languages without arrow icon
     const page = render("/experience.html?lang=" + language);
     const honors = page.document.getElementById("honors");
     const rows = honors.children[1].children;
-    assert.equal(rows.length, 6);
+    assert.equal(rows.length, 7);
     for (const row of rows) {
       const anchor = descendants(row).find(node => node.tagName === "A");
       assert(anchor, row.id + " must be clickable");

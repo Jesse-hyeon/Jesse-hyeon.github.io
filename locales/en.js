@@ -88,8 +88,99 @@ const english = {
   },
   entries: {
     "t-lab": {
-      title: "T-LAB Technology Entrepreneurship Society",
-      summary: "G-STAR Startup Competition Top Excellence Award (Gyeongsangbuk-do Governor's Award) and multiple campus startup competition awards",
+      "title": "T-LAB Technology Entrepreneurship Society",
+      "summary": "Studied forecasting and causal discovery in a tech-startup society focused on time-series data",
+      "detailRole": "Member (ML study · causal discovery)",
+      "skills": [
+        "Python",
+        "Time-series forecasting",
+        "Time-series causal discovery"
+      ],
+      "domain": "Time-series data · Tech startups",
+      "sections": [
+        {
+          "title": "About",
+          "heading": "About",
+          "blocks": [
+            {
+              "p": "T-LAB is a **tech-startup society** sponsored by Impactive AI, researching mostly **time-series data**."
+            }
+          ]
+        },
+        {
+          "title": "Activities",
+          "heading": "Activities",
+          "blocks": [
+            {
+              "list": [
+                "**ML study:** time-series forecasting and study",
+                "**Causal discovery:** starting from feature selection in forecasting models, learned and applied time-series causal discovery",
+                "**Trendbird study:** summarized and shared tech and investing trend material, pitched the startup idea I would pursue, and played a virtual-investment game"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why I studied causal discovery",
+          "heading": "Why I studied causal discovery",
+          "blocks": [
+            {
+              "p": "Working on time-series forecasting, I began to question **feature selection**. Combining variables by correlation changed predictive performance, and even well-performing combinations were sometimes hard to explain with domain knowledge."
+            },
+            {
+              "quote": "To trust and use a model when market conditions change, we need to explain which variables influence its predictions."
+            },
+            {
+              "p": "I read papers on PC-family algorithms, learned **conditional independence testing** and **lag-wise relationship estimation**, and applied them to commodity market data. But the causal graph alone could not explain a price surge or drop at a given moment, and importance based on edge strength ignored how variables move over time."
+            },
+            {
+              "p": "To close that gap I researched **a framework that combines lag-wise relationship strength with variable change to compute factor contributions at each point in time**, which led to Causal X and a paper."
+            }
+          ]
+        },
+        {
+          "title": "Activities in pictures",
+          "heading": "Activities in pictures",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/t-lab/study.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "Members studying together"
+                },
+                {
+                  "src": "./assets/projects/t-lab/dev.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "Development screen with a causal graph document and code"
+                },
+                {
+                  "src": "./assets/projects/t-lab/group.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "Group photo of members"
+                },
+                {
+                  "src": "./assets/projects/t-lab/bbq.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "Barbecue gathering with members"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "causal-x"
+        },
+        {
+          "id": "causal-discovery"
+        }
+      ]
     },
     "impactive-internship": {
       "title": "Impactive AI Internship",

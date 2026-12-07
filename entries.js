@@ -241,7 +241,8 @@ const entries = [
     "order": 2,
     "category": "activity",
     "startDate": "2023-12",
-    "endDate": "2026-06"
+    "endDate": "2026-06",
+    "detail": true
   },
 ];
 

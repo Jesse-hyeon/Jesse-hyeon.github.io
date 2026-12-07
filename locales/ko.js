@@ -19,10 +19,8 @@ const korean = {
     "military": "병역"
   },
   "ui": {
-    "navLabel": "주 메뉴",
     "about": "소개",
     "experience": "경력",
-    "projects": "프로젝트",
     "journey": "Journey",
     "resume": "Resume",
     "resumeDescription": "경력과 주요 프로젝트를 한 페이지로 정리했습니다.",
@@ -30,7 +28,6 @@ const korean = {
     "honorsAwards": "수상 및 성과",
     "additionalActivities": "기타 활동",
     "readMore": "자세히 보기",
-    "featuredProjects": "주요 프로젝트",
     "industryProjects": "산업 프로젝트",
     "relatedProjects": "관련 프로젝트",
     "relatedAchievements": "관련 성과",

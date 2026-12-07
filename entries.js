@@ -256,7 +256,6 @@ const militaryService = [{ startDate: "2021-08-17", endDate: "2023-02-16" }];
 // Page composition references the same activity IDs used by detail pages.
 const portfolioViews = {
   careerLeadership: ["causal-x", "impactive-internship", "likelion-leadership", "t-lab"],
-  featuredProjects: ["causal-x", "causal-discovery"],
 };
 const journey = [
   { year: "2020", key: "admission" },

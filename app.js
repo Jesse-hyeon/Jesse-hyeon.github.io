@@ -34,7 +34,7 @@ function pageUrl(page) {
   return "./" + filename + ".html?lang=" + language;
 }
 function detailUrl(id) {
-  const query = new URLSearchParams({ id, lang: language, from: currentPage === "projects" ? "projects" : "experience" });
+  const query = new URLSearchParams({ id, lang: language, from: "experience" });
   return "./detail.html?" + query;
 }
 function childrenOf(id) {
@@ -132,7 +132,7 @@ function pageContents(items) {
   document.querySelector(".profile-copy")?.append(toc);
 }
 function showExperience() {
-  const heading = element("h1", "page-title", text("ui.experience"));
+  const heading = element("h1", "visually-hidden", text("ui.experience"));
   heading.id = "timeline";
   main.append(heading);
   const career = section(text("ui.careerLeadership"), "career");
@@ -141,6 +141,8 @@ function showExperience() {
     if (!careerEntries.some(item => item.id === entry.id)) careerEntries.push(entry);
   }
   career.append(entryList(careerEntries));
+  const industry = section(text("ui.industryProjects"), "industry");
+  industry.append(entryList(childrenOf("impactive-internship"), { project: true }));
   const awards = section(text("ui.honorsAwards"), "honors");
   awards.append(entryList(entries.filter(entry => entry.category === "award"), { compact: true }));
   const activities = section(text("ui.additionalActivities"), "activities");
@@ -149,34 +151,15 @@ function showExperience() {
   )));
   const educationSection = backgroundSection("education", education);
   const militarySection = backgroundSection("militaryService", militaryService);
-  main.append(career, awards, activities, educationSection, militarySection);
+  main.append(career, industry, awards, activities, educationSection, militarySection);
   pageContents([
     { id: "career", label: text("ui.careerLeadership") },
+    { id: "industry", label: text("ui.industryProjects") },
     { id: "honors", label: text("ui.honorsAwards") },
     { id: "activities", label: text("ui.additionalActivities") },
     { id: "education", label: text("headings.education") },
     { id: "militaryService", label: text("headings.military") },
   ]);
-}
-function projectCard(source) {
-  const entry = localizedEntry(source);
-  const row = element("li", "");
-  const href = entryHref(source);
-  const card = link("project-card entry-link", "", href);
-  card.append(entryDate(entry), element("h3", "", entry.projectTitle || entry.title));
-  if (entry.projectSummary || entry.summary) card.append(element("p", "entry-summary", entry.projectSummary || entry.summary));
-  row.append(card);
-  return row;
-}
-function showProjects() {
-  main.append(element("h1", "page-title", text("ui.projects")));
-  const featured = section(text("ui.featuredProjects"), "featured");
-  const cards = element("ul", "project-grid");
-  for (const entry of selectedEntries(portfolioViews.featuredProjects)) cards.append(projectCard(entry));
-  featured.append(cards);
-  const industry = section(text("ui.industryProjects"), "industry");
-  industry.append(entryList(childrenOf("impactive-internship"), { project: true }));
-  main.append(featured, industry);
 }
 function richText(node, value) {
   for (const part of String(value).split(/(\*\*[^*]+\*\*|==[^=]+==|`[^`]+`)/)) {
@@ -344,8 +327,7 @@ function showDetail() {
   tocObserver?.disconnect();
   figureCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
-  const from = params.get("from") === "projects" ? "projects" : "experience";
-  const back = link("back-link", "", pageUrl(from));
+    const back = link("back-link", "", pageUrl("experience"));
   back.setAttribute("aria-label", text("ui.back"));
   back.setAttribute("title", text("ui.back"));
   const backIcon = element("span", "back-icon");
@@ -527,19 +509,11 @@ function applyTranslations() {
   document.querySelectorAll("[data-language]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });
-  document.querySelectorAll("[data-nav]").forEach(node => {
-    node.href = pageUrl(node.dataset.nav);
-    const selected = currentPage === node.dataset.nav || currentPage === "detail" &&
-      node.dataset.nav === (params.get("from") === "projects" ? "projects" : "experience");
-    if (selected) node.setAttribute("aria-current", "page");
-    else node.removeAttribute("aria-current");
-  });
 }
 function renderPage() {
   applyTranslations();
   main.replaceChildren();
   if (currentPage === "experience") showExperience();
-  else if (currentPage === "projects") showProjects();
   else showDetail();
 }
 rememberLanguage();

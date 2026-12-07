@@ -19,10 +19,8 @@ const english = {
     military: "Military Service",
   },
   ui: {
-    navLabel: "Primary navigation",
     about: "About",
     experience: "Experience",
-    projects: "Projects",
     journey: "Journey",
     resume: "Resume",
     resumeDescription: "A one-page overview of my experience and selected projects.",
@@ -30,7 +28,6 @@ const english = {
     honorsAwards: "Honors & Awards",
     additionalActivities: "Additional Activities",
     readMore: "Read more",
-    featuredProjects: "Featured Projects",
     industryProjects: "Industry Projects",
     relatedProjects: "Related Projects",
     relatedAchievements: "Related Achievements",

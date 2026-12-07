@@ -97,7 +97,7 @@ function changeLanguage(page, language) {
 }
 
 test("All independent routes render in both languages without accordions", () => {
-  for (const route of ["index", "about", "experience", "projects"]) {
+  for (const route of ["index", "about", "experience"]) {
     for (const language of ["ko", "en"]) {
       const page = render("/" + route + ".html?lang=" + language);
       assert.equal(page.document.documentElement.lang, language);
@@ -105,10 +105,6 @@ test("All independent routes render in both languages without accordions", () =>
       assert(!descendants(page.main).some(node => node.tagName === "BUTTON"));
       const folded = descendants(page.main).filter(node => node.tagName === "DETAILS");
       assert.equal(folded.length, 0);
-      const active = page.document.querySelectorAll("[data-nav]")
-        .filter(node => node.attributes["aria-current"] === "page");
-      assert.equal(active.length, 1);
-      assert.equal(active[0].dataset.nav, ["index", "about"].includes(route) ? "experience" : route);
     }
   }
 });
@@ -128,7 +124,7 @@ test("All 27 records and parent relationships remain available from one source",
 
 test("Experience is the landing page with education and military service", () => {
   const page = render("/index.html?lang=ko");
-  assert.equal(page.document.querySelectorAll("[data-nav]").length, 2);
+  assert.equal(page.document.querySelectorAll("[data-nav]").length, 0);
   assert(!page.document.getElementById("journey"));
   assert(page.document.getElementById("career"));
   assert(!page.document.querySelector(".profile-description"));
@@ -141,7 +137,7 @@ test("Resume PDFs open in a new tab for preview on every route", () => {
   for (const language of ["KO", "EN"]) {
     const filename = "assets/resumes/Hyeonwoo_Kim_Resume_" + language + ".pdf";
     assert(fs.readFileSync(path.join(root, filename)).subarray(0, 5).equals(Buffer.from("%PDF-")));
-    for (const route of ["index.html", "experience.html", "projects.html", "about.html", "detail.html"]) {
+    for (const route of ["index.html", "experience.html", "about.html", "detail.html"]) {
       const markup = read(route);
       const anchor = markup.match(new RegExp('<a[^>]+href="\\./' + filename.replace(/\./g, "\\.") + '"[^>]*>'));
       assert(anchor, route + " must offer the resume");
@@ -165,12 +161,10 @@ test("Experience separates career, all seven awards and additional activities", 
   assert(tlab.textContent.includes("T-LAB Technology Entrepreneurship Society"));
 });
 
-test("Projects references shared records and uses cards only for featured entries", () => {
-  const page = render("/projects.html?lang=en");
-  assert.equal(page.document.getElementById("featured").children[1].children.length, 2);
+test("Experience lists industry projects from shared records without cards", () => {
+  const page = render("/experience.html?lang=en");
   assert.equal(page.document.getElementById("industry").children[1].children.length, 6);
-  assert(!page.main.textContent.includes("404 Edition"));
-  assert.equal(descendants(page.main).filter(node => node.className.includes("project-card")).length, 2);
+  assert(!page.document.querySelector('[data-nav]'));
 });
 
 test("Career details show related projects and achievements as static lists", () => {
@@ -186,7 +180,7 @@ test("Career details show related projects and achievements as static lists", ()
 
 test("Every activity opens its own factual detail page in both languages", () => {
   for (const language of ["ko", "en"]) {
-    const page = render("/projects.html?lang=" + language);
+    const page = render("/experience.html?lang=" + language);
     const records = vm.runInContext("entries", page.context);
     for (const record of records) {
       const detail = render("/detail.html?id=" + record.id + "&lang=" + language);
@@ -197,8 +191,8 @@ test("Every activity opens its own factual detail page in both languages", () =>
       assert(detail.main.textContent.includes(record.startDate.replace("-", ".")));
       assert(!detail.main.textContent.includes("추후 추가"));
     }
-    for (const route of ["experience", "projects"]) {
-      const listPage = render("/" + route + ".html?lang=" + language);
+    {
+      const listPage = render("/experience.html?lang=" + language);
       for (const row of descendants(listPage.main).filter(node => node.className.includes("cv-row"))) {
         const anchor = descendants(row).find(node => node.tagName === "A");
         assert(anchor, row.id + " must be clickable");
@@ -231,12 +225,11 @@ test("Language switches preserve the route, nav state, dates and detail context"
   const page = render("/experience.html?lang=ko");
   changeLanguage(page, "en");
   assert(page.location.pathname.endsWith("experience.html"));
-  assert.equal(page.document.querySelector('[data-nav="experience"]').attributes["aria-current"], "page");
   assert(page.main.textContent.includes("2025.05"));
   changeLanguage(page, "ko");
   assert.equal(page.document.documentElement.lang, "ko");
-  const detail = render("/detail.html?id=causal-discovery&lang=en&from=projects");
-  assert(detail.document.querySelector(".back-link").href.includes("projects.html?lang=en"));
+  const detail = render("/detail.html?id=causal-discovery&lang=en");
+  assert(detail.document.querySelector(".back-link").href.includes("experience.html?lang=en"));
   changeLanguage(detail, "ko");
   assert(detail.main.textContent.includes("제1저자"));
   assert(detail.document.querySelector(".back-link").href.includes("lang=ko"));
@@ -259,7 +252,5 @@ test("Every award opens its own detail page in both languages without arrow icon
       assert(detail.main.textContent.includes(anchor.textContent));
     }
     assert(!descendants(page.main).some(node => node.className === "link-arrow"));
-    const projects = render("/projects.html?lang=" + language);
-    assert(!descendants(projects.main).some(node => node.className === "link-arrow"));
   }
 });

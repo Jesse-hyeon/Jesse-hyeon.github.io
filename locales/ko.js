@@ -997,8 +997,8 @@ const korean = {
                   "src": "./assets/projects/milan/team.webp",
                   "width": 791,
                   "height": 423,
-                  "alt": "경기를 마치고 준우승 상패와 함께 모인 팀원들의 단체 사진",
-                  "caption": "경기 후 단체 사진 (준우승 상패)"
+                  "alt": "경기를 마치고 모인 팀원들의 단체 사진",
+                  "caption": "경기 후 단체 사진"
                 },
                 {
                   "src": "./assets/projects/milan/training.webp",
@@ -1006,6 +1006,20 @@ const korean = {
                   "height": 421,
                   "alt": "운동장에서 함께 러닝하며 훈련하는 팀원들",
                   "caption": "팀 훈련"
+                },
+                {
+                  "src": "./assets/projects/milan/lineup-blue.webp",
+                  "width": 631,
+                  "height": 802,
+                  "alt": "블루팀 선발 라인업 도식. 왼쪽 풀백 자리에 77번 선수",
+                  "caption": "블루팀 라인업 (왼쪽 풀백 77번)"
+                },
+                {
+                  "src": "./assets/projects/milan/lineup-red.webp",
+                  "width": 632,
+                  "height": 805,
+                  "alt": "레드팀 선발 라인업 도식",
+                  "caption": "레드팀 라인업"
                 }
               ]
             }

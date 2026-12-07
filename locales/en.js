@@ -997,8 +997,8 @@ const english = {
                   "src": "./assets/projects/milan/team.webp",
                   "width": 791,
                   "height": 423,
-                  "alt": "Team photo with the runner-up trophy after a match",
-                  "caption": "Team photo after a match (runner-up trophy)"
+                  "alt": "Team photo of the players after a match",
+                  "caption": "Team photo after a match"
                 },
                 {
                   "src": "./assets/projects/milan/training.webp",
@@ -1006,6 +1006,20 @@ const english = {
                   "height": 421,
                   "alt": "Teammates running together during training",
                   "caption": "Team training"
+                },
+                {
+                  "src": "./assets/projects/milan/lineup-blue.webp",
+                  "width": 631,
+                  "height": 802,
+                  "alt": "Blue team starting lineup; number 77 at left back",
+                  "caption": "Blue team lineup (left back, number 77)"
+                },
+                {
+                  "src": "./assets/projects/milan/lineup-red.webp",
+                  "width": 632,
+                  "height": 805,
+                  "alt": "Red team starting lineup",
+                  "caption": "Red team lineup"
                 }
               ]
             }

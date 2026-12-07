@@ -973,8 +973,45 @@ const english = {
       ]
     },
     "milan-football": {
-      title: "Member of H-Milan Football Team",
-      summary: "",
+      "title": "Member of H-Milan Football Team",
+      "summary": "Played left back for Handong's football club",
+      "detailRole": "Defender (left back)",
+      "domain": "Sports · Clubs",
+      "sections": [
+        {
+          "title": "About",
+          "heading": "About",
+          "blocks": [
+            {
+              "p": "H-Milan is a **football club at Handong Global University**. I played as a defender at **left back**."
+            }
+          ]
+        },
+        {
+          "title": "Activities in pictures",
+          "heading": "Activities in pictures",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/milan/team.webp",
+                  "width": 791,
+                  "height": 423,
+                  "alt": "Team photo with the runner-up trophy after a match",
+                  "caption": "Team photo after a match (runner-up trophy)"
+                },
+                {
+                  "src": "./assets/projects/milan/training.webp",
+                  "width": 752,
+                  "height": 421,
+                  "alt": "Teammates running together during training",
+                  "caption": "Team training"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "sk-hynix-phase-1": {
       "title": "SK hynix Phase 1 PoC (Impactive AI Internship)",

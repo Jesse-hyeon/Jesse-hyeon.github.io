@@ -63,7 +63,8 @@ const entries = [
     "order": 5,
     "category": "activity",
     "startDate": "2026-03",
-    "endDate": "2026-12"
+    "endDate": "2026-12",
+    "detail": true
   },
   {
     "id": "sk-hynix-phase-1",

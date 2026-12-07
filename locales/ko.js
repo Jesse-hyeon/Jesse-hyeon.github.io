@@ -974,7 +974,44 @@ const korean = {
     },
     "milan-football": {
       "title": "H-밀란 축구팀 소속",
-      "summary": ""
+      "summary": "한동대학교 축구동아리에서 왼쪽 풀백으로 활동",
+      "detailRole": "수비수 (왼쪽 풀백)",
+      "domain": "스포츠 · 동아리",
+      "sections": [
+        {
+          "title": "활동 소개",
+          "heading": "활동 소개",
+          "blocks": [
+            {
+              "p": "H-밀란은 **한동대학교 소속 축구동아리**입니다. 저는 **왼쪽 풀백**으로 뛰는 수비수를 맡았습니다."
+            }
+          ]
+        },
+        {
+          "title": "활동 모습",
+          "heading": "활동 모습",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/milan/team.webp",
+                  "width": 791,
+                  "height": 423,
+                  "alt": "경기를 마치고 준우승 상패와 함께 모인 팀원들의 단체 사진",
+                  "caption": "경기 후 단체 사진 (준우승 상패)"
+                },
+                {
+                  "src": "./assets/projects/milan/training.webp",
+                  "width": 752,
+                  "height": 421,
+                  "alt": "운동장에서 함께 러닝하며 훈련하는 팀원들",
+                  "caption": "팀 훈련"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "sk-hynix-phase-1": {
       "title": "SK 하이닉스 1차 PoC (Impactive AI 인턴)",

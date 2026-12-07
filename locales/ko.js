@@ -121,6 +121,26 @@ const korean = {
           ]
         },
         {
+          "title": "ML 스터디: 시계열 예측",
+          "heading": "ML 스터디: 시계열 예측",
+          "blocks": [
+            {
+              "p": "머신러닝 문제해결 교재의 **향후 판매량 예측** 사례를 따라 하며 시계열 예측의 기본기를 익혔고, 여러 모델을 직접 다뤄 비교했습니다."
+            },
+            {
+              "list": [
+                "**통계 모델:** ARIMA, SARIMA, auto ARIMA",
+                "**부스팅·트리 기반:** LightGBM, XGBoost, CatBoost, K-means 결합",
+                "**양자 기반 부스팅:** QBoost",
+                "**딥러닝:** Transformer, Non-stationary Transformer"
+              ]
+            },
+            {
+              "p": "이후 **원자재 가격**, **COMMAX 품목별 판매량**, **질병별 건강보험 청구 건수**, 개인 프로젝트의 **주가 예측**까지 다양한 시계열 데이터로 예측을 해 봤습니다."
+            }
+          ]
+        },
+        {
           "title": "인과발견을 공부하게 된 이유",
           "heading": "인과발견을 공부하게 된 이유",
           "blocks": [

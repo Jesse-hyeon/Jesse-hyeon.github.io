@@ -2055,8 +2055,64 @@ const english = {
       ]
     },
     "likelion-planning-track": {
-      title: "Completed the Like Lion Planning Track",
-      summary: "",
+      "title": "Completed the Like Lion Planning Track",
+      "summary": "Completed the planning track at Korea's largest IT startup club and practiced teamwork and pitching while building a service with a team",
+      "detailRole": "Planning track graduate",
+      "skills": [
+        "Figma",
+        "Git",
+        "GitHub"
+      ],
+      "domain": "Service planning · IT startups",
+      "sections": [
+        {
+          "title": "About Like Lion",
+          "heading": "About Like Lion",
+          "blocks": [
+            {
+              "p": "Like Lion is **Korea's largest IT startup club network**, bringing together **58 universities** and about **2,000 students** (2024 participants)."
+            },
+            {
+              "list": [
+                "**12,000+** university students have taken part in total",
+                "**1,800** services built in total",
+                "Many startups have grown out of it over the past 12 years"
+              ]
+            },
+            {
+              "p": "(As of May 2024)"
+            }
+          ]
+        },
+        {
+          "title": "What I learned in the planning track",
+          "heading": "What I learned in the planning track",
+          "blocks": [
+            {
+              "list": [
+                "**Problem definition:** techniques such as the Golden Circle and 5 Whys",
+                "**Design tool:** using Figma",
+                "**Developer collaboration:** Git and GitHub",
+                "**Teamwork and pitching:** planning a service as a team and presenting it"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What followed",
+          "heading": "What followed",
+          "blocks": [
+            {
+              "p": "With teammates I met there, I built **Groom**, a sheet music manager. See the linked experience below for details."
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "sw-festival"
+        }
+      ]
     },
     "rpm-award-2024": {
       "title": "RPM Startup Competition — Encouragement Award",

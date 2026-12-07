@@ -183,7 +183,8 @@ const entries = [
     "order": 4,
     "category": "activity",
     "startDate": "2024-01",
-    "endDate": "2024-12"
+    "endDate": "2024-12",
+    "detail": true
   },
   {
     "id": "rpm-award-2024",

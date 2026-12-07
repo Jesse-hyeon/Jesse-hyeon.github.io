@@ -164,7 +164,8 @@ const english = {
                 "**Constraint-based:** PCMCI, PCMCI+, LPCMCI, RPCMCI",
                 "**Score and optimization based:** DYNOTEARS, NTS-NOTEARS",
                 "**Functional model based:** VARLiNGAM",
-                "**Others:** NBCB, CBNB, Granger causality"
+                "**Hybrid (noise-based + constraint-based):** NBCB, CBNB",
+                "**Other:** Granger causality"
               ]
             }
           ]

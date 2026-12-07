@@ -164,7 +164,8 @@ const korean = {
                 "**제약 기반:** PCMCI, PCMCI+, LPCMCI, RPCMCI",
                 "**점수·최적화 기반:** DYNOTEARS, NTS-NOTEARS",
                 "**함수형 모델 기반:** VARLiNGAM",
-                "**기타:** NBCB, CBNB, Granger 인과성"
+                "**하이브리드(노이즈 기반 + 제약 기반):** NBCB, CBNB",
+                "**기타:** Granger 인과성"
               ]
             }
           ]

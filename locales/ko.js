@@ -891,7 +891,7 @@ const korean = {
       ]
     },
     "impactive-ai": {
-      "title": "Impactive AI 인과 분석 솔루션 기획·개발",
+      "title": "Impactive AI 인과 분석 솔루션 기획 및 개발",
       "summary": "Impact Score를 원자재 가격 예측 서비스의 인과분석 차트로 구현",
       "detailRole": "계산 로직 · 차트 화면",
       "skills": [
@@ -2158,7 +2158,7 @@ const korean = {
       ]
     },
     "sw-festival": {
-      "title": "한동 SW Festival 스마트 SW 공모전 최우수상 2건",
+      "title": "SW Festival 스마트 SW 공모전 최우수상",
       "summary": "추천 종목 검증 서비스와 합주 콘티·악보 관리 서비스 Groom으로 각각 수상",
       "detailRole": "기획 · 디자인 · 개발 · 발표",
       "domain": "SW 융합 · 서비스 기획",

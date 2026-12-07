@@ -891,7 +891,7 @@ const english = {
       ]
     },
     "impactive-ai": {
-      "title": "Impactive AI Causal Analysis Solution Planning & Development",
+      "title": "Impactive AI Causal Analysis Solution Planning and Development",
       "summary": "Turned the Impact Score into the causal analysis chart of a commodity price forecasting product",
       "detailRole": "Scoring logic · Chart UI",
       "skills": [
@@ -2158,7 +2158,7 @@ const english = {
       ]
     },
     "sw-festival": {
-      "title": "Handong SW Festival Smart SW Contest — Two Top Excellence Awards",
+      "title": "SW Festival Smart SW Contest — Top Excellence Award",
       "summary": "Awarded for a stock-recommendation checker and for Groom, a setlist and sheet music manager",
       "detailRole": "Planning · Design · Development · Presentation",
       "domain": "Software convergence · Service planning",

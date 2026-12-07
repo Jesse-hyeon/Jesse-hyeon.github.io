@@ -2164,7 +2164,7 @@ const english = {
       "domain": "Software convergence · Service planning",
       "source": {
         "label": "Competition",
-        "title": "2024 Handong SW Festival Smart SW Contest (SW Convergence)",
+        "title": "2024 SW Festival Smart SW Contest (SW Convergence)",
         "venue": "Handong University SW-centered College · Nov 2024 · Two Top Excellence Awards"
       },
       "links": [

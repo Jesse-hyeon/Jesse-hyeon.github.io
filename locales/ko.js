@@ -2164,7 +2164,7 @@ const korean = {
       "domain": "SW 융합 · 서비스 기획",
       "source": {
         "label": "Competition",
-        "title": "2024 한동 SW Festival 스마트 SW 공모전 (SW 융합 부문)",
+        "title": "2024 SW Festival 스마트 SW 공모전 (SW 융합 부문)",
         "venue": "한동대학교 SW중심대학 · 2024.11 · 최우수상 2건"
       },
       "links": [

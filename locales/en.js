@@ -214,9 +214,9 @@ const english = {
                 },
                 {
                   "src": "./assets/projects/sabong-band/second-2.webp",
-                  "width": 1066,
-                  "height": 710,
-                  "alt": "Side view of playing the keyboard"
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "The band gathered around the keyboard after the second show"
                 }
               ]
             }

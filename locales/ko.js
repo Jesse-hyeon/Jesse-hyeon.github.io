@@ -214,9 +214,9 @@ const korean = {
                 },
                 {
                   "src": "./assets/projects/sabong-band/second-2.webp",
-                  "width": 1066,
-                  "height": 710,
-                  "alt": "건반을 연주하는 옆모습"
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "2차 공연 후 건반을 가운데 두고 모인 밴드"
                 }
               ]
             }

@@ -104,6 +104,14 @@ const english = {
           "blocks": [
             {
               "p": "T-LAB is a **tech-startup society** sponsored by Impactive AI, researching mostly **time-series data**."
+            },
+            {
+              "list": [
+                "**Company projects:** real projects for a variety of companies",
+                "**Research:** papers in domestic and international journals, and patent filings",
+                "**Study groups:** machine learning study, a vacation training program, and Trendbird",
+                "**Close mentoring:** a dozen or more projects run every semester under close guidance from the advising professor"
+              ]
             }
           ]
         },
@@ -116,6 +124,24 @@ const english = {
                 "**ML study:** time-series forecasting and study",
                 "**Causal discovery:** starting from feature selection in forecasting models, learned and applied time-series causal discovery",
                 "**Trendbird study:** summarized and shared tech and investing trend material, pitched the startup idea I would pursue, and played a virtual-investment game"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Projects I did at T-LAB",
+          "heading": "Projects I did at T-LAB",
+          "blocks": [
+            {
+              "p": "Company projects and a competition from 2025, done with Impactive AI. Details are in the linked experiences."
+            },
+            {
+              "list": [
+                "SK Siltron causal model PoC",
+                "SK hynix commodity price forecasting",
+                "SK On battery shipment forecasting",
+                "SK hynix DRAM price forecasting and causal analysis of surge and drop periods",
+                "G-Star Startup Competition, top excellence award"
               ]
             }
           ]
@@ -206,6 +232,21 @@ const english = {
         }
       ],
       "related": [
+        {
+          "id": "sk-siltron"
+        },
+        {
+          "id": "sk-hynix-phase-1"
+        },
+        {
+          "id": "sk-on"
+        },
+        {
+          "id": "sk-hynix-phase-2"
+        },
+        {
+          "id": "g-star-award"
+        },
         {
           "id": "causal-x"
         },
@@ -2057,7 +2098,7 @@ const english = {
     "likelion-planning-track": {
       "title": "Completed the Like Lion Planning Track",
       "summary": "Completed the planning track at Korea's largest IT startup club and practiced teamwork and pitching while building a service with a team",
-      "detailRole": "Planning track graduate",
+      "detailRole": "12th cohort planning track graduate",
       "skills": [
         "Figma",
         "Git",
@@ -2103,7 +2144,31 @@ const english = {
           "heading": "What followed",
           "blocks": [
             {
-              "p": "With teammates I met there, I built **Groom**, a sheet music manager. See the linked experience below for details."
+              "p": "Within the track, my team started **Groom**, a sheet music manager, and I still keep it running today. See the linked experience below for details."
+            }
+          ]
+        },
+        {
+          "title": "Activities in pictures",
+          "heading": "Activities in pictures",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/likelion/festival.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "Handong Like Lion members at the Portfolio Project Festival",
+                  "caption": "Handong Like Lion Portfolio Project Festival"
+                },
+                {
+                  "src": "./assets/projects/likelion/hackathon.webp",
+                  "width": 1600,
+                  "height": 1201,
+                  "alt": "Participants at the 12th anniversary hackathon",
+                  "caption": "Like Lion 12th Anniversary Hackathon"
+                }
+              ]
             }
           ]
         }

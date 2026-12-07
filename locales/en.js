@@ -1517,9 +1517,9 @@ const english = {
     },
     "likelion-leadership": {
       "title": "LikeLion 13th Cohort Lead",
-      "summary": "Led the Handong chapter's 13th cohort and designed a three-week field meeting (dot, line, shape); Top Excellence Award at the Central Hackathon",
-      "blurb": "As lead of the Handong chapter's 13th cohort, I designed a three-week field meeting that moved from understanding each role to collaboration, then to talks and the hackathon.",
-      "detailRole": "13th cohort lead · Field meeting design",
+      "summary": "Planned and ran the Handong chapter's 13th-cohort field meeting and Holiday Hackathon; Top Excellence Award at the Central Hackathon",
+      "blurb": "As lead of the Handong chapter's 13th cohort, I planned and ran the field meeting and the Holiday Hackathon.",
+      "detailRole": "13th cohort lead · Event planning & operations",
       "skills": [
         "Program design",
         "Workshop design",
@@ -1527,6 +1527,18 @@ const english = {
       ],
       "domain": "IT club operations · Education planning",
       "sections": [
+        {
+          "title": "Cohort",
+          "heading": "The cohort: from individual to collaboration to practice",
+          "blocks": [
+            {
+              "p": "The Handong chapter's 13th cohort ran its year in three stages: **individual skills, collaboration and real-world practice**. Winter break covered track sessions, a field meeting, an MT and a hackathon; the semester built collaboration through track sessions, a field meeting and an ideathon; and summer break joined the nationwide hackathon."
+            },
+            {
+              "p": "As lead, I planned and ran the winter break's **field meeting and Holiday Hackathon**."
+            }
+          ]
+        },
         {
           "title": "Field meeting",
           "heading": "Field meeting: three weeks of dot, line, shape",
@@ -1594,6 +1606,17 @@ const english = {
                   "caption": "Designer session: what is a design system"
                 }
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/figma-home.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Slide explaining the Figma home screen interface",
+                  "caption": "Designer session: Figma home screen"
+                }
+              ]
             }
           ]
         },
@@ -1618,6 +1641,17 @@ const english = {
             {
               "figures": [
                 {
+                  "src": "./assets/projects/likelion/brand-sprint.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Slide defining a brand sprint",
+                  "caption": "What is a brand sprint"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
                   "src": "./assets/projects/likelion/brand-formula.webp",
                   "width": 1600,
                   "height": 900,
@@ -1633,7 +1667,41 @@ const english = {
           "heading": "Shape: from talks to the hackathon",
           "blocks": [
             {
-              "p": "We invited **alumni who had already achieved results** to give talks, and the hackathon began afterwards."
+              "p": "We invited **alumni who had already achieved results** to give talks, and then moved on to the Holiday Hackathon."
+            }
+          ]
+        },
+        {
+          "title": "Holiday Hackathon",
+          "heading": "Holiday Hackathon: a demo three weeks later",
+          "blocks": [
+            {
+              "p": "Following the earlier sessions, the junior members (mentees) **refined their ideas over three weeks, built them for real and demonstrated them**. The event closed with a demo day on February 21, 2025, and I was in charge of **planning and running it**."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/holiday-hackathon.webp",
+                  "width": 1800,
+                  "height": 1200,
+                  "alt": "Group photo of participants and organizers in front of the Holiday Hackathon demo day banner",
+                  "caption": "Holiday Hackathon demo day (Feb 21, 2025)"
+                }
+              ]
+            },
+            {
+              "p": "Each team's slides were collected in one place and presented in order, and a retrospective template wrapped up the day."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/hackathon-slides.webp",
+                  "width": 1198,
+                  "height": 679,
+                  "alt": "Figma board gathering the teams' demo day slides and the retrospective template",
+                  "caption": "Demo day slides and retrospective template"
+                }
+              ]
             }
           ]
         }

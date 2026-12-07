@@ -214,31 +214,9 @@ const korean = {
                 },
                 {
                   "src": "./assets/projects/sabong-band/second-2.webp",
-                  "width": 1100,
-                  "height": 1651,
+                  "width": 1066,
+                  "height": 710,
                   "alt": "건반을 연주하는 옆모습"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "합주 사진",
-          "heading": "합주 사진",
-          "blocks": [
-            {
-              "gallery": [
-                {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
                 }
               ]
             }

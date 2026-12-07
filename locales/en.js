@@ -214,31 +214,9 @@ const english = {
                 },
                 {
                   "src": "./assets/projects/sabong-band/second-2.webp",
-                  "width": 1100,
-                  "height": 1651,
+                  "width": 1066,
+                  "height": 710,
                   "alt": "Side view of playing the keyboard"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Rehearsal photos",
-          "heading": "Rehearsal photos",
-          "blocks": [
-            {
-              "gallery": [
-                {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
                 }
               ]
             }

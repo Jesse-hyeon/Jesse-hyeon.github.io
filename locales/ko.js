@@ -179,22 +179,22 @@ const korean = {
                   "alt": "1차 공연 무대에서 악기를 들고 찍은 단체 사진"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/first-2.webp",
+                  "width": 1600,
+                  "height": 1066,
+                  "alt": "공연 전 불이 켜진 빈 무대와 악기"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/first-3.webp",
+                  "width": 1600,
+                  "height": 1066,
+                  "alt": "무대에서 합을 맞추는 밴드"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/first-4.webp",
+                  "width": 1600,
+                  "height": 1066,
+                  "alt": "건반을 연주하는 모습"
                 }
               ]
             }
@@ -207,16 +207,16 @@ const korean = {
             {
               "gallery": [
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/second-1.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "2차 공연 무대에서 악기를 들고 찍은 단체 사진"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/second-2.webp",
+                  "width": 1100,
+                  "height": 1651,
+                  "alt": "건반을 연주하는 옆모습"
                 }
               ]
             }

@@ -179,22 +179,22 @@ const english = {
                   "alt": "Group photo with instruments on stage at the first show"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/first-2.webp",
+                  "width": 1600,
+                  "height": 1066,
+                  "alt": "Empty stage and instruments lit before the show"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/first-3.webp",
+                  "width": 1600,
+                  "height": 1066,
+                  "alt": "The band playing together on stage"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/first-4.webp",
+                  "width": 1600,
+                  "height": 1066,
+                  "alt": "Playing the keyboard"
                 }
               ]
             }
@@ -207,16 +207,16 @@ const english = {
             {
               "gallery": [
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/second-1.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Group photo with instruments on stage at the second show"
                 },
                 {
-                  "src": "",
-                  "width": 3,
-                  "height": 2,
-                  "alt": ""
+                  "src": "./assets/projects/sabong-band/second-2.webp",
+                  "width": 1100,
+                  "height": 1651,
+                  "alt": "Side view of playing the keyboard"
                 }
               ]
             }

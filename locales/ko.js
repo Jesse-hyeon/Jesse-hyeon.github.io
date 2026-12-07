@@ -27,7 +27,6 @@ const korean = {
     "careerLeadership": "경력 및 리더십",
     "honorsAwards": "수상 및 성과",
     "additionalActivities": "기타 활동",
-    "readMore": "자세히 보기",
     "industryProjects": "산업 프로젝트",
     "relatedProjects": "관련 프로젝트",
     "relatedAchievements": "관련 성과",
@@ -381,8 +380,7 @@ const korean = {
           "label": "공연 영상 보기 (YouTube)",
           "url": "https://www.youtube.com/@thesabong/videos"
         }
-      ],
-      "blurb": "공식 동아리가 아니라 음악을 좋아하는 친구들과 직접 만든 밴드 공연입니다. 기획, 장소 예약, 디자인, 공간 꾸미기, 음향 세팅까지 함께 맡았고, 저는 건반을 연주했습니다. 약 120석 규모의 공연을 두 차례 열었습니다."
+      ]
     },
     "choir-competition": {
       "title": "학부합창대회 음악 디렉터",
@@ -458,8 +456,7 @@ const korean = {
           "label": "2024 대회 영상 (YouTube)",
           "url": "https://www.youtube.com/watch?v=atCg1DYnSHM&t=2s"
         }
-      ],
-      "blurb": "2023년과 2024년 학부합창대회에서 음악 디렉터를 맡았습니다. 음원 편집부터 보컬, 건반, 밴드 녹음과 믹싱까지 Cubase로 직접 작업했습니다."
+      ]
     },
     "causal-x": {
       "title": "Causal X",
@@ -1015,8 +1012,7 @@ const korean = {
             }
           ]
         }
-      ],
-      "blurb": "한동대학교 축구동아리에서 왼쪽 풀백으로 뛰었습니다. 포항시 대학 연합 축제에도 참가했습니다."
+      ]
     },
     "sk-hynix-phase-1": {
       "title": "SK 하이닉스 1차 PoC",
@@ -1518,7 +1514,6 @@ const korean = {
     "likelion-leadership": {
       "title": "멋쟁이사자처럼 13기 대표",
       "summary": "한동대 지부 13기의 필드미팅과 홀리데이 해커톤을 기획·운영했고, 중앙해커톤 최우수상 수상",
-      "blurb": "한동대 지부 13기 대표로 활동하며, 필드미팅과 홀리데이 해커톤을 기획하고 운영했습니다.",
       "detailRole": "13기 대표 · 행사 기획·운영",
       "skills": [
         "프로그램 기획",
@@ -2160,8 +2155,7 @@ const korean = {
             }
           ]
         }
-      ],
-      "blurb": "생성형 AI로 세상에 없는 축구 유니폼을 만드는 개인 브랜딩 프로젝트입니다. 미드저니와 런웨이로 이미지를 만들고, SNS 콘텐츠 규격과 브랜드 가이드라인까지 직접 정리했습니다."
+      ]
     },
     "sw-festival": {
       "title": "한동 SW Festival 스마트 SW 공모전 최우수상 2건",
@@ -2470,7 +2464,7 @@ const korean = {
     },
     "addiction-psychology": {
       "title": "중독심리학회",
-      "summary": "한국심리학회 연차학술대회에 인스타그램 중독 연구 포스터를 발표하고, 연구방법론·통계 스터디를 진행",
+      "summary": "인스타그램 중독 연구로 한국심리학회 포스터를 발표하고 통계 스터디를 진행",
       "source": {
         "label": "Poster",
         "title": "대학생의 사회비교경향성이 인스타그램 중독에 미치는 영향: 수치심과 자기통제의 이중매개효과",
@@ -2540,8 +2534,7 @@ const korean = {
             }
           ]
         }
-      ],
-      "blurb": "인스타그램 중독을 주제로 한 연구에 공동 연구자로 참여해 한국심리학회 연차학술대회에서 포스터를 발표했습니다. 모형 설계와 연구방법론을 중심으로 공부했고, 방학 스터디에서 기초통계와 R은 직접 이끌었습니다."
+      ]
     },
     "sabong-band-first-performance": {
       "title": "사봉밴드 1차 공연",

@@ -303,8 +303,4 @@ html { scrollbar-color: var(--line) transparent; }
 @media (max-width: 560px) { .article-gallery { gap: 8px; } }
 
 
-#activities .cv-list { gap: 36px; }
-.entry-blurb { max-width: 62ch; margin: 8px 0 0; color: var(--body); font-size: 0.9375rem; line-height: 1.75; word-break: keep-all; }
-.entry-more { display: inline-block; margin-top: 10px; color: var(--muted); font-size: 0.8125rem; text-decoration-color: var(--line); text-underline-offset: 4px; }
-.entry-more:is(:hover, :focus-visible) { color: var(--accent-text); text-decoration-color: currentColor; }
 @media (max-width: 900px) { 

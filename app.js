@@ -101,23 +101,6 @@ function backgroundSection(key, records) {
   node.append(list);
   return node;
 }
-function activityArticles(records) {
-  const list = element("ul", "cv-list activity-list");
-  for (const source of [...records].sort(byStartDate)) {
-    const entry = localizedEntry(source);
-    const row = element("li", "cv-row");
-    row.id = source.id;
-    const body = element("div", "entry-content");
-    const heading = link("entry-link", "", entryHref(source));
-    heading.append(element("h3", "", entry.title));
-    body.append(heading);
-    if (entry.blurb) body.append(element("p", "entry-blurb", entry.blurb));
-    body.append(link("entry-more", text("ui.readMore"), entryHref(source)));
-    row.append(entryDate(entry), body);
-    list.append(row);
-  }
-  return list;
-}
 function showExperience() {
   const heading = element("h1", "visually-hidden", text("ui.experience"));
   heading.id = "timeline";
@@ -133,7 +116,7 @@ function showExperience() {
   const awards = section(text("ui.honorsAwards"), "honors");
   awards.append(entryList(entries.filter(entry => entry.category === "award"), { compact: true }));
   const activities = section(text("ui.additionalActivities"), "activities");
-  activities.append(activityArticles(entries.filter(entry =>
+  activities.append(entryList(entries.filter(entry =>
     entry.category === "activity" && !entry.parentId && !portfolioViews.careerLeadership.includes(entry.id)
   )));
   const educationSection = backgroundSection("education", education);

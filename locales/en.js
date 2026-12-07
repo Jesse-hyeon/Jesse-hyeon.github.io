@@ -18,7 +18,6 @@ const english = {
     education: "Education",
     military: "Military Service",
   },
-  activityGroups: { music: "Music", study: "Study & Learning", hobby: "Hobbies & Creative" },
   ui: {
     navLabel: "Primary navigation",
     about: "About",
@@ -30,6 +29,7 @@ const english = {
     careerLeadership: "Career & Leadership",
     honorsAwards: "Honors & Awards",
     additionalActivities: "Additional Activities",
+    readMore: "Read more",
     featuredProjects: "Featured Projects",
     industryProjects: "Industry Projects",
     relatedProjects: "Related Projects",
@@ -393,7 +393,8 @@ const english = {
           "label": "Watch the performances (YouTube)",
           "url": "https://www.youtube.com/@thesabong/videos"
         }
-      ]
+      ],
+      "blurb": "Not an official club: friends who love music put on their own band shows. We handled planning, venue booking, design, decoration and sound setup together, and I played keyboard. We staged two shows of about 120 seats."
     },
     "choir-competition": {
       "title": "College Choir Competition — Music Director",
@@ -469,7 +470,8 @@ const english = {
           "label": "2024 performance (YouTube)",
           "url": "https://www.youtube.com/watch?v=atCg1DYnSHM&t=2s"
         }
-      ]
+      ],
+      "blurb": "I served as music director for the 2023 and 2024 college choir competitions, handling everything from audio editing to vocal, keyboard and band recording and mixing in Cubase."
     },
     "causal-x": {
       "title": "Causal X",
@@ -1025,7 +1027,8 @@ const english = {
             }
           ]
         }
-      ]
+      ],
+      "blurb": "I played left back for Handong's football club, including at the Pohang inter-university festival."
     },
     "sk-hynix-phase-1": {
       "title": "SK hynix Phase 1 PoC (Impactive AI Internship)",
@@ -1981,7 +1984,8 @@ const english = {
             }
           ]
         }
-      ]
+      ],
+      "blurb": "A personal branding project that imagines football kits that don't exist, using generative AI. I made the images with Midjourney and Runway and set up the social content formats and brand guideline myself."
     },
     "sw-festival": {
       "title": "Handong SW Festival Smart SW Contest — Two Top Excellence Awards",
@@ -2360,7 +2364,8 @@ const english = {
             }
           ]
         }
-      ]
+      ],
+      "blurb": "As a co-researcher on an Instagram addiction study, I presented a poster at the Korean Psychological Association annual convention. I focused on model design and research methods, and led the basic statistics and R study groups during vacation."
     },
     "sabong-band-first-performance": {
       title: "Sabong Band 1st Performance",

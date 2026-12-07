@@ -101,20 +101,35 @@ function backgroundSection(key, records) {
   node.append(list);
   return node;
 }
-function activityGroups(records) {
-  const groups = portfolioViews.activityGroups;
-  const listed = groups.flatMap(group => group.ids);
-  return groups.map((group, index) => {
-    const members = records.filter(entry => group.ids.includes(entry.id) ||
-      (index === groups.length - 1 && !listed.includes(entry.id)));
-    if (!members.length) return null;
-    const node = element("details", "activity-group");
-    const summary = element("summary");
-    summary.append(element("span", "activity-group-title", text("activityGroups." + group.key)),
-      element("span", "activity-group-count", String(members.length)));
-    node.append(summary, entryList(members, { compact: true }));
-    return node;
-  }).filter(Boolean);
+function activityArticles(records) {
+  const list = element("ul", "cv-list activity-list");
+  for (const source of [...records].sort(byStartDate)) {
+    const entry = localizedEntry(source);
+    const row = element("li", "cv-row");
+    row.id = source.id;
+    const body = element("div", "entry-content");
+    const heading = link("entry-link", "", entryHref(source));
+    heading.append(element("h3", "", entry.title));
+    body.append(heading);
+    if (entry.blurb) body.append(element("p", "entry-blurb", entry.blurb));
+    body.append(link("entry-more", text("ui.readMore"), entryHref(source)));
+    row.append(entryDate(entry), body);
+    list.append(row);
+  }
+  return list;
+}
+function pageContents(items) {
+  const toc = element("nav", "page-toc");
+  toc.setAttribute("aria-label", text("ui.contents"));
+  toc.append(element("p", "toc-label", text("ui.contents")));
+  const list = element("ol", "toc-list");
+  for (const item of items) {
+    const entry = element("li", "");
+    entry.append(link("", item.label, "#" + item.id));
+    list.append(entry);
+  }
+  toc.append(list);
+  document.querySelector(".profile-copy")?.append(toc);
 }
 function showExperience() {
   const heading = element("h1", "page-title", text("ui.experience"));
@@ -129,12 +144,19 @@ function showExperience() {
   const awards = section(text("ui.honorsAwards"), "honors");
   awards.append(entryList(entries.filter(entry => entry.category === "award"), { compact: true }));
   const activities = section(text("ui.additionalActivities"), "activities");
-  activities.append(...activityGroups(entries.filter(entry =>
+  activities.append(activityArticles(entries.filter(entry =>
     entry.category === "activity" && !entry.parentId && !portfolioViews.careerLeadership.includes(entry.id)
   )));
-  const columns = element("div", "experience-columns");
-  columns.append(awards, activities);
-  main.append(career, columns, backgroundSection("education", education), backgroundSection("militaryService", militaryService));
+  const educationSection = backgroundSection("education", education);
+  const militarySection = backgroundSection("militaryService", militaryService);
+  main.append(career, awards, activities, educationSection, militarySection);
+  pageContents([
+    { id: "career", label: text("ui.careerLeadership") },
+    { id: "honors", label: text("ui.honorsAwards") },
+    { id: "activities", label: text("ui.additionalActivities") },
+    { id: "education", label: text("headings.education") },
+    { id: "militaryService", label: text("headings.military") },
+  ]);
 }
 function projectCard(source) {
   const entry = localizedEntry(source);

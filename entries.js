@@ -183,6 +183,7 @@ const entries = [
     "group": "2024",
     "order": 4,
     "category": "activity",
+    "parentId": "likelion-leadership",
     "startDate": "2024-01",
     "endDate": "2024-12",
     "detail": true
@@ -256,12 +257,6 @@ const militaryService = [{ startDate: "2021-08-17", endDate: "2023-02-16" }];
 const portfolioViews = {
   careerLeadership: ["causal-x", "impactive-internship", "likelion-leadership", "t-lab"],
   featuredProjects: ["causal-x", "causal-discovery"],
-  // Additional activities are folded under these groups; unlisted ones fall into the last group.
-  activityGroups: [
-    { key: "music", ids: ["sabong-band", "choir-competition"] },
-    { key: "study", ids: ["likelion-planning-track", "addiction-psychology"] },
-    { key: "hobby", ids: ["milan-football", "404-edition"] },
-  ],
 };
 const journey = [
   { year: "2020", key: "admission" },

@@ -133,16 +133,7 @@ const english = {
           "heading": "Projects I did at T-LAB",
           "blocks": [
             {
-              "p": "Company projects and a competition from 2025, done with Impactive AI. Details are in the linked experiences."
-            },
-            {
-              "list": [
-                "SK Siltron causal model PoC",
-                "SK hynix commodity price forecasting",
-                "SK On battery shipment forecasting",
-                "SK hynix DRAM price forecasting and causal analysis of surge and drop periods",
-                "G-Star Startup Competition, top excellence award"
-              ]
+              "p": "In 2025 I took part, through the society, in projects for SK Siltron, SK hynix and SK On, and in the G-Star Startup Competition. Details are in the linked experiences below."
             }
           ]
         },

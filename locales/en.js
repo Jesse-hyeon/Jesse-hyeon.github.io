@@ -1516,8 +1516,73 @@ const english = {
       ]
     },
     "likelion-leadership": {
-      title: "Like Lion 13th Cohort Representative",
-      summary: "Top Excellence Award at the Central Hackathon",
+      "title": "LikeLion 13th Cohort Lead",
+      "summary": "Led the Handong chapter's 13th cohort and designed a three-week field meeting (dot, line, shape); Top Excellence Award at the Central Hackathon",
+      "blurb": "As lead of the Handong chapter's 13th cohort, I designed a three-week field meeting that moved from understanding each role to collaboration, then to talks and the hackathon.",
+      "detailRole": "13th cohort lead · Field meeting design",
+      "skills": [
+        "Program design",
+        "Workshop design",
+        "Collaboration training"
+      ],
+      "domain": "IT club operations · Education planning",
+      "sections": [
+        {
+          "title": "Field meeting",
+          "heading": "Field meeting: three weeks of dot, line, shape",
+          "blocks": [
+            {
+              "p": "Before teams of planners, designers and developers built together in the hackathon, I designed a field meeting that combined **soft-skill sessions, project retrospectives and shared insights**. It ran three weeks as **dot, line and shape**, moving from understanding each role to collaboration to results."
+            }
+          ]
+        },
+        {
+          "title": "Dot",
+          "heading": "Dot: learning each role",
+          "blocks": [
+            {
+              "p": "Planning, design and development each learn about **their own point**."
+            },
+            {
+              "list": [
+                "**Work style:** a DISC work-type test and ground rules per track",
+                "**Planners:** Edward de Bono's Six Thinking Hats, with a problem scenario, discussion by hat and a solution per team",
+                "**Developers:** understanding front end and back end, a short quiz and a feature specification exercise",
+                "**Designers:** the basics of Figma and a UI quiz"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Line",
+          "heading": "Line: connecting the roles",
+          "blocks": [
+            {
+              "p": "The week of **connecting the points**. We began with the definition of collaboration and a brand sprint (what, why, how, identity, naming), then listed and presented the elements of good collaboration and held an IR pitch on random items."
+            },
+            {
+              "p": "Roles were then paired to cover what each needs from the other."
+            },
+            {
+              "list": [
+                "**Planning and design:** collecting UX references, moodboards and UI references, and settling a design concept",
+                "**Front end and back end:** CORS errors and writing an API specification",
+                "**Design and front end:** what each owes the other and why a design system is needed",
+                "**Planning and back end:** how to write a feature specification"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shape",
+          "heading": "Shape: from talks to the hackathon",
+          "blocks": [
+            {
+              "p": "We invited **alumni who had already achieved results** to give talks, and the hackathon began afterwards."
+            }
+          ]
+        }
+      ]
     },
     "likelion-hackathon-award": {
       "title": "LikeLion Central Hackathon — Top Excellence Award",

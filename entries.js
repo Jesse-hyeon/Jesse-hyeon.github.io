@@ -111,7 +111,8 @@ const entries = [
     "order": 5,
     "category": "activity",
     "startDate": "2025-01",
-    "endDate": "2026-01"
+    "endDate": "2026-01",
+    "detail": true
   },
   {
     "id": "likelion-hackathon-award",

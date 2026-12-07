@@ -118,19 +118,6 @@ function activityArticles(records) {
   }
   return list;
 }
-function pageContents(items) {
-  const toc = element("nav", "page-toc");
-  toc.setAttribute("aria-label", text("ui.contents"));
-  toc.append(element("p", "toc-label", text("ui.contents")));
-  const list = element("ol", "toc-list");
-  for (const item of items) {
-    const entry = element("li", "");
-    entry.append(link("", item.label, "#" + item.id));
-    list.append(entry);
-  }
-  toc.append(list);
-  document.querySelector(".profile-copy")?.append(toc);
-}
 function showExperience() {
   const heading = element("h1", "visually-hidden", text("ui.experience"));
   heading.id = "timeline";
@@ -152,14 +139,6 @@ function showExperience() {
   const educationSection = backgroundSection("education", education);
   const militarySection = backgroundSection("militaryService", militaryService);
   main.append(career, industry, awards, activities, educationSection, militarySection);
-  pageContents([
-    { id: "career", label: text("ui.careerLeadership") },
-    { id: "industry", label: text("ui.industryProjects") },
-    { id: "honors", label: text("ui.honorsAwards") },
-    { id: "activities", label: text("ui.additionalActivities") },
-    { id: "education", label: text("headings.education") },
-    { id: "militaryService", label: text("headings.military") },
-  ]);
 }
 function richText(node, value) {
   for (const part of String(value).split(/(\*\*[^*]+\*\*|==[^=]+==|`[^`]+`)/)) {

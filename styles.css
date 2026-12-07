@@ -307,5 +307,4 @@ html { scrollbar-color: var(--line) transparent; }
 .entry-blurb { max-width: 62ch; margin: 8px 0 0; color: var(--body); font-size: 0.9375rem; line-height: 1.75; word-break: keep-all; }
 .entry-more { display: inline-block; margin-top: 10px; color: var(--muted); font-size: 0.8125rem; text-decoration-color: var(--line); text-underline-offset: 4px; }
 .entry-more:is(:hover, :focus-visible) { color: var(--accent-text); text-decoration-color: currentColor; }
-.page-toc { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 0.8125rem; }
-@media (max-width: 900px) { .page-toc { display: none; } }
+@media (max-width: 900px) { 

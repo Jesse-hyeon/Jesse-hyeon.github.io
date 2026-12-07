@@ -2138,7 +2138,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "A professor-led society where members learn addiction treatment practice grounded in **motivational enhancement theory**, along with basic statistics and experimental design. I joined as an **undergraduate learning research for the first time** and presented a conference poster as a co-researcher. The topic was **Instagram addiction**, and I focused on **model design and research methodology**."
+              "p": "A society advised by a **professor of counseling psychology**, where members learn addiction treatment practice grounded in **motivational enhancement theory**, along with basic statistics and experimental design. I joined as an **undergraduate learning research for the first time** and presented a conference poster as a co-researcher. The topic was **Instagram addiction**, and I focused on **model design and research methodology**."
             }
           ]
         },
@@ -2153,10 +2153,10 @@ const english = {
               "figures": [
                 {
                   "src": "./assets/projects/addiction-psychology/abstract.webp",
-                  "width": 1379,
-                  "height": 1670,
+                  "width": 1400,
+                  "height": 1880,
                   "alt": "Abstract printed in the convention proceedings, with the research purpose, methods, results and keywords",
-                  "caption": "Abstract in the convention proceedings (author details omitted)"
+                  "caption": "Abstract in the convention proceedings (some author details masked)"
                 }
               ]
             },

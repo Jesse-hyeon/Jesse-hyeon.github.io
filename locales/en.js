@@ -155,6 +155,17 @@ const english = {
             },
             {
               "p": "To close that gap I researched **a framework that combines lag-wise relationship strength with variable change to compute factor contributions at each point in time**, which led to Causal X and a paper."
+            },
+            {
+              "p": "Algorithms I ran hands-on along the way:"
+            },
+            {
+              "list": [
+                "**Constraint-based:** PCMCI, PCMCI+, LPCMCI, RPCMCI",
+                "**Score and optimization based:** DYNOTEARS, NTS-NOTEARS",
+                "**Functional model based:** VARLiNGAM",
+                "**Others:** NBCB, CBNB, Granger causality"
+              ]
             }
           ]
         },

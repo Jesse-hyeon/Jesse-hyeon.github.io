@@ -997,8 +997,8 @@ const korean = {
                   "src": "./assets/projects/milan/team.webp",
                   "width": 791,
                   "height": 423,
-                  "alt": "경기를 마치고 모인 팀원들의 단체 사진",
-                  "caption": "경기 후 단체 사진"
+                  "alt": "포항시 대학 연합 축제 경기를 마치고 모인 팀원들의 단체 사진",
+                  "caption": "포항시 대학 연합 축제 경기 후 단체 사진"
                 },
                 {
                   "src": "./assets/projects/milan/training.webp",

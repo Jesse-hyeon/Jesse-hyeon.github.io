@@ -997,8 +997,8 @@ const english = {
                   "src": "./assets/projects/milan/team.webp",
                   "width": 791,
                   "height": 423,
-                  "alt": "Team photo of the players after a match",
-                  "caption": "Team photo after a match"
+                  "alt": "Team photo of the players after a match at the Pohang inter-university festival",
+                  "caption": "Team photo after a match at the Pohang inter-university festival"
                 },
                 {
                   "src": "./assets/projects/milan/training.webp",

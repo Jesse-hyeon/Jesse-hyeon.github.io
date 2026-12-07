@@ -131,8 +131,7 @@ test("Experience is the landing page with education and military service", () =>
   assert.equal(page.document.querySelectorAll("[data-nav]").length, 2);
   assert(!page.document.getElementById("journey"));
   assert(page.document.getElementById("career"));
-  assert(page.document.querySelector(".profile-description").textContent.includes("심리학을 전공했으며"));
-  assert(!page.document.querySelector(".profile-description").textContent.includes("상담심리학을 전공했으며"));
+  assert(!page.document.querySelector(".profile-description"));
   assert(page.main.textContent.includes("2027.02"));
   assert(page.main.textContent.includes("2021.08.17 – 2023.02.16"));
   assert(!page.main.textContent.includes("전역일"));

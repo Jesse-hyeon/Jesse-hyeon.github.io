@@ -199,7 +199,8 @@ const entries = [
     "order": 8,
     "category": "activity",
     "startDate": "2024-01",
-    "endDate": "2024-12"
+    "endDate": "2024-12",
+    "detail": true
   },
   {
     "id": "sabong-band-first-performance",

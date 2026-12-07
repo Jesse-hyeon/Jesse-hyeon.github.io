@@ -2117,8 +2117,78 @@ const english = {
       ]
     },
     "addiction-psychology": {
-      title: "Addiction Psychology Society",
-      summary: "",
+      "title": "Addiction Psychology Society",
+      "summary": "Presented an Instagram addiction poster at the Korean Psychological Association annual convention and ran research methods and statistics study groups",
+      "source": {
+        "label": "Poster",
+        "title": "The Effect of Social Comparison Tendency on Instagram Addiction Tendency: A Double Mediating Effect of Shame and Self-control",
+        "venue": "2024 78th Korean Psychological Association Annual Convention · Undergraduate poster (Addiction Psychology) · Co-author"
+      },
+      "detailRole": "Co-researcher · Statistics study leader",
+      "skills": [
+        "SPSS",
+        "jamovi",
+        "R",
+        "PROCESS Macro"
+      ],
+      "domain": "Addiction psychology · Research methods",
+      "sections": [
+        {
+          "title": "About",
+          "heading": "About",
+          "blocks": [
+            {
+              "p": "I joined a society studying addiction psychology as an **undergraduate learning research for the first time** and presented a conference poster as a co-researcher. The topic was **Instagram addiction**, and I took part mainly by studying **model design and research methodology**."
+            }
+          ]
+        },
+        {
+          "title": "Study: Instagram addiction",
+          "heading": "Study: Instagram addiction",
+          "blocks": [
+            {
+              "p": "Drawing on escape theory, we explained how a high tendency toward social comparison leads to Instagram addiction through **shame** and **self-control** as sequential mediators."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/addiction-psychology/model.webp",
+                  "width": 710,
+                  "height": 495,
+                  "alt": "Research model showing social comparison tendency leading to Instagram addiction through shame and self-control",
+                  "caption": "Research model: social comparison tendency → shame → self-control → Instagram addiction."
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Sample:** 189 valid responses from university students who use Instagram",
+                "**Measures:** social comparison tendency, shame, self-control, Korean version of the Instagram addiction scale",
+                "**Analysis:** descriptive statistics and correlations, then sequential mediation with PROCESS Macro model 6",
+                "**Result:** the sequential mediation from social comparison tendency through shame and self-control to Instagram addiction was significant"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vacation study groups",
+          "heading": "Vacation study groups",
+          "blocks": [
+            {
+              "p": "To build the knowledge the research needed, we ran these study groups over the vacation, and **I led the basic statistics and R groups myself.**"
+            },
+            {
+              "list": [
+                "Basics of psychological statistics",
+                "Research methods",
+                "Basic statistics (led)",
+                "SPSS",
+                "R (led)"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "sabong-band-first-performance": {
       title: "Sabong Band 1st Performance",

@@ -1533,6 +1533,17 @@ const english = {
           "blocks": [
             {
               "p": "Before teams of planners, designers and developers built together in the hackathon, I designed a field meeting that combined **soft-skill sessions, project retrospectives and shared insights**. It ran three weeks as **dot, line and shape**, moving from understanding each role to collaboration to results."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/session.webp",
+                  "width": 1290,
+                  "height": 708,
+                  "alt": "Participants discussing around desks covered in sticky notes at the field meeting",
+                  "caption": "The field meeting in session"
+                }
+              ]
             }
           ]
         },
@@ -1549,6 +1560,39 @@ const english = {
                 "**Planners:** Edward de Bono's Six Thinking Hats, with a problem scenario, discussion by hat and a solution per team",
                 "**Developers:** understanding front end and back end, a short quiz and a feature specification exercise",
                 "**Designers:** the basics of Figma and a UI quiz"
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/disc.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Slide describing the four DISC work styles: dominance, steadiness, influence and conscientiousness",
+                  "caption": "Checking my work style with DISC"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/six-hats.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Planning session slide showing six colored hats and their thinking styles",
+                  "caption": "Planning session: Six Thinking Hats"
+                }
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/design-system.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Slide explaining what a design system is",
+                  "caption": "Designer session: what is a design system"
+                }
               ]
             }
           ]
@@ -1569,6 +1613,17 @@ const english = {
                 "**Front end and back end:** CORS errors and writing an API specification",
                 "**Design and front end:** what each owes the other and why a design system is needed",
                 "**Planning and back end:** how to write a feature specification"
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/brand-formula.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Brand sentence slide to fill in what, for whom, why and how a brand sells",
+                  "caption": "Brand sprint: filling in the brand sentence"
+                }
               ]
             }
           ]

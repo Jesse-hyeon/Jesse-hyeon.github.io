@@ -770,7 +770,7 @@ const english = {
       ]
     },
     "sk-hynix-phase-2": {
-      "title": "SK hynix Phase 2 PoC (Impactive AI Internship)",
+      "title": "SK hynix Phase 2 PoC",
       "summary": "Causal structure analysis that explains, quarter by quarter, what pushed DRAM prices up or down",
       "detailRole": "Causal analysis · Visualization",
       "skills": [
@@ -894,7 +894,7 @@ const english = {
       ]
     },
     "impactive-ai": {
-      "title": "Impactive-ai Causal Analysis Solution Planning and Development",
+      "title": "Impactive AI Causal Analysis Solution Planning & Development",
       "summary": "Turned the Impact Score into the causal analysis chart of a commodity price forecasting product",
       "detailRole": "Scoring logic · Chart UI",
       "skills": [
@@ -1019,7 +1019,7 @@ const english = {
       "blurb": "I played left back for Handong's football club, including at the Pohang inter-university festival."
     },
     "sk-hynix-phase-1": {
-      "title": "SK hynix Phase 1 PoC (Impactive AI Internship)",
+      "title": "SK hynix Phase 1 PoC",
       "summary": "A first PoC that used causal analysis to find leading signals of sharp DRAM price moves",
       "detailRole": "Causal analysis · Visualization",
       "skills": [
@@ -1201,7 +1201,7 @@ const english = {
       ]
     },
     "sk-siltron": {
-      "title": "SK siltron Project PoC",
+      "title": "SK siltron PoC",
       "summary": "Causal analysis to pick, from 1,500+ variables, those that lead wafer demand",
       "detailRole": "Causal analysis · Feature selection",
       "skills": [
@@ -1351,7 +1351,7 @@ const english = {
       ]
     },
     "sk-on": {
-      "title": "SK ON Battery Demand Forecasting Project",
+      "title": "SK ON Battery Demand Forecasting",
       "summary": "Exploring battery shipment forecasting through lagged causal analysis of production, shipments, sales and inventory",
       "detailRole": "Early data analysis · Causal analysis",
       "skills": [
@@ -1444,7 +1444,7 @@ const english = {
       ]
     },
     "commax-demand-forecasting": {
-      "title": "COMMAX Demand Forecasting Project",
+      "title": "COMMAX Demand Forecasting",
       "summary": "Forecasting monthly shipments by first screening which items were predictable from their demand patterns",
       "detailRole": "Solo · analysis through presentation",
       "skills": [

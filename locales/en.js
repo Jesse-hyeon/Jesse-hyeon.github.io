@@ -459,7 +459,7 @@ const english = {
       "summary": "A procurement support service analyzing the causes of commodity price changes and their time-lagged effects.",
       "label": "Startup",
       "detailRole": "Service planning, Modeling, Sales",
-      "skills": ["PCMCI+", "LPCMCI", "DYNOTEARS"],
+      "skills": ["Causal Discovery", "Causal Inference"],
       "domain": "Commodities, Agriculture",
       "sections": [
         {

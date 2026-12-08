@@ -25,7 +25,7 @@ const entries = [
     "order": 1,
     "category": "project",
     "startDate": "2026-06",
-    "ongoing": true,
+    "endDate": "2026-12",
     "detail": true
   },
   {

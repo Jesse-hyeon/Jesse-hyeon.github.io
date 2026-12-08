@@ -131,7 +131,7 @@ html { scrollbar-color: var(--line) transparent; }
   border-radius: 999px; color: var(--muted); font-size: 0.875rem; text-decoration: none;
   transition: color 160ms ease, background-color 160ms ease;
 }
-.back-icon { width: 8px; height: 8px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateX(2px) rotate(45deg); }
+.back-icon { width: 8px; height: 8px; border-left: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateX(2px) rotate(45deg); }
 @media (max-width: 900px) { .back-link { left: 8px; } }
 @media (max-width: 560px) { .back-link { left: 4px; } }
 .back-link:is(:hover, :focus-visible, :active) { color: var(--ink); background: var(--hover); }

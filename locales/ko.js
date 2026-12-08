@@ -48,7 +48,7 @@ const korean = {
     "downloadKo": "KO PDF",
     "downloadEn": "EN PDF",
     "back": "목록으로 돌아가기",
-    "backShort": "경험",
+    "backShort": "Back",
     "skipLink": "본문으로"
   },
   "journey": {

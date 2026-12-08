@@ -33,8 +33,7 @@ const entries = [
     "group": "2026",
     "order": 2,
     "category": "award",
-    "startDate": "2026-01",
-    "endDate": "2026-06",
+    "startDate": "2026-06",
     "detail": true
   },
   {

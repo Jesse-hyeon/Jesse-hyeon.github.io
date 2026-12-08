@@ -892,7 +892,7 @@ const english = {
     },
     "impactive-ai": {
       "title": "Impactive AI Causal Analysis Solution Planning and Development",
-      "summary": "Devised a custom contribution metric to address the practical interpretation limits of existing causal coefficients (val) and implemented it in causal analysis charts",
+      "summary": "Devised a custom contribution metric to address the practical interpretation limits of existing causal coefficients and implemented it in causal analysis charts",
       "detailRole": "Scoring logic · Chart UI",
       "skills": [
         "Constraint-based causal discovery",
@@ -1348,7 +1348,7 @@ const english = {
     },
     "sk-on": {
       "title": "SK ON Battery Demand Forecasting",
-      "summary": "Modeled battery shipments by vehicle model (PGM), incorporating lagged causal relationships among production, shipments, sales and inventory",
+      "summary": "Modeled battery shipments by vehicle model, incorporating lagged causal relationships among production, shipments, sales and inventory",
       "detailRole": "Early data analysis · Causal analysis",
       "skills": [
         "PCMCI",

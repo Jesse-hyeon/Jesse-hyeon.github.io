@@ -551,10 +551,8 @@ const english = {
           "blocks": [
             {
               "list": [
-                "**Built:** commodity and market data infrastructure, a causal-discovery driver analysis framework, and a web dashboard",
-                "**Validating:** comparing causal analysis results with price drivers extracted from about 900,000 news articles (copper)",
-                "**Technical milestones:** best paper award and a provisional patent application",
-                "**Next:** technical partnership and joint PoC with PLYN, 30 more buyer interviews, and expanding to corn, coffee and crude oil"
+                "Developed a driver analysis framework based on time-series causal discovery, and built the commodity and market data pipeline and web dashboard",
+                "Filed a patent with a provisional specification, won the KADS Best Paper Award, and pursuing a technology partnership with a procurement AI solution company for manufacturers"
               ]
             }
           ]

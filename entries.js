@@ -100,7 +100,8 @@ const entries = [
     "group": "2025",
     "order": 4,
     "category": "project",
-    "startDate": "2025-11",
+    "startDate": "2025-10",
+    "endDate": "2025-11",
     "parentId": "impactive-internship",
     "detail": true
   },

@@ -462,9 +462,9 @@ const english = {
       "skills": ["PCMCI+", "LPCMCI", "DYNOTEARS"],
       "domain": "Commodities, Agriculture",
       "hero": {
-        "src": "./assets/projects/causal-x/dashboard.webp",
-        "width": 1736,
-        "height": 1035,
+        "src": "./assets/projects/causal-x/dashboard-screens.webp",
+        "width": 1672,
+        "height": 987,
         "alt": "Four screens of the Causal X web dashboard: copper price history with causal structure exploration, intervention effect simulation, price outlook simulation, and comparison of possible future causal structures.",
         "caption": "Causal X web dashboard: drivers and lags, causal simulation, price outlook, and possible future causal structures."
       },

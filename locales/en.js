@@ -460,7 +460,7 @@ const english = {
       "label": "Startup",
       "detailRole": "Service planning, Modeling, Sales",
       "skills": ["Tigramite", "CausalNex"],
-      "domain": "Commodity procurement, Time series",
+      "domain": "Commodities, Agriculture",
       "hero": {
         "src": "",
         "width": 16,

@@ -460,7 +460,7 @@ const korean = {
       "label": "창업",
       "detailRole": "서비스 기획, 모델링, 영업",
       "skills": ["Tigramite", "CausalNex"],
-      "domain": "원자재 조달, 시계열",
+      "domain": "원자재, 농산물",
       "hero": {
         "src": "",
         "width": 16,

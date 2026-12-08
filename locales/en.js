@@ -2464,7 +2464,7 @@ const english = {
     },
     "addiction-psychology": {
       "title": "Addiction Psychology Society",
-      "summary": "Presented Instagram addiction research as a poster at the Korean Psychological Association and conducted statistics study sessions",
+      "summary": "Presented a research poster at the Korean Psychological Association and conducted statistics study sessions",
       "source": {
         "label": "Poster",
         "title": "The Effect of Social Comparison Tendency on Instagram Addiction Tendency: A Double Mediating Effect of Shame and Self-control",

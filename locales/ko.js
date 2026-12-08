@@ -459,7 +459,7 @@ const korean = {
       "summary": "원자재 가격 변동의 원인과 영향 시차를 분석하는 구매 지원 서비스",
       "label": "창업",
       "detailRole": "서비스 기획, 모델링, 영업",
-      "skills": ["Tigramite", "CausalNex"],
+      "skills": ["PCMCI+", "LPCMCI", "DYNOTEARS"],
       "domain": "원자재, 농산물",
       "hero": {
         "src": "",

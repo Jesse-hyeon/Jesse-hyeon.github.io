@@ -129,12 +129,12 @@ html { scrollbar-color: var(--line) transparent; }
   position: fixed; z-index: 11; top: 14px; left: calc(50% - min(1160px, 100% - 64px) / 2 - 12px);
   display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px;
   border-radius: 999px; color: var(--muted); font-size: 0.875rem; text-decoration: none;
-  transition: color 160ms ease, background-color 160ms ease;
+  transition: color 160ms ease;
 }
 .back-icon { width: 8px; height: 8px; border-left: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateX(2px) rotate(45deg); }
 @media (max-width: 900px) { .back-link { left: 8px; } }
 @media (max-width: 560px) { .back-link { left: 4px; } }
-.back-link:is(:hover, :focus-visible, :active) { color: var(--ink); background: var(--hover); }
+.back-link:is(:hover, :focus-visible, :active) { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .back-link { transition: none; } }
 .page-title + .entry-range { display: block; margin-top: 16px; }
 .detail-summary, .detail-role, .detail-copy { font-size: 0.9375rem; color: var(--body); line-height: 1.8; word-break: keep-all; white-space: pre-line; }

@@ -461,6 +461,7 @@ const korean = {
       "detailRole": "서비스 기획, 모델링, 영업",
       "skills": ["Causal Discovery", "Causal Inference"],
       "domain": "원자재, 농산물",
+      "relatedNotes": { "causal-discovery": "시계열 인과발견 기반 원자재 가격 변동 요인 분석 연구 성과 발표" },
       "sections": [
         {
           "title": "문제정의",
@@ -551,7 +552,7 @@ const korean = {
           "blocks": [
             {
               "list": [
-                "시계열 인과발견 기반 요인 분석 프레임워크 개발 및 원자재·시장 데이터 수집 인프라, 웹 대시보드 구축",
+                "시계열 인과발견 기반 요인 분석 프레임워크 개발 및 원자재, 시장 데이터 수집 인프라, 웹 대시보드 구축",
                 "임시명세서 기반 특허 출원, 한국데이터사이언스학회 우수논문 수상, 제조 구매 AI 솔루션 기업과의 기술 제휴 추진"
               ]
             }

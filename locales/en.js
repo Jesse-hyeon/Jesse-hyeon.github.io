@@ -461,6 +461,7 @@ const english = {
       "detailRole": "Service planning, Modeling, Sales",
       "skills": ["Causal Discovery", "Causal Inference"],
       "domain": "Commodities, Agriculture",
+      "relatedNotes": { "causal-discovery": "presented research on analyzing commodity price drivers with time-series causal discovery" },
       "sections": [
         {
           "title": "Problem definition",

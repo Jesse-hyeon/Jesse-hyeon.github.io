@@ -76,6 +76,18 @@ function entryList(data, options) {
   for (const entry of [...data].sort(byStartDate)) list.append(entryRow(entry, options));
   return list;
 }
+function notedList(data, notes) {
+  const list = element("ul", "article-list");
+  for (const source of [...data].sort(byStartDate)) {
+    const item = element("li");
+    const name = element("strong");
+    const title = localizedEntry(source).title;
+    name.append(source.detail ? link("", title, detailUrl(source.id)) : title);
+    item.append(name, " (" + source.startDate.replaceAll("-", ".") + "): " + notes[source.id]);
+    list.append(item);
+  }
+  return list;
+}
 function section(title, id) {
   const node = element("section", "content-section");
   if (id) node.id = id;
@@ -372,7 +384,8 @@ function showDetail() {
     const label = (numbered ? sectionNumber(number) : "") + heading;
     const node = section(label, "section-" + number);
     if (numbered) node.className = "content-section article-section";
-    node.append(entryList(records));
+    // With a note for every record, the section reads like the body bullet lists.
+    node.append(records.every(item => entry.relatedNotes?.[item.id]) ? notedList(records, entry.relatedNotes) : entryList(records));
     article.append(node);
     if (numbered) tocItems.push({ id: node.id, label });
   };

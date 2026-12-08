@@ -186,6 +186,8 @@ html { scrollbar-color: var(--line) transparent; }
 .article-copy { margin: 0; font-size: 0.9375rem; line-height: 1.85; color: var(--body); word-break: keep-all; }
 .article-copy + .article-copy { margin-top: 14px; }
 .article-copy strong, .article-list strong { color: var(--ink); font-weight: 650; }
+.article-list strong a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.article-list strong a:hover { text-decoration-color: currentColor; }
 .article-copy .text-accent { color: var(--accent-text); }
 .article-body code { padding: 1px 5px; border-radius: 4px; background: #f2f2f2; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.85em; color: var(--ink); }
 .article-list { display: grid; gap: 12px; margin: 20px 0; padding: 0; list-style: none; }

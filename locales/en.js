@@ -86,9 +86,9 @@ const english = {
     "t-lab": {
       "title": "T-LAB Technology Entrepreneurship Society",
       "summary": "Research on time-series predictive modeling and causal discovery",
-      "detailRole": "Member (ML study · causal discovery)",
+      "detailRole": "Member",
       "skills": ["Python", "Causal discovery"],
-      "domain": "Time-series data · Tech startups",
+      "domain": "Time-series data, Tech startups",
       "sections": [
         {
           "title": "About",
@@ -241,8 +241,8 @@ const english = {
     "impactive-internship": {
       "title": "Impactive AI Internship",
       "summary": "Conducted demand forecasting and causal analysis projects for major Korean enterprises",
-      "detailRole": "Data Science team intern (business title: Manager)",
-      "domain": "Industrial AI · Causal analysis",
+      "detailRole": "Data Science team intern",
+      "domain": "Industrial AI, Causal analysis",
       "sections": [
         {
           "title": "Responsibilities",
@@ -284,7 +284,7 @@ const english = {
     "sabong-band": {
       "title": "Sabong Band — Performance Planning & Participation",
       "summary": "Independently planned and performed in on-campus band concerts",
-      "domain": "Event planning · Music",
+      "domain": "Event planning, Music",
       "sections": [
         {
           "title": "About",
@@ -370,7 +370,7 @@ const english = {
           ]
         }
       ],
-      "detailRole": "Keyboard · Event planning",
+      "detailRole": "Keyboard, Event planning",
       "links": [
         {
           "label": "Watch the performances (YouTube)",
@@ -458,13 +458,9 @@ const english = {
       "title": "Causal X",
       "summary": "A procurement support service analyzing the causes of commodity price changes and their time-lagged effects.",
       "label": "Startup",
-      "detailRole": "Modeling · Product · Sales",
-      "skills": [
-        "PCMCI+",
-        "DoWhy",
-        "Python"
-      ],
-      "domain": "Commodity procurement · Time series",
+      "detailRole": "Service planning, Modeling, Sales",
+      "skills": ["Tigramite", "CausalNex"],
+      "domain": "Commodity procurement, Time series",
       "hero": {
         "src": "",
         "width": 16,
@@ -589,7 +585,7 @@ const english = {
       "summary": "",
       "projectTitle": "Causal Discovery Research",
       "projectSummary": "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
-      "detailRole": "First author · End-to-end",
+      "detailRole": "First author, End-to-end",
       "skills": [
         "LPCMCI",
         "Tigramite"
@@ -765,13 +761,13 @@ const english = {
     "sk-hynix-phase-2": {
       "title": "SK hynix Phase 2 PoC",
       "summary": "Time-series causal structure analysis to identify the drivers of quarterly DRAM price increases and decreases",
-      "detailRole": "Causal analysis · Visualization",
+      "detailRole": "Causal analysis, Visualization",
       "skills": [
         "LPCMCI",
         "Tigramite",
         "Python"
       ],
-      "domain": "Semiconductors · DRAM prices",
+      "domain": "Semiconductors, DRAM prices",
       "source": {
         "label": "Client",
         "title": "SK hynix",
@@ -889,7 +885,7 @@ const english = {
     "impactive-ai": {
       "title": "Impactive AI Causal Analysis Solution Planning and Development",
       "summary": "Devised a custom contribution metric to address the practical interpretation limits of existing causal coefficients and implemented it in causal analysis charts",
-      "detailRole": "Scoring logic · Chart UI",
+      "detailRole": "Scoring logic, Chart UI",
       "skills": ["Causal discovery", "Impact Score"],
       "domain": "Commodity price forecasting",
       "source": {
@@ -956,7 +952,7 @@ const english = {
       "title": "Member of H-Milan Football Team",
       "summary": "Participated in Handong Global University's campus football club",
       "detailRole": "Defender (left back)",
-      "domain": "Sports · Clubs",
+      "domain": "Sports, Clubs",
       "sections": [
         {
           "title": "About",
@@ -1010,13 +1006,13 @@ const english = {
     "sk-hynix-phase-1": {
       "title": "SK hynix Phase 1 PoC",
       "summary": "Identified leading indicators of sharp DRAM price changes through time-series causal analysis",
-      "detailRole": "Causal analysis · Visualization",
+      "detailRole": "Causal analysis, Visualization",
       "skills": [
         "PCMCI",
         "ParCorr",
         "Python"
       ],
-      "domain": "Semiconductors · DRAM prices",
+      "domain": "Semiconductors, DRAM prices",
       "source": {
         "label": "Client",
         "title": "SK hynix",
@@ -1192,9 +1188,9 @@ const english = {
     "sk-siltron": {
       "title": "SK siltron PoC",
       "summary": "Performed causal analysis to select leading indicators of wafer demand from approximately 1,500 variables",
-      "detailRole": "Causal analysis · Feature selection",
+      "detailRole": "Causal analysis, Feature selection",
       "skills": ["PCMCI+", "LightGBM"],
-      "domain": "Silicon wafers · Demand forecasting",
+      "domain": "Silicon wafers, Demand forecasting",
       "source": {
         "label": "Client",
         "title": "SK siltron",
@@ -1337,9 +1333,9 @@ const english = {
     "sk-on": {
       "title": "SK ON Battery Demand Forecasting",
       "summary": "Modeled battery shipments by vehicle model, incorporating lagged causal relationships among production, shipments, sales and inventory",
-      "detailRole": "Early data analysis · Causal analysis",
+      "detailRole": "Early data analysis, Causal analysis",
       "skills": ["PCMCI+", "LPCMCI"],
-      "domain": "EV batteries · Demand forecasting",
+      "domain": "EV batteries, Demand forecasting",
       "source": {
         "label": "Client",
         "title": "SK On",
@@ -1425,9 +1421,9 @@ const english = {
     "commax-demand-forecasting": {
       "title": "COMMAX Demand Forecasting",
       "summary": "Selected forecastable items based on demand patterns and built monthly shipment forecasting models",
-      "detailRole": "Solo · analysis through presentation",
+      "detailRole": "Solo, analysis through presentation",
       "skills": ["LightGBM", "XGBoost"],
-      "domain": "Smart home devices · Demand forecasting",
+      "domain": "Smart home devices, Demand forecasting",
       "source": {
         "label": "Client",
         "title": "COMMAX",
@@ -1491,9 +1487,9 @@ const english = {
     "likelion-leadership": {
       "title": "LikeLion 13th Cohort Lead",
       "summary": "Led a chapter of Korea's largest IT entrepreneurship club network and won the Top Excellence Award at the Central Hackathon",
-      "detailRole": "13th cohort lead · Event planning & operations",
+      "detailRole": "13th cohort lead, Event planning & operations",
       "skills": ["Program design", "Workshops"],
-      "domain": "IT club operations · Education planning",
+      "domain": "Club operations, Education",
       "sections": [
         {
           "title": "Cohort",
@@ -1678,12 +1674,12 @@ const english = {
     "likelion-hackathon-award": {
       "title": "LikeLion Central Hackathon — Top Excellence Award",
       "summary": "Eoulrim, an online seafood auction platform built from problems found on site",
-      "detailRole": "PM · Planning · Design drafts · CNN model · Presentation",
+      "detailRole": "PM, CNN model, Presentation",
       "skills": [
         "CNN",
         "Image Classification"
       ],
-      "domain": "Seafood auctions · Computer vision",
+      "domain": "Seafood auctions, Computer vision",
       "source": {
         "label": "Competition",
         "title": "LikeLion Central Hackathon",
@@ -1803,8 +1799,8 @@ const english = {
     "g-star-award": {
       "title": "G-STAR Startup Competition — Top Excellence Award (Gyeongsangbuk-do Governor's Award)",
       "summary": "commit, a service that helps students learn for themselves instead of outsourcing their thinking to AI",
-      "detailRole": "PM · Planning · Frontend · Pitch",
-      "domain": "EdTech · AI learning tool",
+      "detailRole": "PM, Planning, Frontend, Pitch",
+      "domain": "EdTech, AI learning tool",
       "source": {
         "label": "Competition",
         "title": "G-STAR Startup Competition",
@@ -1887,12 +1883,12 @@ const english = {
     "demo-day-award": {
       "title": "Startup Demo Day — Top Excellence Award",
       "summary": "Einstein, a learning support platform for students unsure how to study with AI",
-      "detailRole": "Interviews · Planning · Screen design · Frontend · Pitch",
+      "detailRole": "Planning, Frontend, Pitch",
       "skills": [
         "LangGraph",
         "RAG"
       ],
-      "domain": "EdTech · AI learning tool",
+      "domain": "EdTech, AI learning tool",
       "source": {
         "label": "Competition",
         "title": "Handong University Startup Competition",
@@ -1986,8 +1982,8 @@ const english = {
     "rpm-award-2025": {
       "title": "RPM Startup Competition — Excellence Award",
       "summary": "Entered with the learning service commit",
-      "detailRole": "PM · Planning · Frontend · Pitch",
-      "domain": "EdTech · AI learning tool",
+      "detailRole": "PM, Planning, Frontend, Pitch",
+      "domain": "EdTech, AI learning tool",
       "source": {
         "label": "Competition",
         "title": "RPM Startup Competition",
@@ -2013,13 +2009,13 @@ const english = {
     "404-edition": {
       "title": "404 Edition",
       "summary": "A custom football kit branding project powered by generative AI",
-      "detailRole": "Planning · Image generation · Branding",
+      "detailRole": "Planning, Image generation, Branding",
       "skills": [
         "Midjourney",
         "Runway",
         "Figma"
       ],
-      "domain": "Generative AI · Branding · Social content",
+      "domain": "Generative AI, Branding",
       "sections": [
         {
           "title": "Start",
@@ -2133,8 +2129,8 @@ const english = {
     "sw-festival": {
       "title": "SW Festival Smart SW Contest — Top Excellence Award",
       "summary": "Awarded for a stock-recommendation checker and for Groom, a setlist and sheet music manager",
-      "detailRole": "Planning · Design · Development · Presentation",
-      "domain": "Software convergence · Service planning",
+      "detailRole": "Planning, Design, Development, Presentation",
+      "domain": "Software convergence, Service planning",
       "source": {
         "label": "Competition",
         "title": "2024 SW Festival Smart SW Contest (SW Convergence)",
@@ -2302,7 +2298,7 @@ const english = {
         "Git",
         "GitHub"
       ],
-      "domain": "Service planning · IT startups",
+      "domain": "Service planning, IT startups",
       "sections": [
         {
           "title": "About Like Lion",
@@ -2380,8 +2376,8 @@ const english = {
     "rpm-award-2024": {
       "title": "RPM Startup Competition — Encouragement Award",
       "summary": "Alterz, an all-in-one planning solution helping small theater companies book venues and promote shows",
-      "detailRole": "Practitioner interviews · Sales",
-      "domain": "Performing arts · Show planning and promotion",
+      "detailRole": "Practitioner interviews, Sales",
+      "domain": "Show planning, Promotion",
       "source": {
         "label": "Competition",
         "title": "RPM Startup Competition",
@@ -2443,9 +2439,9 @@ const english = {
         "title": "The Effect of Social Comparison Tendency on Instagram Addiction Tendency: A Double Mediating Effect of Shame and Self-control",
         "venue": "2024 78th Korean Psychological Association Annual Convention · Undergraduate poster (Addiction Psychology) · Co-author"
       },
-      "detailRole": "Co-researcher · Statistics study leader",
+      "detailRole": "Co-researcher, Statistics study leader",
       "skills": ["SPSS", "R", "jamovi"],
-      "domain": "Addiction psychology · Research methods",
+      "domain": "Addiction psychology, Research methods",
       "sections": [
         {
           "title": "About",

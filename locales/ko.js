@@ -86,9 +86,9 @@ const korean = {
     "t-lab": {
       "title": "기술창업학회 T-LAB",
       "summary": "시계열 데이터 기반 예측 모델링 및 인과발견(Causal Discovery) 연구",
-      "detailRole": "학회원 (ML 스터디 · 인과발견)",
+      "detailRole": "학회원",
       "skills": ["Python", "인과발견"],
-      "domain": "시계열 데이터 · 기술창업",
+      "domain": "시계열 데이터, 기술창업",
       "sections": [
         {
           "title": "학회 소개",
@@ -241,8 +241,8 @@ const korean = {
     "impactive-internship": {
       "title": "Impactive AI 인턴십",
       "summary": "국내 주요 대기업 대상 수요예측 및 인과분석 프로젝트 수행",
-      "detailRole": "데이터사이언스팀 인턴 (대외 직함: 매니저)",
-      "domain": "산업 AI · 인과분석",
+      "detailRole": "데이터사이언스팀 인턴",
+      "domain": "산업 AI, 인과분석",
       "sections": [
         {
           "title": "수행 업무",
@@ -284,7 +284,7 @@ const korean = {
     "sabong-band": {
       "title": "사봉밴드 공연 기획 및 참여",
       "summary": "교내 밴드 공연 자체 기획 및 연주 참여",
-      "domain": "공연 기획 · 음악",
+      "domain": "공연 기획, 음악",
       "sections": [
         {
           "title": "소개",
@@ -370,7 +370,7 @@ const korean = {
           ]
         }
       ],
-      "detailRole": "건반 · 공연 기획",
+      "detailRole": "건반, 공연 기획",
       "links": [
         {
           "label": "공연 영상 보기 (YouTube)",
@@ -458,13 +458,9 @@ const korean = {
       "title": "Causal X",
       "summary": "원자재 가격 변동의 원인과 영향 시차를 분석하는 구매 지원 서비스",
       "label": "창업",
-      "detailRole": "모델링 · 서비스 기획 · 영업",
-      "skills": [
-        "PCMCI+",
-        "DoWhy",
-        "Python"
-      ],
-      "domain": "원자재 조달 · 시계열",
+      "detailRole": "서비스 기획, 모델링, 영업",
+      "skills": ["Tigramite", "CausalNex"],
+      "domain": "원자재 조달, 시계열",
       "hero": {
         "src": "",
         "width": 16,
@@ -589,7 +585,7 @@ const korean = {
       "summary": "",
       "projectTitle": "인과발견 연구",
       "projectSummary": "LPCMCI 기반 동적 요인 기여 프레임워크로 구리 가격 변동 요인 해석",
-      "detailRole": "제1저자 · 전 과정",
+      "detailRole": "제1저자, 전 과정",
       "skills": [
         "LPCMCI",
         "Tigramite"
@@ -765,13 +761,13 @@ const korean = {
     "sk-hynix-phase-2": {
       "title": "SK 하이닉스 2차 PoC",
       "summary": "분기별 DRAM 가격 등락 요인을 규명하는 시계열 인과 구조 분석",
-      "detailRole": "인과 구조 분석 · 시각화",
+      "detailRole": "인과 구조 분석, 시각화",
       "skills": [
         "LPCMCI",
         "Tigramite",
         "Python"
       ],
-      "domain": "반도체 · DRAM 가격",
+      "domain": "반도체, DRAM 가격",
       "source": {
         "label": "Client",
         "title": "SK 하이닉스",
@@ -889,7 +885,7 @@ const korean = {
     "impactive-ai": {
       "title": "Impactive AI 인과 분석 솔루션 기획 및 개발",
       "summary": "기존 인과계수의 실무 해석 한계를 보완한 자체 기여도 지표를 고안해 인과분석 차트로 구현",
-      "detailRole": "계산 로직 · 차트 화면",
+      "detailRole": "계산 로직, 차트 화면",
       "skills": ["인과탐색", "Impact Score"],
       "domain": "원자재 가격 예측 서비스",
       "source": {
@@ -956,7 +952,7 @@ const korean = {
       "title": "H-밀란 축구팀 소속",
       "summary": "한동대학교 교내 축구동아리 활동",
       "detailRole": "수비수 (왼쪽 풀백)",
-      "domain": "스포츠 · 동아리",
+      "domain": "스포츠, 동아리",
       "sections": [
         {
           "title": "활동 소개",
@@ -1010,13 +1006,13 @@ const korean = {
     "sk-hynix-phase-1": {
       "title": "SK 하이닉스 1차 PoC",
       "summary": "시계열 인과분석 기반 DRAM 가격 급변 선행 변수 도출",
-      "detailRole": "인과분석 설계 · 시각화",
+      "detailRole": "인과분석 설계, 시각화",
       "skills": [
         "PCMCI",
         "ParCorr",
         "Python"
       ],
-      "domain": "반도체 · DRAM 가격",
+      "domain": "반도체, DRAM 가격",
       "source": {
         "label": "Client",
         "title": "SK 하이닉스",
@@ -1192,9 +1188,9 @@ const korean = {
     "sk-siltron": {
       "title": "SK 실트론 PoC",
       "summary": "1,500여 개 변수 중 웨이퍼 수요의 선행 지표를 선별하는 인과분석 수행",
-      "detailRole": "인과분석 설계 · 변수 선정",
+      "detailRole": "인과분석 설계, 변수 선정",
       "skills": ["PCMCI+", "LightGBM"],
-      "domain": "반도체 웨이퍼 · 수요 예측",
+      "domain": "반도체 웨이퍼, 수요 예측",
       "source": {
         "label": "Client",
         "title": "SK 실트론",
@@ -1337,9 +1333,9 @@ const korean = {
     "sk-on": {
       "title": "SK ON 배터리 수요예측",
       "summary": "생산, 출하, 판매, 재고의 시차 인과구조를 반영한 차종별 배터리 출하량 예측 모델링",
-      "detailRole": "초기 데이터 분석 · 인과분석",
+      "detailRole": "초기 데이터 분석, 인과분석",
       "skills": ["PCMCI+", "LPCMCI"],
-      "domain": "전기차 배터리 · 수요 예측",
+      "domain": "전기차 배터리, 수요 예측",
       "source": {
         "label": "Client",
         "title": "SK On",
@@ -1425,9 +1421,9 @@ const korean = {
     "commax-demand-forecasting": {
       "title": "COMMAX 수요예측",
       "summary": "수요 패턴 기반 예측 가능 품목 선별 및 월간 출고량 예측 모델 구축",
-      "detailRole": "단독 수행 · 분석부터 발표까지",
+      "detailRole": "단독 수행, 분석부터 발표까지",
       "skills": ["LightGBM", "XGBoost"],
-      "domain": "스마트홈 기기 · 수요 예측",
+      "domain": "스마트홈 기기, 수요 예측",
       "source": {
         "label": "Client",
         "title": "COMMAX",
@@ -1491,9 +1487,9 @@ const korean = {
     "likelion-leadership": {
       "title": "멋쟁이사자처럼 13기 대표",
       "summary": "국내 최대 규모 IT 창업 연합동아리 지부 운영 및 중앙해커톤 최우수상 수상",
-      "detailRole": "13기 대표 · 행사 기획·운영",
+      "detailRole": "13기 대표, 행사 기획 및 운영",
       "skills": ["프로그램 기획", "워크숍 설계"],
-      "domain": "IT 연합 동아리 운영 · 교육 기획",
+      "domain": "동아리 운영, 교육",
       "sections": [
         {
           "title": "13기 운영",
@@ -1678,12 +1674,12 @@ const korean = {
     "likelion-hackathon-award": {
       "title": "멋쟁이사자처럼 중앙해커톤 최우수상",
       "summary": "현장에서 문제를 찾아 만든 수산물 온라인 경매 플랫폼 어울림",
-      "detailRole": "PM · 기획 · 디자인 초안 · CNN 모델 · 발표",
+      "detailRole": "PM, CNN 모델, 발표",
       "skills": [
         "CNN",
         "Image Classification"
       ],
-      "domain": "수산물 경매 · 컴퓨터 비전",
+      "domain": "수산물 경매, 컴퓨터 비전",
       "source": {
         "label": "Competition",
         "title": "멋쟁이사자처럼 중앙해커톤",
@@ -1803,8 +1799,8 @@ const korean = {
     "g-star-award": {
       "title": "G-STAR 창업경진대회 최우수상(경상북도지사상)",
       "summary": "AI에게 생각을 맡기지 않고 스스로 학습하도록 돕는 서비스 commit",
-      "detailRole": "PM · 기획 · 프론트엔드 · 피칭",
-      "domain": "에듀테크 · AI 학습 도구",
+      "detailRole": "PM, 기획, 프론트엔드, 피칭",
+      "domain": "에듀테크, AI 학습 도구",
       "source": {
         "label": "Competition",
         "title": "G-STAR 창업경진대회",
@@ -1887,12 +1883,12 @@ const korean = {
     "demo-day-award": {
       "title": "스타트업 데모데이 최우수상",
       "summary": "AI로 어떻게 공부할지 막막한 대학생을 위한 학습 지원 플랫폼 아인슈타인",
-      "detailRole": "인터뷰 · 기획 · 화면설계 · 프론트엔드 · 피칭",
+      "detailRole": "기획, 프론트엔드, 피칭",
       "skills": [
         "LangGraph",
         "RAG"
       ],
-      "domain": "에듀테크 · AI 학습 도구",
+      "domain": "에듀테크, AI 학습 도구",
       "source": {
         "label": "Competition",
         "title": "한동대학교 창업경진대회",
@@ -1986,8 +1982,8 @@ const korean = {
     "rpm-award-2025": {
       "title": "RPM 창업경진대회 우수상",
       "summary": "학습 서비스 commit으로 참가",
-      "detailRole": "PM · 기획 · 프론트엔드 · 피칭",
-      "domain": "에듀테크 · AI 학습 도구",
+      "detailRole": "PM, 기획, 프론트엔드, 피칭",
+      "domain": "에듀테크, AI 학습 도구",
       "source": {
         "label": "Competition",
         "title": "RPM 창업경진대회",
@@ -2013,13 +2009,13 @@ const korean = {
     "404-edition": {
       "title": "404 Edition",
       "summary": "생성형 AI 기반 커스텀 축구 유니폼 브랜딩 프로젝트",
-      "detailRole": "기획 · 이미지 생성 · 브랜딩",
+      "detailRole": "기획, 이미지 생성, 브랜딩",
       "skills": [
         "Midjourney",
         "Runway",
         "Figma"
       ],
-      "domain": "생성형 AI · 브랜딩 · SNS 콘텐츠",
+      "domain": "생성형 AI, 브랜딩",
       "sections": [
         {
           "title": "시작",
@@ -2133,8 +2129,8 @@ const korean = {
     "sw-festival": {
       "title": "SW Festival 스마트 SW 공모전 최우수상",
       "summary": "추천 종목 검증 서비스와 합주 콘티·악보 관리 서비스 Groom으로 각각 수상",
-      "detailRole": "기획 · 디자인 · 개발 · 발표",
-      "domain": "SW 융합 · 서비스 기획",
+      "detailRole": "기획, 디자인, 개발, 발표",
+      "domain": "SW 융합, 서비스 기획",
       "source": {
         "label": "Competition",
         "title": "2024 SW Festival 스마트 SW 공모전 (SW 융합 부문)",
@@ -2302,7 +2298,7 @@ const korean = {
         "Git",
         "GitHub"
       ],
-      "domain": "서비스 기획 · IT 창업",
+      "domain": "서비스 기획, IT 창업",
       "sections": [
         {
           "title": "멋쟁이사자처럼 소개",
@@ -2380,8 +2376,8 @@ const korean = {
     "rpm-award-2024": {
       "title": "RPM 창업경진대회 장려상",
       "summary": "소규모 극단의 공연장 대관과 홍보를 돕는 공연 기획 통합 솔루션 알터즈",
-      "detailRole": "종사자 인터뷰 · 영업",
-      "domain": "공연예술 · 공연 기획·홍보",
+      "detailRole": "종사자 인터뷰, 영업",
+      "domain": "공연 기획, 홍보",
       "source": {
         "label": "Competition",
         "title": "RPM 창업경진대회",
@@ -2443,9 +2439,9 @@ const korean = {
         "title": "대학생의 사회비교경향성이 인스타그램 중독에 미치는 영향: 수치심과 자기통제의 이중매개효과",
         "venue": "2024 제78차 한국심리학회 연차학술대회 · 학부생 포스터(중독심리) · 공동 저자"
       },
-      "detailRole": "공동 연구자 · 통계 스터디 진행",
+      "detailRole": "공동 연구자, 통계 스터디 진행",
       "skills": ["SPSS", "R", "jamovi"],
-      "domain": "중독심리 · 연구방법론",
+      "domain": "중독심리, 연구방법론",
       "sections": [
         {
           "title": "활동 소개",

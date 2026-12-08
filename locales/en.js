@@ -489,10 +489,10 @@ const english = {
             },
             {
               "list": [
-                "**Tying in internal operating conditions** (purchasing manager, chemical manufacturer): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so a price outlook has to become a plan that fits internal conditions.",
-                "**Segmenting by contract and hedging structure** (purchasing manager, non-ferrous smelter): actual prices combine benchmark, premium, processing fees and FX, and price exposure varies with contracts and hedging, so clear customer selection criteria matter.",
-                "**Linking market lags to SCM data** (purchasing and SCM practitioner): what matters is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data.",
-                "**Demand for solution partnership** (CEO, procurement AI company): a company building AI automation for manufacturers' purchasing teams proposed integrating Causal X's causal analysis module."
+                "**Tying in internal operating conditions** (purchasing manager, chemical manufacturer): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so price outlooks and internal conditions need to be combined into an executable plan",
+                "**Segmenting by contract and hedging structure** (purchasing manager, non-ferrous smelter): benchmark, premium, processing fees and FX set the actual price, and exposure varies with contracts and hedging, so clear customer selection criteria are needed",
+                "**Linking market lags to SCM data** (purchasing and SCM practitioner): the key is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data",
+                "**Demand for solution partnership** (CEO, procurement AI company): a meeting with a company building AI automation for manufacturers' purchasing teams led to a proposal to integrate Causal X's causal analysis module"
               ]
             },
             {

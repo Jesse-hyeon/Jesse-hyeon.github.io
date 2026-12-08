@@ -85,7 +85,7 @@ const english = {
   entries: {
     "t-lab": {
       "title": "T-LAB Technology Entrepreneurship Society",
-      "summary": "Studied forecasting and causal discovery in a tech-startup society focused on time-series data",
+      "summary": "Research on time-series predictive modeling and causal discovery",
       "detailRole": "Member (ML study · causal discovery)",
       "skills": [
         "Python",
@@ -244,7 +244,7 @@ const english = {
     },
     "impactive-internship": {
       "title": "Impactive AI Internship",
-      "summary": "Causal analysis and demand forecasting projects for SK hynix, SK Siltron, SK ON and COMMAX",
+      "summary": "Conducted demand forecasting and causal analysis projects for major Korean enterprises",
       "detailRole": "Data Science team intern (business title: Manager)",
       "domain": "Industrial AI · Causal analysis",
       "sections": [
@@ -1513,7 +1513,7 @@ const english = {
     },
     "likelion-leadership": {
       "title": "LikeLion 13th Cohort Lead",
-      "summary": "Planned and ran the Handong chapter's 13th-cohort field meeting and Holiday Hackathon; Top Excellence Award at the Central Hackathon",
+      "summary": "Led a chapter of Korea's largest IT entrepreneurship club network and won the Top Excellence Award at the Central Hackathon",
       "detailRole": "13th cohort lead · Event planning & operations",
       "skills": [
         "Program design",

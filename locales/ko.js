@@ -85,7 +85,7 @@ const korean = {
   "entries": {
     "t-lab": {
       "title": "기술창업학회 T-LAB",
-      "summary": "시계열 데이터를 연구하는 기술창업학회에서 예측 모델링과 인과발견을 공부",
+      "summary": "시계열 데이터 기반 예측 모델링 및 인과발견(Causal Discovery) 연구",
       "detailRole": "학회원 (ML 스터디 · 인과발견)",
       "skills": [
         "Python",
@@ -244,7 +244,7 @@ const korean = {
     },
     "impactive-internship": {
       "title": "Impactive AI 인턴십",
-      "summary": "SK 하이닉스, SK 실트론, SK ON, COMMAX 대상 인과분석·수요예측 프로젝트 수행",
+      "summary": "국내 주요 대기업 대상 수요예측 및 인과분석 프로젝트 수행",
       "detailRole": "데이터사이언스팀 인턴 (대외 직함: 매니저)",
       "domain": "산업 AI · 인과분석",
       "sections": [
@@ -1513,7 +1513,7 @@ const korean = {
     },
     "likelion-leadership": {
       "title": "멋쟁이사자처럼 13기 대표",
-      "summary": "한동대 지부 13기의 필드미팅과 홀리데이 해커톤을 기획·운영했고, 중앙해커톤 최우수상 수상",
+      "summary": "국내 최대 규모 IT 창업 연합동아리 지부 운영 및 중앙해커톤 최우수상 수상",
       "detailRole": "13기 대표 · 행사 기획·운영",
       "skills": [
         "프로그램 기획",

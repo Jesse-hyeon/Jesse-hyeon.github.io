@@ -48,6 +48,7 @@ const english = {
     downloadKo: "KO PDF",
     downloadEn: "EN PDF",
     back: "Back to list",
+    backShort: "Experience",
     skipLink: "Skip to content",
   },
   journey: {

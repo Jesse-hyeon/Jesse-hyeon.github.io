@@ -303,11 +303,9 @@ function showDetail() {
   figureCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
     const back = link("back-link", "", pageUrl("experience"));
-  back.setAttribute("aria-label", text("ui.back"));
-  back.setAttribute("title", text("ui.back"));
   const backIcon = element("span", "back-icon");
   backIcon.setAttribute("aria-hidden", "true");
-  back.append(backIcon);
+  back.append(backIcon, text("ui.backShort"));
   if (!source) {
     main.append(back, element("h1", "page-title", text("labels.missing")));
     return;
@@ -318,7 +316,6 @@ function showDetail() {
   const toc = element("nav", "article-toc");
   toc.setAttribute("aria-label", text("ui.contents"));
   const article = element("article", "article-body");
-  article.append(back);
 
   const header = element("header", "detail-header");
   header.id = "overview";
@@ -454,7 +451,7 @@ function showDetail() {
     article.append(endLinks);
   }
   layout.append(toc, article);
-  main.append(layout);
+  main.append(back, layout);
 
   if (typeof IntersectionObserver === "function" && tocItems.length > 1) {
     const visible = new Set();

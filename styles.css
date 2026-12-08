@@ -124,12 +124,16 @@ html { scrollbar-color: var(--line) transparent; }
 .journey-row p { margin: 0; font-size: 0.9375rem; color: var(--body); word-break: keep-all; }
 
 .page-layout--detail { display: block; max-width: 920px; }
+/* Sits in the fixed header row, on the same left edge as the contents list. */
 .back-link {
-  display: inline-grid; place-items: center; width: 44px; height: 44px;
-  margin: 0 0 16px -14px; border-radius: 50%; color: var(--muted); text-decoration: none;
+  position: fixed; z-index: 11; top: 14px; left: calc(50% - min(1160px, 100% - 64px) / 2 - 12px);
+  display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px;
+  border-radius: 999px; color: var(--muted); font-size: 0.875rem; text-decoration: none;
   transition: color 160ms ease, background-color 160ms ease;
 }
-.back-icon { width: 10px; height: 10px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateX(2px) rotate(45deg); }
+.back-icon { width: 8px; height: 8px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateX(2px) rotate(45deg); }
+@media (max-width: 900px) { .back-link { left: 8px; } }
+@media (max-width: 560px) { .back-link { left: 4px; } }
 .back-link:is(:hover, :focus-visible, :active) { color: var(--ink); background: var(--hover); }
 @media (prefers-reduced-motion: reduce) { .back-link { transition: none; } }
 .page-title + .entry-range { display: block; margin-top: 16px; }
@@ -148,7 +152,7 @@ html { scrollbar-color: var(--line) transparent; }
 /* Article layout for detail pages: sticky contents rail on the left, one reading column. */
 .page-layout--detail { max-width: none; }
 .article-layout { display: grid; grid-template-columns: 200px minmax(0, 680px); justify-content: start; column-gap: clamp(40px, 7vw, 120px); }
-.article-toc { position: sticky; top: 104px; align-self: start; padding-top: 68px; font-size: 0.8125rem; }
+.article-toc { position: sticky; top: 104px; align-self: start; padding-top: 12px; font-size: 0.8125rem; }
 .toc-label, .detail-facts dt, .chart-tag, .chart-group th {
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.6875rem; font-weight: 500;
   letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);

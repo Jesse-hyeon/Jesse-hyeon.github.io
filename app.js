@@ -137,9 +137,7 @@ function metaItem(label, value) {
   const row = element("div", "detail-fact");
   const term = element("dt", "", label);
   const description = element("dd");
-  const corner = element("span", "meta-corner");
-  corner.setAttribute("aria-hidden", "true");
-  description.append(corner, value);
+  description.append(value);
   row.append(term, description);
   return row;
 }

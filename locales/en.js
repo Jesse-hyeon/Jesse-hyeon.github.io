@@ -471,7 +471,6 @@ const english = {
       "sections": [
         {
           "title": "Problem definition",
-          "heading": "Problem definition: buyers needed the why, not just a forecast",
           "blocks": [
             {
               "p": "During an eight-month internship at a demand forecasting company, I worked on three commodity analysis projects for a major Korean semiconductor manufacturer. Our causal model matched domain experts' market interpretation **more than 70% of the time each quarter**, and the PoC led to a follow-on contract."
@@ -497,7 +496,6 @@ const english = {
         },
         {
           "title": "Customer interviews",
-          "heading": "Customer interviews: where purchasing decisions get stuck",
           "blocks": [
             {
               "p": "I met purchasing managers at manufacturers and procurement software companies to map how buying decisions are actually made."
@@ -537,7 +535,6 @@ const english = {
         },
         {
           "title": "Solution",
-          "heading": "Solution: turning drivers and lags into decision evidence",
           "blocks": [
             {
               "p": "Causal X focuses on the **market information review** and **purchase plan** steps, giving quantitative evidence for when to fix prices and how to split orders."
@@ -553,7 +550,6 @@ const english = {
         },
         {
           "title": "Team & role",
-          "heading": "Team & role",
           "blocks": [
             {
               "p": "We are a team of two. We both do a bit of everything, but each of us leads different areas."
@@ -568,7 +564,6 @@ const english = {
         },
         {
           "title": "Progress",
-          "heading": "Progress and next steps",
           "blocks": [
             {
               "list": [

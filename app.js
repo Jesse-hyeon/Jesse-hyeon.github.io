@@ -258,12 +258,15 @@ function sectionBlocks(block) {
   if (block.figures?.length) blocks.push({ figures: block.figures });
   return blocks;
 }
+function sectionNumber(number) {
+  return String(number).padStart(2, "0") + ". ";
+}
 function articleSection(block, number, numbered) {
   const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length || item.gallery?.length || item.quote?.trim());
   if (!blocks.length) return null;
   const node = element("section", "article-section");
   node.id = "section-" + number;
-  node.append(element("h2", "", (numbered ? number + ". " : "") + (block.heading || block.title)));
+  node.append(element("h2", "", (numbered ? sectionNumber(number) : "") + (block.heading || block.title)));
   for (const item of blocks) {
     if (item.p) node.append(richText(element("p", "article-copy"), item.p));
     else if (item.list) {
@@ -340,7 +343,7 @@ function showDetail() {
     const node = articleSection(block, index + 1, numbered);
     if (!node) return;
     article.append(node);
-    tocItems.push({ id: node.id, label: (numbered ? index + 1 + ". " : "") + block.title });
+    tocItems.push({ id: node.id, label: (numbered ? sectionNumber(index + 1) : "") + block.title });
   });
   if (entry.qa?.length) {
     const node = section(text("ui.projectDetails"));

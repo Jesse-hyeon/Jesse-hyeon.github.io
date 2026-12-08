@@ -76,19 +76,21 @@ function entryList(data, options) {
   for (const entry of [...data].sort(byStartDate)) list.append(entryRow(entry, options));
   return list;
 }
-function notedList(data, notes) {
+// Bullets like the body lists: title, then the page's own note or the record's summary.
+function linkedList(data, notes = {}) {
   const list = element("ul", "article-list");
   for (const source of [...data].sort(byStartDate)) {
+    const record = localizedEntry(source);
+    const note = notes[source.id] || record.summary;
+    const parts = [element("strong", "", record.title)];
+    if (note) parts.push(": " + note);
+    // The whole line is the link; the arrow after the last word says so.
+    const row = link("note-link", "", entryHref(source));
+    const arrow = element("span", "note-arrow", "\u2197\uFE0E");
+    arrow.setAttribute("aria-hidden", "true");
+    row.append(...parts, "\u00a0", arrow);
     const item = element("li");
-    const name = element("strong", "", localizedEntry(source).title);
-    if (source.detail) {
-      // The whole line is the link; the arrow after the last word says so.
-      const row = link("note-link", "", detailUrl(source.id));
-      const arrow = element("span", "note-arrow", "\u2197\uFE0E");
-      arrow.setAttribute("aria-hidden", "true");
-      row.append(name, ": " + notes[source.id] + "\u00a0", arrow);
-      item.append(row);
-    } else item.append(name, ": " + notes[source.id]);
+    item.append(row);
     list.append(item);
   }
   return list;
@@ -379,28 +381,20 @@ function showDetail() {
     article.append(figure);
   }
   const actions = (entry.links || []).filter(item => item.url);
-  // Linked entries continue the section numbering and appear in the contents list.
-  let sectionCount = sections.length;
-  const appendLinked = (heading, records) => {
-    const number = ++sectionCount;
-    const label = (numbered ? sectionNumber(number) : "") + heading;
+  // Children, related entries and the parent share one section, numbered after the body.
+  const linked = new Map([
+    ...childrenOf(entry.id),
+    ...selectedEntries((entry.related || []).map(item => item.id)),
+    ...selectedEntries([entry.parentId]),
+  ].map(item => [item.id, item]));
+  if (linked.size) {
+    const number = sections.length + 1;
+    const label = (numbered ? sectionNumber(number) : "") + text("labels.related");
     const node = section(label, "section-" + number);
     if (numbered) node.className = "content-section article-section";
-    // With a note for every record, the section reads like the body bullet lists.
-    node.append(records.every(item => entry.relatedNotes?.[item.id]) ? notedList(records, entry.relatedNotes) : entryList(records));
+    node.append(linkedList([...linked.values()], entry.relatedNotes));
     article.append(node);
     if (numbered) tocItems.push({ id: node.id, label });
-  };
-  const children = childrenOf(entry.id);
-  if (children.length) {
-    appendLinked(children.some(item => item.category === "project") ? text("ui.relatedProjects") : text("ui.relatedAchievements"), children);
-  }
-  if (entry.related?.length) {
-    appendLinked(text("labels.related"), selectedEntries(entry.related.map(item => item.id)));
-  }
-  if (entry.parentId) {
-    const parent = entries.find(item => item.id === entry.parentId);
-    if (parent) appendLinked(text("ui.parentActivity"), [parent]);
   }
 
   toc.append(element("p", "toc-label", text("ui.contents")));

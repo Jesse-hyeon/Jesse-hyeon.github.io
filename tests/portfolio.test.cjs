@@ -167,9 +167,9 @@ test("Experience lists industry projects from shared records without cards", () 
   assert(!page.document.querySelector('[data-nav]'));
 });
 
-test("Career details show related projects and achievements as static lists", () => {
+test("Career details list linked experience as static bullets", () => {
   const internship = render("/detail.html?id=impactive-internship&lang=en");
-  assert.equal(descendants(internship.main).filter(node => node.className === "cv-row").length, 6);
+  assert.equal(descendants(internship.main).filter(node => node.className === "note-link").length, 6);
   const leader = render("/detail.html?id=likelion-leadership&lang=ko");
   assert(leader.main.textContent.includes("중앙해커톤"));
   assert(!leader.main.textContent.includes("추후 추가"));

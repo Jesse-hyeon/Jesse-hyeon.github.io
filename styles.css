@@ -53,7 +53,7 @@ html { scrollbar-color: var(--line) transparent; }
 .profile { display: grid; align-content: start; justify-items: start; gap: 16px; min-width: 0; scroll-margin-top: 96px; }
 .profile-avatar { display: block; width: 200px; max-width: 100%; height: auto; border-radius: 6px; }
 .profile-copy { width: 100%; }
-.profile-name { margin: 0; font-size: 1.875rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.025em; }
+.profile-name { margin: 0; font-size: 1.625rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.025em; }
 .profile-details { display: grid; gap: 8px; margin: 24px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.875rem; }
 .profile-details li { display: flex; align-items: center; gap: 8px; }
 .profile-details :is(span, a) { min-width: 0; overflow-wrap: anywhere; }
@@ -256,7 +256,7 @@ html { scrollbar-color: var(--line) transparent; }
   .profile { grid-template-columns: 96px minmax(0, 1fr); align-items: center; column-gap: 20px; max-width: none; }
   .profile-avatar { width: 96px; border-radius: 4px; grid-row: 1; }
   .profile-copy { display: contents; }
-  .profile-name { grid-column: 2; grid-row: 1; font-size: 1.625rem; }
+  .profile-name { grid-column: 2; grid-row: 1; font-size: 1.5rem; }
   .profile-details, .profile-socials { grid-column: 1 / -1; }
   .profile-details { margin-top: 8px; }
   .profile-socials { margin-top: 0; }

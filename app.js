@@ -315,10 +315,12 @@ function showDetail() {
   if (entry.summary) header.append(element("p", "detail-summary", entry.summary));
   const facts = element("dl", "detail-facts");
   facts.append(metaItem(text("ui.metaPeriod"), compactRange(entry)));
-  const role = entry.detailRole || entry.role;
-  if (role) facts.append(metaItem(text("ui.metaRole"), role));
-  if (entry.skills?.length) facts.append(metaItem(text("ui.metaMethods"), entry.skills.join(", ")));
-  if (entry.domain) facts.append(metaItem(text("ui.metaDomain"), entry.domain));
+  // Every detail page carries the same four facts; an unfilled one shows a dash.
+  for (const [label, value] of [
+    ["ui.metaRole", entry.detailRole || entry.role],
+    ["ui.metaMethods", entry.skills?.join(", ")],
+    ["ui.metaDomain", entry.domain],
+  ]) facts.append(metaItem(text(label), value || "—"));
   header.append(facts);
   article.append(header);
   const citation = entry.source || entry.paper;

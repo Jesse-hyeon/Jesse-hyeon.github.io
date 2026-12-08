@@ -185,7 +185,7 @@ test("Every activity opens its own factual detail page in both languages", () =>
     for (const record of records) {
       const detail = render("/detail.html?id=" + record.id + "&lang=" + language);
       assert(!detail.location.redirect, record.id + " must open its own page");
-      assert(detail.document.querySelector(".detail-facts"));
+      assert.equal(detail.document.querySelector(".detail-facts").children.length, 4);
       const expected = vm.runInContext("locales." + language + ".entries", detail.context)[record.id].title;
       assert(detail.main.textContent.includes(expected));
       assert(detail.main.textContent.includes(record.startDate.replace("-", ".")));

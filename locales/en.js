@@ -492,18 +492,18 @@ const english = {
           "title": "Customer interviews",
           "blocks": [
             {
-              "p": "I met purchasing managers at manufacturers and procurement software companies to map how buying decisions are actually made."
+              "p": "I met purchasing managers at manufacturers and a procurement software company to validate how buying decisions are actually made."
             },
             {
               "list": [
-                "**KPX Chemical** purchasing manager (in person): buying is constrained by production and sales plans, inventory, contract terms and lead times, so a price outlook has to be turned into an executable plan.",
-                "**LS MnM** purchasing manager (in person): actual prices combine benchmark, premium, processing fees and FX, and contract and hedging structures change price exposure, so customer selection matters.",
-                "**Purchasing and SCM practitioner** (LinkedIn): what matters is how much a market signal moves prices within the buying window, tied to inventory, open orders and lead times.",
-                "**PLYN** CEO (one-hour meeting): a procurement AI automation company for manufacturers, which proposed working together on Causal X's causal analysis."
+                "**Tying in internal operating conditions** (purchasing manager, chemical manufacturer): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so a price outlook has to become a plan that fits internal conditions.",
+                "**Segmenting by contract and hedging structure** (purchasing manager, non-ferrous smelter): actual prices combine benchmark, premium, processing fees and FX, and price exposure varies with contracts and hedging, so clear customer selection criteria matter.",
+                "**Linking market lags to SCM data** (purchasing and SCM practitioner): what matters is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data.",
+                "**Demand for solution partnership** (CEO, procurement AI company): a company building AI automation for manufacturers' purchasing teams proposed integrating Causal X's causal analysis module."
               ]
             },
             {
-              "p": "I also reached purchasing and data practitioners at Hankook Tire, Toss Securities research, SK AX and others through LinkedIn and cold email."
+              "p": "I also used LinkedIn Sales Navigator to reach purchasing and data practitioners in Korea and abroad, including at a tire maker, a financial research center and a conglomerate's IT affiliate, to validate market demand."
             },
             {
               "figures": [
@@ -521,8 +521,8 @@ const english = {
             },
             {
               "list": [
-                "Purchasing and contract structures differ by company, so how much they can respond to market changes differs too.",
-                "There is no quantitative basis that measures the strength and lag of market signals and connects them to internal purchasing conditions."
+                "**Different room to respond:** purchasing and contract structures and price exposure differ by company, so how far each can respond to market changes differs too.",
+                "**No basis for combining external and internal conditions:** nothing quantifies the strength and lag of market signals and combines them with internal purchasing conditions to support a decision."
               ]
             }
           ]

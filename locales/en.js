@@ -482,7 +482,7 @@ const english = {
                   "width": 1600,
                   "height": 630,
                   "alt": "Three diagrams on why causality matters: black-box forecasts, unclear direction and spurious correlation, and missing time lags (Korean labels).",
-                  "caption": "Why causality: three limits of conventional forecasting (Korean labels)"
+                  "caption": "Three limits of conventional forecasting (Korean labels)"
                 }
               ]
             },

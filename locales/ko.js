@@ -287,7 +287,7 @@ const korean = {
     },
     "sabong-band": {
       "title": "사봉밴드 공연 기획 및 참여",
-      "summary": "음악을 좋아하는 친구들과 직접 기획하고 연 밴드 공연",
+      "summary": "교내 밴드 공연 자체 기획 및 연주 참여",
       "domain": "공연 기획 · 음악",
       "sections": [
         {
@@ -384,7 +384,7 @@ const korean = {
     },
     "choir-competition": {
       "title": "학부합창대회 음악 디렉터",
-      "summary": "2023·2024년 학부합창대회의 음악 디렉팅",
+      "summary": "2년 연속 학부합창대회 편곡 및 전체 무대 디렉팅 총괄",
       "detailRole": "음악 디렉터",
       "skills": [
         "Cubase",
@@ -961,7 +961,7 @@ const korean = {
     },
     "milan-football": {
       "title": "H-밀란 축구팀 소속",
-      "summary": "한동대학교 축구동아리에서 왼쪽 풀백으로 활동",
+      "summary": "한동대학교 축구동아리 정기 훈련 및 교내 리그, 포항시 대학 연합 축제 경기 출전",
       "detailRole": "수비수 (왼쪽 풀백)",
       "domain": "스포츠 · 동아리",
       "sections": [
@@ -2039,7 +2039,7 @@ const korean = {
     },
     "404-edition": {
       "title": "404 Edition",
-      "summary": "생성형 AI로 세상에 없는 축구 유니폼을 만드는 브랜딩 프로젝트",
+      "summary": "생성형 AI 기반 커스텀 축구 유니폼 브랜딩 프로젝트",
       "detailRole": "기획 · 이미지 생성 · 브랜딩",
       "skills": [
         "Midjourney",
@@ -2464,7 +2464,7 @@ const korean = {
     },
     "addiction-psychology": {
       "title": "중독심리학회",
-      "summary": "인스타그램 중독 연구로 한국심리학회 포스터를 발표하고 통계 스터디를 진행",
+      "summary": "인스타그램 중독 연구 관련 한국심리학회 포스터 발표 및 통계 스터디 진행",
       "source": {
         "label": "Poster",
         "title": "대학생의 사회비교경향성이 인스타그램 중독에 미치는 영향: 수치심과 자기통제의 이중매개효과",

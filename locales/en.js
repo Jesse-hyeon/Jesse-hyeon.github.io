@@ -287,7 +287,7 @@ const english = {
     },
     "sabong-band": {
       "title": "Sabong Band — Performance Planning & Participation",
-      "summary": "Band performances planned and staged by friends who love music",
+      "summary": "Independently planned and performed in on-campus band concerts",
       "domain": "Event planning · Music",
       "sections": [
         {
@@ -384,7 +384,7 @@ const english = {
     },
     "choir-competition": {
       "title": "College Choir Competition — Music Director",
-      "summary": "Music direction for the 2023 and 2024 college choir competitions",
+      "summary": "Oversaw musical arrangements and overall stage direction for the college choir competition for two consecutive years",
       "detailRole": "Music director",
       "skills": [
         "Cubase",
@@ -961,7 +961,7 @@ const english = {
     },
     "milan-football": {
       "title": "Member of H-Milan Football Team",
-      "summary": "Played left back for Handong's football club",
+      "summary": "Participated in regular training, campus league matches and Pohang inter-university festival matches with Handong Global University's football club",
       "detailRole": "Defender (left back)",
       "domain": "Sports · Clubs",
       "sections": [
@@ -2039,7 +2039,7 @@ const english = {
     },
     "404-edition": {
       "title": "404 Edition",
-      "summary": "A branding project creating football kits that don't exist, using generative AI",
+      "summary": "A custom football kit branding project powered by generative AI",
       "detailRole": "Planning · Image generation · Branding",
       "skills": [
         "Midjourney",
@@ -2464,7 +2464,7 @@ const english = {
     },
     "addiction-psychology": {
       "title": "Addiction Psychology Society",
-      "summary": "Presented an Instagram addiction poster at the Korean Psychological Association and led statistics study groups",
+      "summary": "Presented Instagram addiction research as a poster at the Korean Psychological Association and conducted statistics study sessions",
       "source": {
         "label": "Poster",
         "title": "The Effect of Social Comparison Tendency on Instagram Addiction Tendency: A Double Mediating Effect of Shame and Self-control",

@@ -468,7 +468,7 @@ const english = {
           "title": "Problem definition",
           "blocks": [
             {
-              "p": "During an eight-month internship at a demand forecasting company, I worked on commodity analysis projects for a major Korean semiconductor manufacturer. Along the way I saw that practitioners cared far more about **evidence linking the key drivers, their timing, and what to do about them** than about the forecast figure alone. I started Causal X to close the gap that forecasting models left open: the causal structure and time lags between variables."
+              "p": "During an eight-month internship at a demand forecasting company, I worked on commodity analysis projects for a major Korean semiconductor manufacturer. Along the way I saw that practitioners cared far more about evidence linking the key drivers, their timing, and what to do about them than about the forecast figure alone. I started Causal X to close the gap that forecasting models left open: the causal structure and time lags between variables."
             },
             {
               "figures": [

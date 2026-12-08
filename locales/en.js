@@ -508,9 +508,9 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/causal-x/purchase-process.webp",
-                  "width": 1024,
-                  "height": 533,
+                  "src": "./assets/projects/causal-x/purchase-flow.webp",
+                  "width": 1600,
+                  "height": 774,
                   "alt": "Purchasing decision flowchart from production and sales planning through supplier selection, contract checks, purchase plan, approval and execution; the market information review and purchase plan steps are marked as where Causal X applies.",
                   "caption": "Purchasing decision process mapped from interviews; red boxes mark where Causal X contributes (Korean labels)."
                 }

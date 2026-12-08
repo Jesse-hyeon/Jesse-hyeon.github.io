@@ -384,7 +384,7 @@ const korean = {
     },
     "choir-competition": {
       "title": "학부합창대회 음악 디렉터",
-      "summary": "2년 연속 학부합창대회 편곡 및 전체 무대 디렉팅 총괄",
+      "summary": "학부합창대회 편곡 및 전체 무대 디렉팅 총괄",
       "detailRole": "음악 디렉터",
       "skills": [
         "Cubase",

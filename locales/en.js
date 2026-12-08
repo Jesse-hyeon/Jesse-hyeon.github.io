@@ -384,7 +384,7 @@ const english = {
     },
     "choir-competition": {
       "title": "College Choir Competition — Music Director",
-      "summary": "Oversaw musical arrangements and overall stage direction for the college choir competition for two consecutive years",
+      "summary": "Oversaw musical arrangements and overall stage direction for the college choir competition",
       "detailRole": "Music director",
       "skills": [
         "Cubase",

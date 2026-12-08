@@ -961,7 +961,7 @@ const english = {
     },
     "milan-football": {
       "title": "Member of H-Milan Football Team",
-      "summary": "Participated in regular training, campus league matches and Pohang inter-university festival matches with Handong Global University's football club",
+      "summary": "Participated in Handong Global University's campus football club",
       "detailRole": "Defender (left back)",
       "domain": "Sports · Clubs",
       "sections": [

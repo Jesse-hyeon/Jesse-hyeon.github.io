@@ -961,7 +961,7 @@ const korean = {
     },
     "milan-football": {
       "title": "H-밀란 축구팀 소속",
-      "summary": "한동대학교 축구동아리 정기 훈련 및 교내 리그, 포항시 대학 연합 축제 경기 출전",
+      "summary": "한동대학교 교내 축구동아리 활동",
       "detailRole": "수비수 (왼쪽 풀백)",
       "domain": "스포츠 · 동아리",
       "sections": [

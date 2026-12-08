@@ -83,7 +83,7 @@ function notedList(data, notes) {
     const name = element("strong");
     const title = localizedEntry(source).title;
     name.append(source.detail ? link("", title, detailUrl(source.id)) : title);
-    item.append(name, " (" + source.startDate.replaceAll("-", ".") + "): " + notes[source.id]);
+    item.append(name, ": " + notes[source.id]);
     list.append(item);
   }
   return list;

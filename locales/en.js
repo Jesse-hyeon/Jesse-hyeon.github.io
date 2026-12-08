@@ -485,9 +485,6 @@ const english = {
                   "caption": "Three limits of conventional forecasting (Korean labels)"
                 }
               ]
-            },
-            {
-              "p": "The problem is widespread: ==49.5%== of Korean small and mid-sized manufacturers name rising raw material prices as their biggest business difficulty (Korea Federation of SMEs, Oct 2026)."
             }
           ]
         },

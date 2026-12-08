@@ -87,11 +87,7 @@ const english = {
       "title": "T-LAB Technology Entrepreneurship Society",
       "summary": "Research on time-series predictive modeling and causal discovery",
       "detailRole": "Member (ML study · causal discovery)",
-      "skills": [
-        "Python",
-        "Time-series forecasting",
-        "Time-series causal discovery"
-      ],
+      "skills": ["Python", "Causal discovery"],
       "domain": "Time-series data · Tech startups",
       "sections": [
         {
@@ -894,10 +890,7 @@ const english = {
       "title": "Impactive AI Causal Analysis Solution Planning and Development",
       "summary": "Devised a custom contribution metric to address the practical interpretation limits of existing causal coefficients and implemented it in causal analysis charts",
       "detailRole": "Scoring logic · Chart UI",
-      "skills": [
-        "Constraint-based causal discovery",
-        "Impact Score"
-      ],
+      "skills": ["Causal discovery", "Impact Score"],
       "domain": "Commodity price forecasting",
       "source": {
         "label": "Product",
@@ -1200,12 +1193,7 @@ const english = {
       "title": "SK siltron PoC",
       "summary": "Performed causal analysis to select leading indicators of wafer demand from approximately 1,500 variables",
       "detailRole": "Causal analysis · Feature selection",
-      "skills": [
-        "PCMCI+",
-        "PCMCI",
-        "Elastic Net",
-        "LightGBM"
-      ],
+      "skills": ["PCMCI+", "LightGBM"],
       "domain": "Silicon wafers · Demand forecasting",
       "source": {
         "label": "Client",
@@ -1350,12 +1338,7 @@ const english = {
       "title": "SK ON Battery Demand Forecasting",
       "summary": "Modeled battery shipments by vehicle model, incorporating lagged causal relationships among production, shipments, sales and inventory",
       "detailRole": "Early data analysis · Causal analysis",
-      "skills": [
-        "PCMCI",
-        "PCMCI+",
-        "LPCMCI",
-        "Tigramite"
-      ],
+      "skills": ["PCMCI+", "LPCMCI"],
       "domain": "EV batteries · Demand forecasting",
       "source": {
         "label": "Client",
@@ -1443,13 +1426,7 @@ const english = {
       "title": "COMMAX Demand Forecasting",
       "summary": "Selected forecastable items based on demand patterns and built monthly shipment forecasting models",
       "detailRole": "Solo · analysis through presentation",
-      "skills": [
-        "ADI/CV",
-        "LightGBM",
-        "XGBoost",
-        "CatBoost",
-        "Random Forest"
-      ],
+      "skills": ["LightGBM", "XGBoost"],
       "domain": "Smart home devices · Demand forecasting",
       "source": {
         "label": "Client",
@@ -1515,11 +1492,7 @@ const english = {
       "title": "LikeLion 13th Cohort Lead",
       "summary": "Led a chapter of Korea's largest IT entrepreneurship club network and won the Top Excellence Award at the Central Hackathon",
       "detailRole": "13th cohort lead · Event planning & operations",
-      "skills": [
-        "Program design",
-        "Workshop design",
-        "Collaboration training"
-      ],
+      "skills": ["Program design", "Workshops"],
       "domain": "IT club operations · Education planning",
       "sections": [
         {
@@ -2471,12 +2444,7 @@ const english = {
         "venue": "2024 78th Korean Psychological Association Annual Convention · Undergraduate poster (Addiction Psychology) · Co-author"
       },
       "detailRole": "Co-researcher · Statistics study leader",
-      "skills": [
-        "SPSS",
-        "jamovi",
-        "R",
-        "PROCESS Macro"
-      ],
+      "skills": ["SPSS", "R", "jamovi"],
       "domain": "Addiction psychology · Research methods",
       "sections": [
         {

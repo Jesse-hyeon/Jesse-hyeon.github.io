@@ -87,11 +87,7 @@ const korean = {
       "title": "기술창업학회 T-LAB",
       "summary": "시계열 데이터 기반 예측 모델링 및 인과발견(Causal Discovery) 연구",
       "detailRole": "학회원 (ML 스터디 · 인과발견)",
-      "skills": [
-        "Python",
-        "시계열 예측",
-        "시계열 인과발견"
-      ],
+      "skills": ["Python", "인과발견"],
       "domain": "시계열 데이터 · 기술창업",
       "sections": [
         {
@@ -894,10 +890,7 @@ const korean = {
       "title": "Impactive AI 인과 분석 솔루션 기획 및 개발",
       "summary": "기존 인과계수의 실무 해석 한계를 보완한 자체 기여도 지표를 고안해 인과분석 차트로 구현",
       "detailRole": "계산 로직 · 차트 화면",
-      "skills": [
-        "제약 기반 인과탐색",
-        "Impact Score"
-      ],
+      "skills": ["인과탐색", "Impact Score"],
       "domain": "원자재 가격 예측 서비스",
       "source": {
         "label": "Product",
@@ -1200,12 +1193,7 @@ const korean = {
       "title": "SK 실트론 PoC",
       "summary": "1,500여 개 변수 중 웨이퍼 수요의 선행 지표를 선별하는 인과분석 수행",
       "detailRole": "인과분석 설계 · 변수 선정",
-      "skills": [
-        "PCMCI+",
-        "PCMCI",
-        "Elastic Net",
-        "LightGBM"
-      ],
+      "skills": ["PCMCI+", "LightGBM"],
       "domain": "반도체 웨이퍼 · 수요 예측",
       "source": {
         "label": "Client",
@@ -1350,12 +1338,7 @@ const korean = {
       "title": "SK ON 배터리 수요예측",
       "summary": "생산, 출하, 판매, 재고의 시차 인과구조를 반영한 차종별 배터리 출하량 예측 모델링",
       "detailRole": "초기 데이터 분석 · 인과분석",
-      "skills": [
-        "PCMCI",
-        "PCMCI+",
-        "LPCMCI",
-        "Tigramite"
-      ],
+      "skills": ["PCMCI+", "LPCMCI"],
       "domain": "전기차 배터리 · 수요 예측",
       "source": {
         "label": "Client",
@@ -1443,13 +1426,7 @@ const korean = {
       "title": "COMMAX 수요예측",
       "summary": "수요 패턴 기반 예측 가능 품목 선별 및 월간 출고량 예측 모델 구축",
       "detailRole": "단독 수행 · 분석부터 발표까지",
-      "skills": [
-        "ADI/CV",
-        "LightGBM",
-        "XGBoost",
-        "CatBoost",
-        "Random Forest"
-      ],
+      "skills": ["LightGBM", "XGBoost"],
       "domain": "스마트홈 기기 · 수요 예측",
       "source": {
         "label": "Client",
@@ -1515,11 +1492,7 @@ const korean = {
       "title": "멋쟁이사자처럼 13기 대표",
       "summary": "국내 최대 규모 IT 창업 연합동아리 지부 운영 및 중앙해커톤 최우수상 수상",
       "detailRole": "13기 대표 · 행사 기획·운영",
-      "skills": [
-        "프로그램 기획",
-        "워크숍 설계",
-        "협업 교육"
-      ],
+      "skills": ["프로그램 기획", "워크숍 설계"],
       "domain": "IT 연합 동아리 운영 · 교육 기획",
       "sections": [
         {
@@ -2471,12 +2444,7 @@ const korean = {
         "venue": "2024 제78차 한국심리학회 연차학술대회 · 학부생 포스터(중독심리) · 공동 저자"
       },
       "detailRole": "공동 연구자 · 통계 스터디 진행",
-      "skills": [
-        "SPSS",
-        "jamovi",
-        "R",
-        "PROCESS Macro"
-      ],
+      "skills": ["SPSS", "R", "jamovi"],
       "domain": "중독심리 · 연구방법론",
       "sections": [
         {

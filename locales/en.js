@@ -461,13 +461,6 @@ const english = {
       "detailRole": "Service planning, Modeling, Sales",
       "skills": ["PCMCI+", "LPCMCI", "DYNOTEARS"],
       "domain": "Commodities, Agriculture",
-      "hero": {
-        "src": "./assets/projects/causal-x/dashboard-screens.webp",
-        "width": 1672,
-        "height": 987,
-        "alt": "Four screens of the Causal X web dashboard: copper price history with causal structure exploration, intervention effect simulation, price outlook simulation, and comparison of possible future causal structures.",
-        "caption": "Causal X web dashboard"
-      },
       "sections": [
         {
           "title": "Problem definition",
@@ -538,6 +531,17 @@ const english = {
                 "**Unified data:** more than 8,000 market indicators (prices, demand, supply, inventory, FX, macro) and 250+ news sources, organized by commodity.",
                 "**Drivers and lags:** time-series causal discovery identifies candidate causes, influence paths and lags, and quantifies each driver's direction and contribution.",
                 "**Simulation and regime matching:** simulates how a change in one driver would move prices and compares the current market with similar past regimes to surface risks."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/causal-x/dashboard-screens.webp",
+                  "width": 1672,
+                  "height": 987,
+                  "alt": "Four screens of the Causal X web dashboard: copper price history with causal structure exploration, intervention effect simulation, price outlook simulation, and comparison of possible future causal structures.",
+                  "caption": "Causal X web dashboard"
+                }
               ]
             }
           ]

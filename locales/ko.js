@@ -461,13 +461,6 @@ const korean = {
       "detailRole": "서비스 기획, 모델링, 영업",
       "skills": ["PCMCI+", "LPCMCI", "DYNOTEARS"],
       "domain": "원자재, 농산물",
-      "hero": {
-        "src": "./assets/projects/causal-x/dashboard-screens.webp",
-        "width": 1672,
-        "height": 987,
-        "alt": "Causal X 웹 대시보드의 네 화면: 구리 가격 추이와 인과구조 탐색, 요인 개입 효과 시뮬레이션, 가격 전망 시뮬레이션, 향후 가능한 인과구조 비교.",
-        "caption": "Causal X 웹 대시보드"
-      },
       "sections": [
         {
           "title": "문제정의",
@@ -538,6 +531,17 @@ const korean = {
                 "**데이터 통합:** 가격·수요·공급·재고·환율·거시 등 8,000개 이상의 시장 지표와 250개 이상의 뉴스 소스를 수집해 원자재별로 제공합니다.",
                 "**변동 요인·영향 시차 분석:** 시계열 인과발견으로 가격 변동의 원인 후보와 영향 경로, 시차를 찾고 요인별 방향과 기여도를 정량화합니다.",
                 "**시뮬레이션·유사 국면 분석:** 시점별 인과구조로 특정 요인 변화의 가격 영향을 시뮬레이션하고, 과거 유사 국면과 비교해 위험 요인을 탐색합니다."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/causal-x/dashboard-screens.webp",
+                  "width": 1672,
+                  "height": 987,
+                  "alt": "Causal X 웹 대시보드의 네 화면: 구리 가격 추이와 인과구조 탐색, 요인 개입 효과 시뮬레이션, 가격 전망 시뮬레이션, 향후 가능한 인과구조 비교.",
+                  "caption": "Causal X 웹 대시보드"
+                }
               ]
             }
           ]

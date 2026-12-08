@@ -514,8 +514,8 @@ const english = {
             },
             {
               "list": [
-                "**Different room to respond:** purchasing and contract structures and price exposure differ by company, so how far each can respond to market changes differs too.",
-                "**No basis for combining external and internal conditions:** nothing quantifies the strength and lag of market signals and combines them with internal purchasing conditions to support a decision."
+                "**Different room to respond:** how far each company can respond to market changes depends on its purchasing and contract structures and price exposure",
+                "**No basis for combining external and internal conditions:** nothing quantifies the strength and lag of market signals and combines them with internal purchasing conditions"
               ]
             }
           ]

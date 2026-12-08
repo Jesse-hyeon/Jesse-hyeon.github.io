@@ -470,14 +470,25 @@ const english = {
       },
       "sections": [
         {
-          "title": "Problem",
-          "heading": "Problem: buyers needed the why, not just a forecast",
+          "title": "Problem definition",
+          "heading": "Problem definition: buyers needed the why, not just a forecast",
           "blocks": [
             {
               "p": "During an eight-month internship at a demand forecasting company, I worked on three commodity analysis projects for a major Korean semiconductor manufacturer. Our causal model matched domain experts' market interpretation **more than 70% of the time each quarter**, and the PoC led to a follow-on contract."
             },
             {
               "p": "Along the way I saw that practitioners cared less about the forecast itself than about **evidence linking the key drivers, their timing, and what to do about them**. Forecasting models could not explain how variables influence each other or with what lag, and I started Causal X to close that gap with time-series causal analysis."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/causal-x/why-causality.webp",
+                  "width": 1600,
+                  "height": 630,
+                  "alt": "Three diagrams on why causality matters: black-box forecasts, unclear direction and spurious correlation, and missing time lags (Korean labels).",
+                  "caption": "Why causality: three limits of conventional forecasting (Korean labels)"
+                }
+              ]
             },
             {
               "p": "The problem is widespread: ==49.5%== of Korean small and mid-sized manufacturers name rising raw material prices as their biggest business difficulty (Korea Federation of SMEs, Oct 2026)."

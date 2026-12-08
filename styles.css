@@ -311,7 +311,5 @@ html { scrollbar-color: var(--line) transparent; }
 .article-gallery .article-figure { margin: 0; }
 @media (max-width: 560px) { .article-gallery { gap: 8px; } }
 @media (min-width: 901px) { #career { margin-top: 0; } #career > h2 { margin-top: -4px; } }
-/* Body copy is justified like an editorial column. Korean may break between any characters so spaces never stretch; English keeps whole words and hyphenates. */
-.article-body :is(.article-copy, .article-list li, .article-quote, .detail-copy) { text-align: justify; text-justify: inter-character; }
-:lang(ko) .article-body :is(.article-copy, .article-list li, .article-quote, .detail-copy) { word-break: break-all; }
-:lang(en) .article-body :is(.article-copy, .article-list li, .article-quote, .detail-copy) { text-justify: inter-word; hyphens: auto; }
+/* Korean copy wraps between words; only a single over-long string may break inside. */
+p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }

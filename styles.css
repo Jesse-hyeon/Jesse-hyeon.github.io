@@ -224,6 +224,7 @@ html { scrollbar-color: var(--line) transparent; }
 .detail-action:focus-visible { background: var(--accent-soft); color: var(--accent-text); }
 @media (hover: hover) { .detail-action:hover { background: var(--accent-soft); color: var(--accent-text); border-color: #ffd2b0; } }
 .article-body > .content-section { margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); }
+.article-body > .content-section.article-section { padding-top: 40px; }
 
 @media (max-width: 1023px) {
   .article-layout { grid-template-columns: minmax(0, 1fr); }

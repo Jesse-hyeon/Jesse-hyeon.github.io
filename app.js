@@ -365,25 +365,27 @@ function showDetail() {
     article.append(figure);
   }
   const actions = (entry.links || []).filter(item => item.url);
+  // Linked entries continue the section numbering and appear in the contents list.
+  let sectionCount = sections.length;
+  const appendLinked = (heading, records) => {
+    const number = ++sectionCount;
+    const label = (numbered ? sectionNumber(number) : "") + heading;
+    const node = section(label, "section-" + number);
+    if (numbered) node.className = "content-section article-section";
+    node.append(entryList(records));
+    article.append(node);
+    if (numbered) tocItems.push({ id: node.id, label });
+  };
   const children = childrenOf(entry.id);
   if (children.length) {
-    const heading = children.some(item => item.category === "project") ? text("ui.relatedProjects") : text("ui.relatedAchievements");
-    const related = section(heading);
-    related.append(entryList(children));
-    article.append(related);
+    appendLinked(children.some(item => item.category === "project") ? text("ui.relatedProjects") : text("ui.relatedAchievements"), children);
   }
   if (entry.related?.length) {
-    const related = section(text("labels.related"));
-    related.append(entryList(selectedEntries(entry.related.map(item => item.id))));
-    article.append(related);
+    appendLinked(text("labels.related"), selectedEntries(entry.related.map(item => item.id)));
   }
   if (entry.parentId) {
     const parent = entries.find(item => item.id === entry.parentId);
-    if (parent) {
-      const related = section(text("ui.parentActivity"));
-      related.append(entryList([parent]));
-      article.append(related);
-    }
+    if (parent) appendLinked(text("ui.parentActivity"), [parent]);
   }
 
   toc.append(element("p", "toc-label", text("ui.contents")));

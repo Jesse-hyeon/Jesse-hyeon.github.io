@@ -768,7 +768,7 @@ const korean = {
     },
     "sk-hynix-phase-2": {
       "title": "SK 하이닉스 2차 PoC",
-      "summary": "가격을 올리고 내린 요인을 분기마다 설명하는 인과 구조 분석",
+      "summary": "분기별 DRAM 가격 등락 요인을 규명하는 시계열 인과 구조 분석",
       "detailRole": "인과 구조 분석 · 시각화",
       "skills": [
         "LPCMCI",
@@ -892,7 +892,7 @@ const korean = {
     },
     "impactive-ai": {
       "title": "Impactive AI 인과 분석 솔루션 기획 및 개발",
-      "summary": "Impact Score를 원자재 가격 예측 서비스의 인과분석 차트로 구현",
+      "summary": "기존 인과계수(val)의 실무 해석 한계를 보완한 자체 기여도 지표를 고안해 인과분석 차트로 구현",
       "detailRole": "계산 로직 · 차트 화면",
       "skills": [
         "제약 기반 인과탐색",
@@ -1016,7 +1016,7 @@ const korean = {
     },
     "sk-hynix-phase-1": {
       "title": "SK 하이닉스 1차 PoC",
-      "summary": "인과분석으로 DRAM 가격 급변의 선행 변수를 찾은 1차 PoC",
+      "summary": "시계열 인과분석 기반 DRAM 가격 급변 선행 변수 도출",
       "detailRole": "인과분석 설계 · 시각화",
       "skills": [
         "PCMCI",
@@ -1198,7 +1198,7 @@ const korean = {
     },
     "sk-siltron": {
       "title": "SK 실트론 PoC",
-      "summary": "인과분석으로 1,500여 개 변수 중 웨이퍼 수요를 앞서 움직이는 변수 선별",
+      "summary": "1,500여 개 변수 중 웨이퍼 수요의 선행 지표를 선별하는 인과분석 수행",
       "detailRole": "인과분석 설계 · 변수 선정",
       "skills": [
         "PCMCI+",
@@ -1348,7 +1348,7 @@ const korean = {
     },
     "sk-on": {
       "title": "SK ON 배터리 수요예측",
-      "summary": "생산·출하·판매·재고의 시차 인과구조를 분석한 배터리 출하 수요예측 탐색",
+      "summary": "생산, 출하, 판매, 재고의 시차 인과구조를 반영한 차종별(PGM) 배터리 출하량 예측 모델링",
       "detailRole": "초기 데이터 분석 · 인과분석",
       "skills": [
         "PCMCI",
@@ -1441,7 +1441,7 @@ const korean = {
     },
     "commax-demand-forecasting": {
       "title": "COMMAX 수요예측",
-      "summary": "수요 패턴으로 예측 가능한 품목을 가려 월간 출고량 예측 모델 구축",
+      "summary": "수요 패턴 기반 예측 가능 품목 선별 및 월간 출고량 예측 모델 구축",
       "detailRole": "단독 수행 · 분석부터 발표까지",
       "skills": [
         "ADI/CV",

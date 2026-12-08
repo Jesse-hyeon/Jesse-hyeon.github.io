@@ -768,7 +768,7 @@ const english = {
     },
     "sk-hynix-phase-2": {
       "title": "SK hynix Phase 2 PoC",
-      "summary": "Causal structure analysis that explains, quarter by quarter, what pushed DRAM prices up or down",
+      "summary": "Time-series causal structure analysis to identify the drivers of quarterly DRAM price increases and decreases",
       "detailRole": "Causal analysis · Visualization",
       "skills": [
         "LPCMCI",
@@ -892,7 +892,7 @@ const english = {
     },
     "impactive-ai": {
       "title": "Impactive AI Causal Analysis Solution Planning and Development",
-      "summary": "Turned the Impact Score into the causal analysis chart of a commodity price forecasting product",
+      "summary": "Devised a custom contribution metric to address the practical interpretation limits of existing causal coefficients (val) and implemented it in causal analysis charts",
       "detailRole": "Scoring logic · Chart UI",
       "skills": [
         "Constraint-based causal discovery",
@@ -1016,7 +1016,7 @@ const english = {
     },
     "sk-hynix-phase-1": {
       "title": "SK hynix Phase 1 PoC",
-      "summary": "A first PoC that used causal analysis to find leading signals of sharp DRAM price moves",
+      "summary": "Identified leading indicators of sharp DRAM price changes through time-series causal analysis",
       "detailRole": "Causal analysis · Visualization",
       "skills": [
         "PCMCI",
@@ -1198,7 +1198,7 @@ const english = {
     },
     "sk-siltron": {
       "title": "SK siltron PoC",
-      "summary": "Causal analysis to pick, from 1,500+ variables, those that lead wafer demand",
+      "summary": "Performed causal analysis to select leading indicators of wafer demand from approximately 1,500 variables",
       "detailRole": "Causal analysis · Feature selection",
       "skills": [
         "PCMCI+",
@@ -1348,7 +1348,7 @@ const english = {
     },
     "sk-on": {
       "title": "SK ON Battery Demand Forecasting",
-      "summary": "Exploring battery shipment forecasting through lagged causal analysis of production, shipments, sales and inventory",
+      "summary": "Modeled battery shipments by vehicle model (PGM), incorporating lagged causal relationships among production, shipments, sales and inventory",
       "detailRole": "Early data analysis · Causal analysis",
       "skills": [
         "PCMCI",
@@ -1441,7 +1441,7 @@ const english = {
     },
     "commax-demand-forecasting": {
       "title": "COMMAX Demand Forecasting",
-      "summary": "Forecasting monthly shipments by first screening which items were predictable from their demand patterns",
+      "summary": "Selected forecastable items based on demand patterns and built monthly shipment forecasting models",
       "detailRole": "Solo · analysis through presentation",
       "skills": [
         "ADI/CV",

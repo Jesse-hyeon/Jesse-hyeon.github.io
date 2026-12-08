@@ -473,10 +473,7 @@ const english = {
           "title": "Problem definition",
           "blocks": [
             {
-              "p": "During an eight-month internship at a demand forecasting company, I worked on three commodity analysis projects for a major Korean semiconductor manufacturer. Our causal model matched domain experts' market interpretation **more than 70% of the time each quarter**, and the PoC led to a follow-on contract."
-            },
-            {
-              "p": "Along the way I saw that practitioners cared less about the forecast itself than about **evidence linking the key drivers, their timing, and what to do about them**. Forecasting models could not explain how variables influence each other or with what lag, and I started Causal X to close that gap with time-series causal analysis."
+              "p": "During an eight-month internship at a demand forecasting company, I worked on commodity analysis projects for a major Korean semiconductor manufacturer. Along the way I saw that practitioners cared far more about **evidence linking the key drivers, their timing, and what to do about them** than about the forecast figure alone. I started Causal X to close the gap that forecasting models left open: the causal structure and time lags between variables."
             },
             {
               "figures": [

@@ -152,7 +152,8 @@ const entries = [
     "group": "2024",
     "order": 1,
     "category": "activity",
-    "startDate": "2024-12",
+    "startDate": "2024-11",
+    "endDate": "2024-12",
     "detail": true
   },
   {

@@ -80,10 +80,15 @@ function notedList(data, notes) {
   const list = element("ul", "article-list");
   for (const source of [...data].sort(byStartDate)) {
     const item = element("li");
-    const name = element("strong");
-    const title = localizedEntry(source).title;
-    name.append(source.detail ? link("", title, detailUrl(source.id)) : title);
-    item.append(name, ": " + notes[source.id]);
+    const name = element("strong", "", localizedEntry(source).title);
+    if (source.detail) {
+      // The whole line is the link; the arrow after the last word says so.
+      const row = link("note-link", "", detailUrl(source.id));
+      const arrow = element("span", "note-arrow", "\u2197\uFE0E");
+      arrow.setAttribute("aria-hidden", "true");
+      row.append(name, ": " + notes[source.id] + "\u00a0", arrow);
+      item.append(row);
+    } else item.append(name, ": " + notes[source.id]);
     list.append(item);
   }
   return list;

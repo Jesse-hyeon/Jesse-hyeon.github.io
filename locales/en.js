@@ -524,13 +524,13 @@ const english = {
           "title": "Solution",
           "blocks": [
             {
-              "p": "Causal X focuses on the **market information review** and **purchase plan** steps, giving quantitative evidence for when to fix prices and how to split orders."
+              "p": "Focused on how a purchasing manager decides when and on what terms to order, Causal X provides quantitative evidence for weighing market changes together with internal purchasing conditions."
             },
             {
               "list": [
-                "**Unified data:** more than 8,000 market indicators (prices, demand, supply, inventory, FX, macro) and 250+ news sources, organized by commodity.",
-                "**Drivers and lags:** time-series causal discovery identifies candidate causes, influence paths and lags, and quantifies each driver's direction and contribution.",
-                "**Simulation and regime matching:** simulates how a change in one driver would move prices and compares the current market with similar past regimes to surface risks."
+                "**Data integration:** over 8,000 market indicators across price, demand, supply, inventory, FX and macro, plus 250+ news sources, collected and served by commodity",
+                "**Drivers and lags:** time-series causal discovery to find candidate causes, influence paths and lags, and to quantify each driver's direction and contribution",
+                "**Simulation and regime matching:** simulating how a change in one driver would move prices with point-in-time causal structures, and comparing with similar past regimes to surface risks"
               ]
             },
             {

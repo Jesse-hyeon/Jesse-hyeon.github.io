@@ -547,20 +547,6 @@ const english = {
           ]
         },
         {
-          "title": "Team & role",
-          "blocks": [
-            {
-              "p": "We are a team of two. We both do a bit of everything, but each of us leads different areas."
-            },
-            {
-              "list": [
-                "**Me:** causal modeling and experiment design, product planning, business development and sales (customer interviews, LinkedIn outbound, partnership meetings)",
-                "**Teammate:** data collection and preprocessing, news crawling pipeline"
-              ]
-            }
-          ]
-        },
-        {
           "title": "Progress",
           "blocks": [
             {

@@ -240,44 +240,9 @@ const english = {
       "title": "Impactive AI Internship",
       "summary": "Conducted demand forecasting and causal analysis projects for major Korean enterprises",
       "detailRole": "Data Science team intern",
-      "domain": "Semiconductors, EV batteries, Home appliances",
-      "sections": [
-        {
-          "title": "Responsibilities",
-          "heading": "Responsibilities",
-          "blocks": [
-            {
-              "list": [
-                "Causal analysis modeling",
-                "Forecasting model development",
-                "In-depth EDA",
-                "Service planning"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Key result",
-          "heading": "Key result",
-          "blocks": [
-            {
-              "p": "In the SK hynix PoC, the causal analysis approach reached **about 70% agreement** with practitioners on quarterly direction."
-            }
-          ]
-        },
-        {
-          "title": "Lessons",
-          "heading": "Lessons: a project from start to finish",
-          "blocks": [
-            {
-              "p": "Although I was an intern, I was given considerable authority and responsibility, so I experienced projects **from start to finish** rather than a single stage."
-            },
-            {
-              "p": "I also learned how to **communicate smoothly with practitioners** when requesting data and resolving questions."
-            }
-          ]
-        }
-      ]
+      "skills": ["Causal Discovery", "Demand Forecasting"],
+      "domain": "Semiconductors, Batteries, Home appliances",
+      "sections": []
     },
     "sabong-band": {
       "title": "Sabong Band — Performance Planning & Participation",
@@ -1474,10 +1439,11 @@ const english = {
     },
     "likelion-leadership": {
       "title": "LikeLion 13th Cohort Lead",
-      "summary": "Led a chapter of Korea's largest IT entrepreneurship club network and won the Top Excellence Award at the Central Hackathon",
-      "detailRole": "13th cohort lead, Event planning & operations",
-      "skills": ["Program design", "Workshops"],
-      "domain": "Club operations, Education",
+      "summary": "Led Korea's largest IT entrepreneurship club network and won the Top Excellence Award at the Central Hackathon",
+      "detailRole": "Lead",
+      "metaLabels": { "methods": "Key activities", "domain": "Organization" },
+      "skills": ["Field meeting", "Holiday hackathon"],
+      "domain": "LikeLion Handong",
       "sections": [
         {
           "title": "Cohort",

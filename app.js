@@ -333,11 +333,11 @@ function showDetail() {
   const facts = element("dl", "detail-facts");
   facts.append(metaItem(text("ui.metaPeriod"), compactRange(entry)));
   // Every detail page carries the same four facts; an unfilled one shows a dash.
-  for (const [label, value] of [
+  for (const [label, value, key] of [
     ["ui.metaRole", entry.detailRole || entry.role],
-    ["ui.metaMethods", entry.skills?.join(", ")],
-    ["ui.metaDomain", entry.domain],
-  ]) facts.append(metaItem(text(label), value || "—"));
+    ["ui.metaMethods", entry.skills?.join(", "), "methods"],
+    ["ui.metaDomain", entry.domain, "domain"],
+  ]) facts.append(metaItem(entry.metaLabels?.[key] || text(label), value || "—"));
   header.append(facts);
   article.append(header);
   const citation = entry.source || entry.paper;
@@ -354,7 +354,8 @@ function showDetail() {
 
   const tocItems = [{ id: "overview", label: entry.overviewTitle || text("ui.overview") }];
   const sections = entry.sections || [];
-  const numbered = sections.length > 1;
+  // A page whose only section is the linked-experience list still gets "01." when it has child or related entries.
+  const numbered = sections.length > 1 || (!sections.length && (childrenOf(entry.id).length > 0 || (entry.related || []).length > 0));
   sections.forEach((block, index) => {
     const node = articleSection(block, index + 1, numbered);
     if (!node) return;

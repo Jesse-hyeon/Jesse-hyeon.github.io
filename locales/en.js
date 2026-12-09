@@ -240,7 +240,7 @@ const english = {
       "title": "Impactive AI Internship",
       "summary": "Conducted demand forecasting and causal analysis projects for major Korean enterprises",
       "detailRole": "Data Science team intern",
-      "domain": "Industrial AI, Causal analysis",
+      "domain": "Semiconductors, EV batteries, Home appliances",
       "sections": [
         {
           "title": "Responsibilities",
@@ -488,10 +488,10 @@ const english = {
             },
             {
               "list": [
-                "**Tying in internal operating conditions** (purchasing manager, chemical manufacturer): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so price outlooks and internal conditions need to be combined into an executable plan",
-                "**Segmenting by contract and hedging structure** (purchasing manager, non-ferrous smelter): benchmark, premium, processing fees and FX set the actual price, and exposure varies with contracts and hedging, so clear customer selection criteria are needed",
-                "**Linking market lags to SCM data** (purchasing and SCM practitioner): the key is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data",
-                "**Demand for solution partnership** (CEO, procurement AI company): a meeting with a company building AI automation for manufacturers' purchasing teams led to a proposal to integrate Causal X's causal analysis module"
+                "**Tying in internal operating conditions** (KPX Chemical): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so price outlooks and internal conditions need to be combined into an executable plan",
+                "**Segmenting by contract and hedging structure** (LS MnM): benchmark, premium, processing fees and FX set the actual price, and exposure varies with contracts and hedging, so clear customer selection criteria are needed",
+                "**Linking market lags to SCM data** (SCM practitioner): the key is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data",
+                "**Demand for solution partnership** (CEO, PLYN): a meeting with a company building AI automation for manufacturers' purchasing teams led to a proposal to integrate Causal X's causal analysis module"
               ]
             },
             {

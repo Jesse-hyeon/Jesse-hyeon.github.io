@@ -1441,19 +1441,13 @@ const english = {
       "title": "LikeLion 13th Cohort Lead",
       "summary": "Led Korea's largest IT entrepreneurship club network and won the Top Excellence Award at the Central Hackathon",
       "detailRole": "Lead",
-      "metaLabels": { "methods": "Key activities", "domain": "Organization" },
-      "skills": ["Field meeting", "Holiday hackathon"],
-      "domain": "LikeLion Handong",
       "sections": [
         {
-          "title": "Cohort",
-          "heading": "The cohort: from individual to collaboration to practice",
+          "title": "Curriculum",
+          "heading": "Curriculum",
           "blocks": [
             {
-              "p": "The Handong chapter's 13th cohort ran its year in three stages: **individual skills, collaboration and real-world practice**. Winter break covered track sessions, a field meeting, an MT and a hackathon; the semester built collaboration through track sessions, a field meeting and an ideathon; and summer break joined the nationwide hackathon."
-            },
-            {
-              "p": "As lead, I planned and ran the winter break's **field meeting and Holiday Hackathon**."
+              "p": "We ran the year in three stages: individual skills, collaboration and real-world practice. Winter break built individual skills through track sessions, a field meeting, an MT and the Holiday Hackathon; the semester built collaboration through track sessions, a field meeting and an ideathon; and in summer break we joined the nationwide hackathon."
             }
           ]
         },

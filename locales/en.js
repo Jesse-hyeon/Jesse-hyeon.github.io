@@ -885,6 +885,13 @@ const english = {
               "caption": "Visualization options we considered"
             },
             {
+              "list": [
+                "**Stacked contribution size and factor group shares:** Good for seeing the overall size of influence or each month's mix, but it was hard to tell which factors pushed the price up and which pushed it down, and the share view hid how large the shock was at one time compared with another.",
+                "**Comparing two points in time:** Useful for contrasting two particular months, but it was hard to read the continuous way factors change over the longer price trend.",
+                "**Contribution by variable:** It showed detailed changes for each variable, but the more variables there were, the more crowded the screen became, making the key drivers hard to spot quickly."
+              ]
+            },
+            {
               "p": "Through this review, individual variables were grouped into supply, demand, macro, inventory, index, exchange rate and other, and the final chart places the price trend on top and bars stacked above and below zero underneath on one time axis."
             },
             {

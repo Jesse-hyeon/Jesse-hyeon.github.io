@@ -1462,13 +1462,19 @@ const korean = {
               "p": "협업이 확장되는 과정을 직관적으로 담아, 각 직군의 역할을 이해하는 점(Dot Session)에서 직군 간 실무 언어를 맞추는 선(Line Session)을 거쳐 온전한 한 팀으로 실전 해커톤에 돌입하는 면(Shape Session)으로 이어지는 3단계 커리큘럼을 설계했습니다."
             },
             {
-              "figures": [
+              "caption": "필드미팅 세션 현장",
+              "gallery": [
                 {
                   "src": "./assets/projects/likelion/field-meeting.webp",
                   "width": 1600,
                   "height": 1020,
-                  "alt": "책상에 둘러앉은 필드미팅 참가자들이 카메라를 보며 박수 치는 모습",
-                  "caption": "필드미팅 세션 현장"
+                  "alt": "책상에 둘러앉은 필드미팅 참가자들이 카메라를 보며 박수 치는 모습"
+                },
+                {
+                  "src": "./assets/projects/likelion/ground-rules.webp",
+                  "width": 1600,
+                  "height": 1020,
+                  "alt": "화면에 띄운 그라운드룰을 발표자가 설명하고 참가자들이 지켜보는 모습"
                 }
               ]
             }

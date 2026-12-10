@@ -1462,13 +1462,19 @@ const english = {
               "p": "To show how collaboration expands, I designed a three-stage curriculum that moves from Dot (Dot Session), understanding each role, through Line (Line Session), aligning working language across roles, to Shape (Shape Session), entering a real hackathon as one complete team."
             },
             {
-              "figures": [
+              "caption": "The field meeting in session",
+              "gallery": [
                 {
                   "src": "./assets/projects/likelion/field-meeting.webp",
                   "width": 1600,
                   "height": 1020,
-                  "alt": "Field meeting participants seated around desks, clapping and looking up at the camera",
-                  "caption": "The field meeting in session"
+                  "alt": "Field meeting participants seated around desks, clapping and looking up at the camera"
+                },
+                {
+                  "src": "./assets/projects/likelion/ground-rules.webp",
+                  "width": 1600,
+                  "height": 1020,
+                  "alt": "A presenter walking participants through ground rules shown on a large screen"
                 }
               ]
             }

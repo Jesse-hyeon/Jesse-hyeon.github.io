@@ -295,8 +295,16 @@ function articleSection(block, number, numbered) {
     } else if (item.chart) node.append(chartCard(item.chart));
     else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
     else if (item.gallery) {
-      const gallery = element("div", "article-gallery");
+      // A shared caption makes the whole row one numbered figure.
+      const gallery = element(item.caption ? "figure" : "div", "article-gallery");
+      const before = figureCount;
       for (const image of item.gallery) gallery.append(articleFigure(image));
+      if (item.caption) {
+        figureCount = before + 1;
+        const caption = element("figcaption");
+        caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
+        gallery.append(caption);
+      }
       node.append(gallery);
     }
     else if (item.quote) node.append(richText(element("blockquote", "article-quote"), item.quote));

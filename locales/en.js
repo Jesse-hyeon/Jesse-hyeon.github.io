@@ -121,32 +121,27 @@ const english = {
           ]
         },
         {
-          "title": "Why I studied causal discovery",
-          "heading": "Why I studied causal discovery",
+          "title": "Main research: time-series causal discovery",
+          "heading": "Main research: time-series causal discovery",
           "blocks": [
             {
-              "p": "Working on time-series forecasting, I began to question **feature selection**. Combining variables by correlation changed predictive performance, and even well-performing combinations were sometimes hard to explain with domain knowledge."
+              "p": "Working on time-series forecasting models, I began to question how features were selected. Combining variables by correlation changed predictive performance, and even well-performing combinations were sometimes hard to explain with domain knowledge. I concluded that to trust and use a model when market conditions change, we need to be able to explain which variables influence its predictions."
             },
             {
-              "quote": "To trust and use a model when market conditions change, we need to explain which variables influence its predictions."
+              "p": "To tackle this, I surveyed the literature on time-series causal discovery systematically. I organized how the main families, including Granger, constraint-based, noise-based, score-based and hybrid methods, determine causal direction and what they assume statistically, and identified the strengths and weaknesses of each. I then ran experiments myself, from synthetic data in papers to natural phenomena such as El Niño and data on copper and semiconductors, to see which methods suit which kinds of data."
             },
             {
-              "p": "I read papers on PC-family algorithms, learned **conditional independence testing** and **lag-wise relationship estimation**, and applied them to commodity market data. But the causal graph alone could not explain a price surge or drop at a given moment, and importance based on edge strength ignored how variables move over time."
-            },
-            {
-              "p": "To close that gap I researched **a framework that combines lag-wise relationship strength with variable change to compute factor contributions at each point in time**, which led to Causal X and a paper."
-            },
-            {
-              "p": "Algorithms I ran hands-on along the way:"
+              "p": "However, applying algorithms built on theoretical assumptions to real industry data ran into the following limits."
             },
             {
               "list": [
-                "**Constraint-based:** PCMCI, PCMCI+, LPCMCI, RPCMCI",
-                "**Score and optimization based:** DYNOTEARS, NTS-NOTEARS",
-                "**Functional model based:** VARLiNGAM",
-                "**Hybrid (noise-based + constraint-based):** NBCB, CBNB",
-                "**Other:** Granger causality"
+                "**Fixed-structure assumption and differing observation frequencies:** In reality, variables are observed at different frequencies and their relationships change over time, so producing a single graph for the whole period made it hard to explain changes between regimes.",
+                "**Latent confounding and no benchmark for evaluation:** Unobserved common factors can create spurious causal links, and because the true structure of real data is unknown, the estimates were difficult to verify.",
+                "**Limited interpretability at specific points in time:** Edge strength and lag information alone made it hard to see intuitively how much each factor contributed to a surge or drop at a given moment."
               ]
+            },
+            {
+              "p": "I kept researching to organize these constraints met in real data and to turn the results into a form usable for practical decisions."
             }
           ]
         },

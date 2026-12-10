@@ -394,7 +394,7 @@ function showDetail() {
     ...selectedEntries((entry.related || []).map(item => item.id)),
     ...selectedEntries([entry.parentId]),
   ].map(item => [item.id, item]));
-  if (linked.size) {
+  if (linked.size && !entry.hideLinked) {
     const number = sections.length + 1;
     const label = (numbered ? sectionNumber(number) : "") + text("labels.related");
     const node = section(label, "section-" + number);

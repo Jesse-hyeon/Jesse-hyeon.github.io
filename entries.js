@@ -50,6 +50,7 @@ const entries = [
   {
     "id": "impactive-ai",
     "hiddenFacts": ["methods", "domain"],
+    "hideLinked": true,
     "group": "2026",
     "order": 4,
     "category": "project",

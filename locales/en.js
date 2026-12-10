@@ -1434,8 +1434,38 @@ const english = {
             },
             {
               "list": [
-                "**Launch effect and link to production:** In major models I found a ramp-up pattern in which shipments rose for 10 to 11 months after launch and then fell, and confirmed that customers' order forecasts grew more accurate as the target month approached. In major programs, quarterly battery shipments and vehicle production also moved together in similar trend and volume, showing that vehicle production forecasts could serve as a key leading indicator for shipment forecasting.",
-                "**An inventory effect opposite to how it looked:** In simple correlation, cell inventory and shipments appeared to rise together, but causal discovery controlling for third variables showed that cumulative cell inventory had a negative effect on shipments two quarters later. This separated out of the data the real flow in which built-up inventory leads to order adjustments after a lag.",
+                "**Launch effect and link to production:** In major models I found a ramp-up pattern in which shipments rose for 10 to 11 months after launch and then fell, and confirmed that customers' order forecasts grew more accurate as the target month approached. In major programs, quarterly battery shipments and vehicle production also moved together in similar trend and volume, showing that vehicle production forecasts could serve as a key leading indicator for shipment forecasting."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-on/shipment-production-rampup.webp",
+                  "width": 2000,
+                  "height": 1027,
+                  "alt": "Line charts of battery shipments moving with vehicle production in three programs, and shipments rising then falling in two models",
+                  "caption": "Shipments moving with production, and the post-launch ramp-up"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**An inventory effect opposite to how it looked:** In simple correlation, cell inventory and shipments appeared to rise together, but causal discovery controlling for third variables showed that cumulative cell inventory had a negative effect on shipments two quarters later. This separated out of the data the real flow in which built-up inventory leads to order adjustments after a lag."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-on/inventory-lag-shift.webp",
+                  "width": 2000,
+                  "height": 985,
+                  "alt": "Line charts comparing the series before and after applying the lag",
+                  "caption": "Cell inventory and shipments before and after a lag of 2"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Differences between customers:** Even the same variable showed different lags and directions of effect by customer and program. I therefore concluded that each program needs its own approach rather than one model for all."
               ]
             },

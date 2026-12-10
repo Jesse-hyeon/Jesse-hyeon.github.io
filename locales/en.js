@@ -1490,9 +1490,9 @@ const english = {
             {
               "list": [
                 "**Work styles and ground rules:** Participants used the DISC assessment to understand their own and their teammates' work styles, then set a basis for collaboration with per-track ground rules they could keep practising, not just a list of rules.",
-                "**A taste of planning:** Using the Six Thinking Hats, they discussed one problem from six perspectives and experienced how a planner takes in other viewpoints and defines the core problem.",
-                "**A taste of development:** After sharing what each track expects from \"a developer I want to work with\", they learned how front end and back end divide the work. All tracks then wrote a feature specification together to make the project's goal and scope concrete.",
-                "**A taste of design:** They made a logo in Figma and learned to read design properties through a quiz on finding hex codes, height and width. A \"draw the house you want to live in\" analogy then explained the flow from wireframe to GUI, and a quiz on naming UI components precisely, instead of calling them \"that thing\", taught working vocabulary."
+                "**Planning:** Using the Six Thinking Hats, they discussed one problem from six perspectives and experienced how a planner takes in other viewpoints and defines the core problem.",
+                "**Development:** After sharing what each track expects from \"a developer I want to work with\", they learned how front end and back end divide the work. All tracks then wrote a feature specification together to make the project's goal and scope concrete.",
+                "**Design:** They made a logo in Figma and learned to read design properties through a quiz on finding hex codes, height and width. A \"draw the house you want to live in\" analogy then explained the flow from wireframe to GUI, and a quiz on naming UI components precisely, instead of calling them \"that thing\", taught working vocabulary."
               ]
             },
             {

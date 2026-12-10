@@ -1516,14 +1516,14 @@ const korean = {
                   "width": 1600,
                   "height": 900,
                   "alt": "디자인 시스템의 정의를 설명한 슬라이드",
-                  "caption": "디자이너 세션: 디자인 시스템이란"
+                  "caption": "디자인 세션: 디자인 시스템이란"
                 },
                 {
                   "src": "./assets/projects/likelion/figma-home.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "피그마 메인 화면 인터페이스를 설명한 슬라이드",
-                  "caption": "디자이너 세션: 피그마 메인 화면"
+                  "caption": "디자인 세션: 피그마 메인 화면"
                 }
               ]
             }

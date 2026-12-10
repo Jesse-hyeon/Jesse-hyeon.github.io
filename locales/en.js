@@ -1516,14 +1516,14 @@ const english = {
                   "width": 1600,
                   "height": 900,
                   "alt": "Slide explaining what a design system is",
-                  "caption": "Designer session: what is a design system"
+                  "caption": "Design session: what is a design system"
                 },
                 {
                   "src": "./assets/projects/likelion/figma-home.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "Slide explaining the Figma home screen interface",
-                  "caption": "Designer session: Figma home screen"
+                  "caption": "Design session: Figma home screen"
                 }
               ]
             }

@@ -1485,14 +1485,14 @@ const english = {
           "heading": "Dot Session",
           "blocks": [
             {
-              "p": "Planning, design and development each learn about **their own point**."
+              "p": "Before real collaboration began, I designed this stage so that everyone could experience first-hand how each role solves problems and communicates. To make other roles feel less unfamiliar and give the team a common language, it had four activities, from identifying work styles to trying out planning, development and design."
             },
             {
               "list": [
-                "**Work style:** a DISC work-type test and ground rules per track",
-                "**Planners:** Edward de Bono's Six Thinking Hats, with a problem scenario, discussion by hat and a solution per team",
-                "**Developers:** understanding front end and back end, a short quiz and a feature specification exercise",
-                "**Designers:** the basics of Figma and a UI quiz"
+                "**Work styles and ground rules:** Participants used the DISC assessment to understand their own and their teammates' work styles, then set a basis for collaboration with per-track ground rules they could keep practising, not just a list of rules.",
+                "**A taste of planning:** Using the Six Thinking Hats, they discussed one problem from six perspectives and experienced how a planner takes in other viewpoints and defines the core problem.",
+                "**A taste of development:** After sharing what each track expects from \"a developer I want to work with\", they learned how front end and back end divide the work. All tracks then wrote a feature specification together to make the project's goal and scope concrete.",
+                "**A taste of design:** They made a logo in Figma and learned to read design properties through a quiz on finding hex codes, height and width. A \"draw the house you want to live in\" analogy then explained the flow from wireframe to GUI, and a quiz on naming UI components precisely, instead of calling them \"that thing\", taught working vocabulary."
               ]
             },
             {

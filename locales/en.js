@@ -1215,7 +1215,7 @@ const english = {
               "chart": {
                 "type": "bars",
                 "title": "Forecast error by feature set",
-                "tag": "MAPE · lower is better",
+                "tag": "MAPE",
                 "rowLabel": "Feature set",
                 "valueLabel": "MAPE",
                 "max": 8,

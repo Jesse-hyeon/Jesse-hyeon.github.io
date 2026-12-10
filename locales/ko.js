@@ -1215,7 +1215,7 @@ const korean = {
               "chart": {
                 "type": "bars",
                 "title": "변수 집합별 예측 오차",
-                "tag": "MAPE · 낮을수록 좋음",
+                "tag": "MAPE",
                 "rowLabel": "변수 집합",
                 "valueLabel": "MAPE",
                 "max": 8,

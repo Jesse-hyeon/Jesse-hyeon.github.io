@@ -90,6 +90,7 @@ const entries = [
   },
   {
     "id": "sk-on",
+    "hideLinked": true,
     "group": "2025",
     "order": 3,
     "category": "project",

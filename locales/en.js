@@ -1450,7 +1450,7 @@ const english = {
             },
             {
               "list": [
-                "**An inventory effect opposite to how it looked:** In simple correlation, cell inventory and shipments appeared to rise together, but causal discovery controlling for third variables showed that cumulative cell inventory had a negative effect on shipments two quarters later. This separated out of the data the real flow in which built-up inventory leads to order adjustments after a lag."
+                "**An inventory effect opposite to how it looked:** In simple correlation, cell inventory and shipments appeared to rise together, but causal discovery controlling for third variables showed that cumulative cell inventory had a negative effect on shipments two months later. This separated out of the data the real flow in which built-up inventory leads to order adjustments after a lag."
               ]
             },
             {
@@ -1474,15 +1474,6 @@ const english = {
             },
             {
               "p": "Comparing four model families with only a limited set of internal variables showed a clear split in which family did best, depending on each PGM's data pattern. Tree-based and kernel-based models were the most stable for programs with strong nonlinear interactions, and univariate models for programs with gentle or simple linear trends. This gave a baseline for each program from which to move on to more external variables and an automated forecasting pipeline."
-            }
-          ]
-        },
-        {
-          "title": "Lessons",
-          "heading": "Lessons: working inside a closed network",
-          "blocks": [
-            {
-              "p": "The analysis had to be done on the client's **internal network**. No LLM was available inside; at most, short outputs obtained outside could be carried in. `pip install` did not work, so packages were brought in as wheel files. I learned that **checking environment constraints and planning around them** matters as much as the analysis method."
             }
           ]
         }

@@ -1402,7 +1402,7 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/baseline-search.webp",
+                  "src": "./assets/projects/sk-on/baseline-search.webp?v=2",
                   "width": 2000,
                   "height": 2378,
                   "alt": "One diagram covering the search process for univariate, ML-based, kernel-based and linear regression models, and how GBR and SVM forecast",

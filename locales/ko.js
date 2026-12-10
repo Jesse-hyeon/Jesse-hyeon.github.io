@@ -1402,7 +1402,7 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/baseline-search.webp",
+                  "src": "./assets/projects/sk-on/baseline-search.webp?v=2",
                   "width": 2000,
                   "height": 2378,
                   "alt": "단변량, ML 기반, 커널 기반, 선형 회귀의 탐색 과정과 GBR, SVM의 예측 방식을 한 장에 정리한 도식",

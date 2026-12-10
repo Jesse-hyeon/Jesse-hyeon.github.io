@@ -1608,6 +1608,12 @@ const korean = {
               ]
             }
           ]
+        },
+        {
+          "title": "중앙해커톤",
+          "heading": "중앙해커톤",
+          "headingOnly": true,
+          "blocks": []
         }
       ]
     },

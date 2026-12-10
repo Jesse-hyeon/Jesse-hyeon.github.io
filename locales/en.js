@@ -1608,6 +1608,12 @@ const english = {
               ]
             }
           ]
+        },
+        {
+          "title": "National Hackathon",
+          "heading": "National Hackathon",
+          "headingOnly": true,
+          "blocks": []
         }
       ]
     },

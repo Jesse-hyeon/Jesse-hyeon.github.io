@@ -282,7 +282,7 @@ function sectionNumber(number) {
 }
 function articleSection(block, number, numbered) {
   const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length || item.gallery?.length || item.quote?.trim());
-  if (!blocks.length) return null;
+  if (!blocks.length && !block.headingOnly) return null;
   const node = element("section", "article-section");
   node.id = "section-" + number;
   node.append(element("h2", "", (numbered ? sectionNumber(number) : "") + (block.heading || block.title)));

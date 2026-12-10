@@ -1543,6 +1543,17 @@ const english = {
                 "**Planning - Back end:** The two roles responsible for the project's structure wrote a feature specification around its features and logic, gauging development resources and filling in what had been missed.",
                 "**Design - Front end:** They coordinated when and how to collaborate, and analysed website components to learn precise terms, such as \"carousel\" instead of \"that banner that whooshes past\"."
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/likelion/feature-spec.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "A Functional Specification slide explaining why a feature specification is needed",
+                  "caption": "Planning - Back end session: why a feature specification"
+                }
+              ]
             }
           ]
         },

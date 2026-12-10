@@ -115,7 +115,7 @@ const english = {
               "list": [
                 "**ML study and boot camp:** I built fundamentals with the future sales forecasting case in a machine learning problem-solving textbook, comparing ARIMA-family statistical models, tree-based boosting models and Transformer-family deep learning models hands-on. In the vacation boot camp I gained practical experience with data on health insurance claim counts by disease and stock price forecasting, and built on that to carry out the COMMAX sales forecasting project.",
                 "**Trendbird study:** I summarized and shared global tech and investing trends, and studied proven cases abroad to develop a sense for the problems a market wants solved and for product-market fit. Pitching service ideas of my own and playing a virtual-investment game broadened my business perspective.",
-                "**Sharing new techniques:** So that the society could learn new AI workflows together, when the concepts of prompt engineering, context engineering and harnesses first appeared, I wrote up how to set up skills and shared it with the study group."
+                "**Sharing new techniques:** So that the society could learn new AI workflows together, when the concept of the harness first appeared, I wrote up how to set up skills and shared it with the study group."
               ]
             }
           ]

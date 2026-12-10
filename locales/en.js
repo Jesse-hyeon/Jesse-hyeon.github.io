@@ -835,8 +835,17 @@ const english = {
         {
           "title": "Automating the analysis",
           "heading": "Automating the analysis",
-          "headingOnly": true,
-          "blocks": []
+          "blocks": [
+            {
+              "p": "Data differs in its characteristics and uncertainty, and the right causal discovery method differs by domain. To get past the limits of applying one algorithm to everything, I designed a structure that picks the method for the situation and carries straight on into the analysis."
+            },
+            {
+              "list": [
+                "**Systematizing algorithm selection:** I set out criteria for which causal discovery algorithm to apply given the data's characteristics and uncertainty and the domain context.",
+                "**Automatic recommendation and analysis pipeline:** Like AutoML, which compares models and proposes the best one, I built a pipeline that runs candidate algorithms, recommends a suitable method and goes straight on to causal analysis and Impact Score calculation."
+              ]
+            }
+          ]
         },
         {
           "title": "Visualization",

@@ -93,7 +93,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "T-LAB is a tech-startup society that connects AI research with real company projects. Working with Impactive AI, it runs 10+ projects every semester, mainly in time-series forecasting and AI service planning."
+              "p": "T-LAB is a tech-startup society that connects AI research with real company projects. Working with Impactive AI, it runs 10 or more projects every semester, mainly in time-series forecasting and AI service planning."
             },
             {
               "gallery": [

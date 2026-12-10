@@ -21,7 +21,6 @@ const entries = [
   },
   {
     "id": "causal-x",
-    "hiddenFacts": ["methods", "domain"],
     "group": "2026",
     "order": 1,
     "category": "project",
@@ -31,7 +30,6 @@ const entries = [
   },
   {
     "id": "causal-discovery",
-    "hiddenFacts": ["methods", "domain"],
     "group": "2026",
     "order": 2,
     "category": "award",
@@ -50,7 +48,6 @@ const entries = [
   },
   {
     "id": "impactive-ai",
-    "hiddenFacts": ["methods", "domain"],
     "hideLinked": true,
     "group": "2026",
     "order": 4,
@@ -111,7 +108,6 @@ const entries = [
   },
   {
     "id": "likelion-leadership",
-    "hiddenFacts": ["methods", "domain"],
     "group": "2025",
     "order": 5,
     "category": "activity",

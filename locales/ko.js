@@ -1481,8 +1481,8 @@ const korean = {
           ]
         },
         {
-          "title": "점 (Dot)",
-          "heading": "점: 각자의 직군을 배우기",
+          "title": "Dot Session",
+          "heading": "Dot Session",
           "blocks": [
             {
               "p": "기획, 디자인, 개발이 **각자의 점**에 대해 배우는 주간입니다."
@@ -1542,8 +1542,8 @@ const korean = {
           ]
         },
         {
-          "title": "선 (Line)",
-          "heading": "선: 직군을 연결하기",
+          "title": "Line Session",
+          "heading": "Line Session",
           "blocks": [
             {
               "p": "점을 **선으로 연결하는** 주간입니다. 협업의 정의와 브랜드 스프린트(what, why, how, 정체성, 네이밍)로 시작해, 좋은 협업을 위한 요소를 정리해 발표했고 무작위 아이템으로 IR 피칭을 진행했습니다."
@@ -1584,8 +1584,8 @@ const korean = {
           ]
         },
         {
-          "title": "면 (Shape)",
-          "heading": "면: 강연에서 해커톤으로",
+          "title": "Shape Session",
+          "heading": "Shape Session",
           "blocks": [
             {
               "p": "이미 좋은 성과를 낸 **알럼나이를 초청해 강연**을 들었고, 이어서 홀리데이 해커톤으로 넘어갔습니다."

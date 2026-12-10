@@ -1481,8 +1481,8 @@ const english = {
           ]
         },
         {
-          "title": "Dot",
-          "heading": "Dot: learning each role",
+          "title": "Dot Session",
+          "heading": "Dot Session",
           "blocks": [
             {
               "p": "Planning, design and development each learn about **their own point**."
@@ -1542,8 +1542,8 @@ const english = {
           ]
         },
         {
-          "title": "Line",
-          "heading": "Line: connecting the roles",
+          "title": "Line Session",
+          "heading": "Line Session",
           "blocks": [
             {
               "p": "The week of **connecting the points**. We began with the definition of collaboration and a brand sprint (what, why, how, identity, naming), then listed and presented the elements of good collaboration and held an IR pitch on random items."
@@ -1584,8 +1584,8 @@ const english = {
           ]
         },
         {
-          "title": "Shape",
-          "heading": "Shape: from talks to the hackathon",
+          "title": "Shape Session",
+          "heading": "Shape Session",
           "blocks": [
             {
               "p": "We invited **alumni who had already achieved results** to give talks, and then moved on to the Holiday Hackathon."

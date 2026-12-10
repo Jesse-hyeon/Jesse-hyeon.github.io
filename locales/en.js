@@ -985,7 +985,7 @@ const english = {
               "p": "To forecast quarterly DRAM ASP, SK hynix asked for a search for the best ML and DL model and for point-in-time variable selection based on causal discovery. With quarterly data, even ten years gave only about 40 samples, and the existing model averaged around 15% error and performed far worse when prices fell sharply. The goal was therefore a next-quarter forecast error within 10%, and the key was a variable selection logic that practitioners would agree with."
             },
             {
-              "p": "I took the causal analysis part of the project, designing the method, and also proposed and built the visualization format so practitioners could read the results directly. The overall framework had three groups of variables."
+              "p": "I took the causal analysis part of the project, designing the method and visualizing the results so practitioners could read them directly. The overall framework had three groups of variables."
             },
             {
               "list": [

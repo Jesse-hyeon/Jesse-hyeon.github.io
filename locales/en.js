@@ -118,7 +118,7 @@ const english = {
           "heading": "Activities",
           "blocks": [
             {
-              "p": "At T-LAB I built fundamentals in time-series forecasting and practised reading market problems through global tech trends. I then took those skills into real company projects and startup competitions."
+              "p": "At T-LAB I built fundamentals in time-series forecasting and learned to read market problems through global tech trends."
             },
             {
               "list": [

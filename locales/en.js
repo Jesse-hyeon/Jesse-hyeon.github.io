@@ -665,6 +665,30 @@ const english = {
               }
             }
           ]
+        },
+        {
+          "title": "Presentation and award",
+          "heading": "Presentation and award",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/papers/kads2026/presentation.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "Presenting the method with slides at the conference",
+                  "caption": "Presenting the paper at the conference"
+                },
+                {
+                  "src": "./assets/papers/kads2026/certificate.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "Korean Association of Data Science Best Paper Award certificate dated June 19, 2026",
+                  "caption": "Best Paper Award certificate"
+                }
+              ]
+            }
+          ]
         }
       ],
       "links": [

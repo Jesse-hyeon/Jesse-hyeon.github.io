@@ -665,6 +665,30 @@ const korean = {
               }
             }
           ]
+        },
+        {
+          "title": "발표와 수상",
+          "heading": "발표와 수상",
+          "blocks": [
+            {
+              "gallery": [
+                {
+                  "src": "./assets/papers/kads2026/presentation.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "학술대회장에서 슬라이드를 띄우고 방법론을 발표하는 모습",
+                  "caption": "학술대회 논문 발표"
+                },
+                {
+                  "src": "./assets/papers/kads2026/certificate.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "2026년 6월 19일 자 한국데이터사이언스학회 우수 논문상 상장",
+                  "caption": "우수 논문상 상장"
+                }
+              ]
+            }
+          ]
         }
       ],
       "links": [

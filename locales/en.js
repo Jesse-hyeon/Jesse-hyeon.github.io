@@ -1179,7 +1179,7 @@ const english = {
           "heading": "Method design",
           "blocks": [
             {
-              "p": "I compared causal discovery algorithms against the constraints: only 123 months of samples, more than 1,200 variables, and nonlinear relationships. Granger causality does not strictly control for conditional independence, so it produces many spurious links and is weak against autocorrelation, while VARLiNGAM and DYNOTEARS are limited in detecting nonlinearity. We therefore chose PCMCI and PCMCI+, which narrow candidates in the PC step and test them in the MCI step, making them robust with high dimensions and small samples."
+              "p": "I compared causal discovery algorithms against the constraints: only 123 months of samples, more than 1,200 variables, and nonlinear relationships. Granger causality does not strictly control for conditional independence, so it produces many spurious links and is weak against autocorrelation, while VARLiNGAM and DYNOTEARS are limited in detecting nonlinearity. I therefore chose PCMCI and PCMCI+, which narrow candidates in the PC step and test them in the MCI step, making them robust with high dimensions and small samples."
             },
             {
               "p": "Built around the chosen method, three steps reduced the 1,565 variables to a final 38."
@@ -1269,6 +1269,28 @@ const english = {
             },
             {
               "p": "The 38 variables chosen with the PCMCI+ linear test had the lowest error, a MAPE of 3.8%. That is nearly half the 7.1% with all variables, and they were also best on RMSE and MAE. The result agrees with earlier research that, with few samples and many dimensions, linear tests have more stable power than nonlinear ones."
+            },
+            {
+              "p": "The make-up of the 38 selected variables also shows them narrowed down to key indicators tied directly to actual wafer demand."
+            },
+            {
+              "list": [
+                "**24 semiconductor product lines:** Shipments and sales by product and region, such as displays, image sensors and NOR flash",
+                "**8 customer inputs:** 300mm wafer input by customer",
+                "**5 economic and industry indicators, 1 company financial:** Global equipment purchases, the US Leading Economic Index, a company market capitalization measure and others"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Domain reading and recommendations for practice",
+          "heading": "Domain reading and recommendations for practice",
+          "blocks": [
+            {
+              "p": "Alongside the data analysis, I mapped out supply and demand in the wafer industry and proposed how to apply the results in practice. Given growing demand for advanced 300mm wafers for AI servers, long order lead times, volatile customer orders, inventory adjustment cycles and limits on equipment utilization, statistical selection alone cannot settle real business decisions."
+            },
+            {
+              "p": "I therefore proposed an integrated framework that first screens leading variables with causal discovery, then fixes the final inputs by combining SHAP-based XAI contribution analysis of the forecasting model with feedback from the client's domain experts. Going beyond a comparison of model performance, the project set practical criteria for the client to apply and validate causal discovery on their own data."
             }
           ]
         }

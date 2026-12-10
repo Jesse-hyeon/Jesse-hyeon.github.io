@@ -1610,11 +1610,11 @@ const english = {
           ]
         },
         {
-          "title": "National Hackathon",
-          "heading": "National Hackathon",
+          "title": "Central Hackathon",
+          "heading": "Central Hackathon",
           "blocks": [
             {
-              "p": "We entered the largest hackathon in Korea, with around 250 teams from across the country. As president of the 13th cohort I supported operations such as official mentoring communication and group travel, while also serving as PM of one team, leading everything from service planning to design and development, and won the Grand Excellence Award."
+              "p": "We entered the largest hackathon in Korea, with around 250 teams from across the country. As president of the 13th cohort I supported operations such as official mentoring communication and group travel, while also serving as PM of one team, leading everything from service planning to design and development, and won the Top Excellence Award."
             },
             {
               "list": [

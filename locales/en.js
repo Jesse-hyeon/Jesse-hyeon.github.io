@@ -1412,20 +1412,16 @@ const english = {
                   "width": 2000,
                   "height": 939,
                   "alt": "Search process for kernel-based and linear regression models"
-                }
-              ],
-              "caption": "Baseline search process by model family"
-            },
-            {
-              "figures": [
+                },
                 {
                   "src": "./assets/projects/sk-on/gbr-svm.webp",
                   "width": 2000,
                   "height": 855,
-                  "alt": "GBR adds trees in sequence to shrink residuals; SVM learns a regression surface with a kernel function",
-                  "caption": "How GBR and SVM forecast"
+                  "alt": "GBR adds trees in sequence to shrink residuals; SVM learns a regression surface with a kernel function"
                 }
-              ]
+              ],
+              "caption": "Baseline search process by model family",
+              "stack": true
             }
           ]
         },

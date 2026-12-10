@@ -1412,20 +1412,16 @@ const korean = {
                   "width": 2000,
                   "height": 939,
                   "alt": "커널 기반 모델과 선형 회귀 모델의 탐색 과정 도식"
-                }
-              ],
-              "caption": "모델 계열별 베이스라인 탐색 과정"
-            },
-            {
-              "figures": [
+                },
                 {
                   "src": "./assets/projects/sk-on/gbr-svm.webp",
                   "width": 2000,
                   "height": 855,
-                  "alt": "트리를 순차적으로 더해 잔차를 줄이는 GBR과, 커널 함수로 회귀면을 학습하는 SVM의 비교 도식",
-                  "caption": "GBR과 SVM의 예측 방식"
+                  "alt": "트리를 순차적으로 더해 잔차를 줄이는 GBR과, 커널 함수로 회귀면을 학습하는 SVM의 비교 도식"
                 }
-              ]
+              ],
+              "caption": "모델 계열별 베이스라인 탐색 과정",
+              "stack": true
             }
           ]
         },

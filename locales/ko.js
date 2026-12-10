@@ -1590,13 +1590,20 @@ const korean = {
               "p": "2025년 뱀의 해에 맞춰 확장성이 큰 '유연함'을 주제로 선정하고, 첫 해커톤의 시행착오를 성장의 축제로 즐기자는 'BAAAM!' 콘셉트로 행사 방향을 잡았습니다. 해커톤 기간에도 매주 필드미팅을 열어 개인과 팀 단위의 회고와 운영진 피드백을 이어갔고, 그 결과 참여한 4개 팀 모두 데모데이에서 실제 배포와 시연까지 완주했습니다."
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/likelion/holiday-hackathon.webp",
                   "width": 1800,
                   "height": 1200,
                   "alt": "홀리데이 해커톤 데모데이 현수막 앞에서 참가자와 운영진이 함께 찍은 단체 사진",
                   "caption": "홀리데이 해커톤 데모데이 (2025.02.21)"
+                },
+                {
+                  "src": "./assets/projects/likelion/holiday-posters.webp",
+                  "width": 1160,
+                  "height": 774,
+                  "alt": "유리창에 붙인 세 가지 색의 홀리데이 해커톤 포스터와 옆에 세운 배너",
+                  "caption": "홀리데이 해커톤 포스터와 배너"
                 }
               ]
             },

@@ -1590,13 +1590,20 @@ const english = {
               "p": "For 2025, the Year of the Snake, we chose \"flexibility\", a theme with plenty of room to expand, and set the direction with the \"BAAAM!\" concept: enjoying the trial and error of a first hackathon as a festival of growth. We kept holding weekly field meetings during the hackathon for individual and team retrospectives and organizer feedback, and as a result all four teams made it through to deployment and a demo on Demo Day."
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/likelion/holiday-hackathon.webp",
                   "width": 1800,
                   "height": 1200,
                   "alt": "Group photo of participants and organizers in front of the Holiday Hackathon demo day banner",
                   "caption": "Holiday Hackathon demo day (Feb 21, 2025)"
+                },
+                {
+                  "src": "./assets/projects/likelion/holiday-posters.webp",
+                  "width": 1160,
+                  "height": 774,
+                  "alt": "Holiday Hackathon posters in three colours on a window, with a standing banner beside them",
+                  "caption": "Holiday Hackathon posters and banner"
                 }
               ]
             },

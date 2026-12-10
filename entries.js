@@ -68,6 +68,7 @@ const entries = [
   },
   {
     "id": "sk-hynix-phase-1",
+    "hideLinked": true,
     "group": "2025",
     "order": 1,
     "category": "project",

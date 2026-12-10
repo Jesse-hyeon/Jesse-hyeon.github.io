@@ -107,6 +107,7 @@ const entries = [
   },
   {
     "id": "likelion-leadership",
+    "hiddenFacts": ["methods", "domain"],
     "group": "2025",
     "order": 5,
     "category": "activity",

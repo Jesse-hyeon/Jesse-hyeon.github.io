@@ -1447,16 +1447,19 @@ const english = {
           "heading": "Curriculum",
           "blocks": [
             {
-              "p": "We ran the year in three stages: individual skills, collaboration and real-world practice. Winter break built individual skills through track sessions, a field meeting, an MT and the Holiday Hackathon; the semester built collaboration through track sessions, a field meeting and an ideathon; and in summer break we joined the nationwide hackathon."
+              "p": "We ran the year in three stages: individual skills, collaboration and real-world practice. Winter break built individual skills through track sessions, a field meeting and the Holiday Hackathon; the semester built collaboration through track sessions, a field meeting and an ideathon; and in summer break we joined the nationwide hackathon."
             }
           ]
         },
         {
           "title": "Field meeting",
-          "heading": "Field meeting: three weeks of dot, line, shape",
+          "heading": "Field meeting: Dot Session",
           "blocks": [
             {
-              "p": "Before teams of planners, designers and developers built together in the hackathon, I designed a field meeting that combined **soft-skill sessions, project retrospectives and shared insights**. It ran three weeks as **dot, line and shape**, moving from understanding each role to collaboration to results."
+              "p": "When planners, designers and developers first work together as one team, the biggest obstacle is the communication cost that comes from differences in perspective and language between roles. To reduce it, I designed a three-week field meeting that combined soft-skill sessions, project retrospectives and shared insights."
+            },
+            {
+              "p": "The curriculum has three stages, Dot, Line and Shape, named to show how collaboration expands: a Dot Session to first understand each role, a Line Session where adjoining roles align their working language, and a Shape Session where one complete team builds a real product."
             },
             {
               "figures": [

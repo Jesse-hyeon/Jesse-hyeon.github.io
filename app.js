@@ -232,6 +232,32 @@ function chartCard(chart) {
   figure.append(table);
   return figure;
 }
+function dataTable(data) {
+  const card = element("div", "chart-card");
+  const table = element("table", "data-table");
+  table.append(element("caption", "visually-hidden", data.label));
+  const head = element("thead");
+  const headRow = element("tr");
+  for (const column of data.columns) {
+    const th = element("th", "", column);
+    th.setAttribute("scope", "col");
+    headRow.append(th);
+  }
+  head.append(headRow);
+  const body = element("tbody");
+  data.rows.forEach((values, index) => {
+    const tr = element("tr", index === data.emphasis ? "is-emphasis" : "");
+    values.forEach((value, column) => {
+      const cell = element(column ? "td" : "th", "", value);
+      if (!column) cell.setAttribute("scope", "row");
+      tr.append(cell);
+    });
+    body.append(tr);
+  });
+  table.append(head, body);
+  card.append(table);
+  return card;
+}
 let figureCount = 0;
 function articleFigure(item, className = "article-figure") {
   const figure = element("figure", className);
@@ -279,7 +305,7 @@ function sectionNumber(number) {
   return String(number).padStart(2, "0") + ". ";
 }
 function articleSection(block, number, numbered) {
-  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.figures?.length || item.gallery?.length || item.quote?.trim());
+  const blocks = sectionBlocks(block).filter(item => item.p?.trim() || item.list?.length || item.chart || item.table || item.figures?.length || item.gallery?.length || item.quote?.trim());
   if (!blocks.length) return null;
   const node = element("section", "article-section");
   node.id = "section-" + number;
@@ -291,6 +317,7 @@ function articleSection(block, number, numbered) {
       for (const value of item.list) list.append(richText(element("li"), value));
       node.append(list);
     } else if (item.chart) node.append(chartCard(item.chart));
+    else if (item.table) node.append(dataTable(item.table));
     else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
     else if (item.gallery) {
       // A shared caption makes the whole row one numbered figure.

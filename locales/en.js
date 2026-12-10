@@ -997,18 +997,71 @@ const english = {
           ]
         },
         {
-          "title": "Method",
-          "heading": "Method: filtering for usable variables with causal and correlation coefficients",
+          "title": "Method design",
+          "heading": "Method design",
           "blocks": [
             {
+              "p": "To filter out spurious signals among some 100 supply, demand and macro indicators, I set selection rules that combine causal discovery with correlation analysis."
+            },
+            {
               "list": [
-                "Used **PCMCI** (conditional independence tests with ParCorr) to estimate which variables lead DRAM ASP, with their **lag and causal coefficient**.",
-                "Ran correlation analysis alongside and kept only variables whose causal and regression coefficients **had the same sign**.",
-                "When several lags shared the sign, kept **the lag with the largest causal coefficient**."
+                "Applied PCMCI, based on conditional independence tests, to estimate which variables lead DRAM ASP, with their lags and causal coefficients.",
+                "Ran regression-based correlation analysis alongside it and kept only variables whose causal and regression coefficients shared a sign.",
+                "When several lags shared that sign, chose the lag with the largest causal coefficient."
               ]
             },
             {
-              "p": "With these rules I ran three analyses: **point-in-time** (for a given forecast quarter), **turning point** (where prices broke), and **regime** (comparing past surges and drops)."
+              "p": "To put the selected variables to use by purpose, I designed a four-quadrant matrix split at a correlation of 0.5 and a causal coefficient of 0.3. For correlation, which shows how strongly things move together, 0.5 or above was treated as reliable. For the causal coefficient, which measures the net effect with conditional independence and lags controlled, 0.3 or above was judged meaningful causality, following earlier research."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/quadrant-matrix.webp",
+                  "width": 1600,
+                  "height": 901,
+                  "alt": "Four quadrants split at a correlation of 0.5 and a causal coefficient of 0.3. Quadrants 1 and 2, high in causation, are monitoring features; quadrants 1 and 4, high in correlation, are modeling features.",
+                  "caption": "Four-quadrant matrix by correlation and causal coefficient"
+                }
+              ]
+            },
+            {
+              "table": {
+                "label": "Forecast performance by variable selection approach",
+                "columns": [
+                  "Approach",
+                  "Mean error",
+                  "Surge error",
+                  "Plunge error",
+                  "Direction accuracy"
+                ],
+                "rows": [
+                  [
+                    "Existing model",
+                    "15.63%",
+                    "12.41%",
+                    "32.17%",
+                    "53%"
+                  ],
+                  [
+                    "Correlation and causal combined",
+                    "14.24%",
+                    "14.73%",
+                    "18.28%",
+                    "66%"
+                  ],
+                  [
+                    "Causal variables",
+                    "12.52%",
+                    "8.40%",
+                    "16.09%",
+                    "74%"
+                  ]
+                ],
+                "emphasis": 2
+              }
+            },
+            {
+              "p": "With this matrix, quadrants 1 and 2, high in causality, became monitoring variables and quadrants 1 and 4, high in correlation, became forecasting model variables, giving practitioners both risk detection and better forecast accuracy."
             }
           ]
         },

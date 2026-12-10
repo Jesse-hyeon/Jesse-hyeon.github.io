@@ -234,7 +234,7 @@ function chartCard(chart) {
 }
 let figureCount = 0;
 // Figures open in place; modified clicks still follow the link to the image file.
-function openLightbox(source) {
+function openLightbox(source, byPointer) {
   const box = element("dialog", "lightbox");
   box.setAttribute("aria-label", source.alt);
   const close = element("button", "lightbox-close");
@@ -245,7 +245,11 @@ function openLightbox(source) {
   image.alt = source.alt;
   box.append(close, image);
   box.addEventListener("click", () => box.close());
-  box.addEventListener("close", () => box.remove());
+  box.addEventListener("close", () => {
+    box.remove();
+    // Closing returns focus to the figure; after a mouse or touch open, don't leave a focus ring on it.
+    if (byPointer) document.activeElement?.blur();
+  });
   document.body.append(box);
   box.showModal();
 }
@@ -278,7 +282,7 @@ function articleFigure(item, className = "article-figure") {
   frame.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    openLightbox(image);
+    openLightbox(image, event.detail > 0);
   });
   figure.append(frame);
   figureCount += 1;

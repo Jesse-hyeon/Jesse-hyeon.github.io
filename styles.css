@@ -181,7 +181,7 @@ html { scrollbar-color: var(--line) transparent; }
 
 .article-figure { margin: 36px 0 0; }
 .article-hero { margin-top: 32px; }
-.article-figure-frame { display: block; padding: 10px; border: 1px solid var(--line); border-radius: 6px; background: #f6f6f6; cursor: zoom-in; transition: border-color 180ms ease; }
+.article-figure-frame { display: block; padding: 10px; border: 1px solid var(--line); border-radius: 6px; background: #f6f6f6; cursor: default; transition: border-color 180ms ease; }
 @media (hover: hover) { .article-figure-frame:hover { border-color: #cfcfcf; } }
 .article-figure img { display: block; width: 100%; height: auto; border-radius: 2px; background: var(--paper); }
 .article-figure figcaption { margin-top: 10px; text-align: center; font-size: 0.75rem; line-height: 1.6; color: var(--muted); word-break: keep-all; }
@@ -322,7 +322,7 @@ html { scrollbar-color: var(--line) transparent; }
 p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 
 /* Image viewer: one figure over a dimmed page; a click anywhere or Esc closes it. */
-.lightbox { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; cursor: zoom-out; }
+.lightbox { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; cursor: default; }
 .lightbox[open] { display: grid; place-items: center; }
 .lightbox::backdrop { background: rgba(0, 0, 0, 0.86); }
 .lightbox img { display: block; width: auto; height: auto; max-width: calc(100vw - 32px); max-height: calc(100vh - 128px); max-height: calc(100dvh - 128px); }

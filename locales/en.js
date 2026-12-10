@@ -160,7 +160,7 @@ const english = {
               ]
             },
             {
-              "p": "Recent research in time-series causal discovery is likewise moving toward relaxing strict theoretical assumptions and overcoming these limits to widen its use on real data. Building on that direction, I kept researching to organize the constraints of real-world settings and to turn the results into a form usable for practical decisions."
+              "p": "The field of time-series causal discovery is likewise relaxing theoretical assumptions and overcoming limits to widen its use on real data. In line with this, I organized the constraints and researched ways to turn the results into a form usable for practical decisions."
             },
             {
               "gallery": [

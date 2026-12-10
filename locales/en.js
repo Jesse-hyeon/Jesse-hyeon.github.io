@@ -1348,14 +1348,25 @@ const english = {
       "domain": "EV batteries, Demand forecasting",
       "sections": [
         {
-          "title": "Problem",
-          "heading": "Problem: customers don't take what they ordered",
+          "title": "The task",
+          "heading": "The task",
           "blocks": [
             {
-              "p": "Carmakers announce battery demand months ahead but often take a different amount. Taking more causes **stockouts**, taking less causes **overstock**, and batteries cannot be stored for long, so both are costly."
+              "p": "SK ON receives battery order plans from carmakers several months in advance, but actual shipments differ widely from them. Even against the plan made three months ahead, the gap with actual shipments stayed above 20%. When shipment demand exceeds the plan, stockouts and supply penalties follow; when it falls short, excess inventory becomes a heavy burden because batteries cannot be stored for long."
             },
             {
-              "p": "The goal was to forecast battery shipments per vehicle program (PGM). I handled the groundwork: **data analysis and causal analysis**."
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-on/order-gap.webp",
+                  "width": 1600,
+                  "height": 979,
+                  "alt": "Bar diagram showing that taking more than the plan causes a stockout and taking less causes overstock",
+                  "caption": "Gap between planned orders and actual shipments"
+                }
+              ]
+            },
+            {
+              "p": "The task was therefore to forecast battery shipment demand by PGM, to reduce inventory risk and support stable supply. I led the data structuring and causal discovery at the front of the project, and built on them to explore forecasting baselines for each PGM."
             }
           ]
         },

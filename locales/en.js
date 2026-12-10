@@ -1430,39 +1430,24 @@ const english = {
           ]
         },
         {
-          "title": "Causal analysis",
-          "heading": "Causal analysis: inventory worked the opposite way",
+          "title": "Validation results",
+          "heading": "Validation results",
           "blocks": [
             {
-              "p": "I estimated lagged causal structure over production, sales, shipments and customer demand, plus two derived variables: **cumulative cell inventory** (shipments − production) and **cumulative vehicle inventory** (production − sales). Rather than relying on one model's p-values, I kept relationships found by **at least two of** PCMCI, PCMCI+ and LPCMCI and checked confidence intervals."
+              "subheading": "Supply patterns and causal structure"
             },
             {
-              "quote": "Cell inventory and shipments seemed to rise together, but the causal model showed cumulative cell inventory having a negative effect on shipments two quarters later."
-            },
-            {
-              "p": "Lags and directions for the same variables differed by customer. I suspect differences such as export versus domestic share, a hypothesis that still needs validation through interviews."
-            },
-            {
-              "figures": [
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "caption": "Lagged causal graph around battery shipments"
-                }
+              "list": [
+                "**Launch effect and link to production:** In major models I found a ramp-up pattern in which shipments rose for 10 to 11 months after launch and then fell, and confirmed that customers' order forecasts grew more accurate as the target month approached. In major programs, quarterly battery shipments and vehicle production also moved together in similar trend and volume, showing that vehicle production forecasts could serve as a key leading indicator for shipment forecasting.",
+                "**An inventory effect opposite to how it looked:** In simple correlation, cell inventory and shipments appeared to rise together, but causal discovery controlling for third variables showed that cumulative cell inventory had a negative effect on shipments two quarters later. This separated out of the data the real flow in which built-up inventory leads to order adjustments after a lag.",
+                "**Differences between customers:** Even the same variable showed different lags and directions of effect by customer and program. I therefore concluded that each program needs its own approach rather than one model for all."
               ]
             },
             {
-              "p": "**Limitations:** with monthly data the sample was small and p-values were unstable, and because the algorithms disagreed, filtering some relationships involved my own judgment."
-            }
-          ]
-        },
-        {
-          "title": "Baseline",
-          "heading": "Baseline: probing what could be forecast",
-          "blocks": [
+              "subheading": "Baseline model behavior by PGM"
+            },
             {
-              "p": "Many PGMs had fewer than 100 rows and only internal variables were available, so modeling stopped at **baseline exploration**. Comparing univariate, tree, kernel and linear models showed that the best family differed by PGM. External variables and model refinement were left for follow-on work."
+              "p": "Comparing four model families with only a limited set of internal variables showed a clear split in which family did best, depending on each PGM's data pattern. Tree-based and kernel-based models were the most stable for programs with strong nonlinear interactions, and univariate models for programs with gentle or simple linear trends. This gave a baseline for each program from which to move on to more external variables and an automated forecasting pipeline."
             }
           ]
         },

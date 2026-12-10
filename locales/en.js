@@ -1371,17 +1371,17 @@ const english = {
           ]
         },
         {
-          "title": "Data",
-          "heading": "Data: understanding unfamiliar data first",
+          "title": "Method design",
+          "heading": "Method design",
           "blocks": [
             {
-              "p": "I organized shipments, vehicle production and sales from research firms, and customer demand announced at different points in time by PGM and month, converting cell counts to vehicle units. I also checked whether the data could explain the month-over-month changes reported by the business team."
+              "p": "To deal with data from different sources and the small samples for each PGM, I designed the analysis in three steps."
             },
             {
               "list": [
-                "**Driver map:** mapped factors that could affect battery demand and expanded it through conversations with practitioners.",
-                "**Launch effect:** major models showed a ramp-up for 10–11 months after launch, followed by a decline.",
-                "**Reliability of customer demand:** forecasts closer to the target month were nearer to actual shipments, to a degree that differed by PGM."
+                "**Standardizing data and designing domain features:** Combined shipment records, vehicle production and sales data from market research firms, and customers' order forecasts over time at the PGM and month level, converting cell counts into vehicle units. To capture supply and demand pressure that raw records miss, I designed derived variables: cumulative cell inventory (shipments - production), cumulative vehicle inventory (production - sales), moving averages and inventory adjustment indicators.",
+                "**Causal discovery cross-checked across algorithms:** With monthly data, each PGM had fewer than 100 samples, so a single model's p-values were unstable. To make up for this, I ran three causal discovery algorithms, PCMCI, PCMCI+ and LPCMCI, and applied a conservative rule that kept only relationships found by at least two of them with stable confidence intervals.",
+                "**Baseline comparison across four model families:** Data length and variation patterns differed by program, so one model was unlikely to fit all. I set up the comparison across four families: univariate (ARIMA, Prophet), tree-based (LightGBM, XGBoost, Random Forest), kernel-based (SVM, GPR) and linear regression (Ridge, Lasso, Elastic Net)."
               ]
             }
           ]

@@ -1541,10 +1541,10 @@ const english = {
             },
             {
               "list": [
-                "**Planning and design:** collecting UX references, moodboards and UI references, and settling a design concept",
-                "**Front end and back end:** CORS errors and writing an API specification",
-                "**Design and front end:** what each owes the other and why a design system is needed",
-                "**Planning and back end:** how to write a feature specification"
+                "**Planning - Design:** After aligning on working styles, they looked for ways to improve an existing website, shared references and moodboards, and argued for and agreed on a design concept within a time limit.",
+                "**Front end - Back end:** They learned the causes of and fixes for the CORS errors they often run into, then wrote an API specification for website features together to agree on what data to exchange.",
+                "**Planning - Back end:** The two roles responsible for the project's structure wrote a feature specification around its features and logic, gauging development resources and filling in what had been missed.",
+                "**Design - Front end:** They coordinated when and how to collaborate, and analysed website components to learn precise terms, such as \"carousel\" instead of \"that banner that whooshes past\"."
               ]
             }
           ]

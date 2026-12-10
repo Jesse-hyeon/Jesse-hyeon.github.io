@@ -226,12 +226,6 @@ const korean = {
         },
         {
           "id": "g-star-award"
-        },
-        {
-          "id": "causal-x"
-        },
-        {
-          "id": "causal-discovery"
         }
       ]
     },

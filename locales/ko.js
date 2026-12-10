@@ -1346,11 +1346,6 @@ const korean = {
       "detailRole": "초기 데이터 분석, 인과분석",
       "skills": ["PCMCI+", "LPCMCI"],
       "domain": "전기차 배터리, 수요 예측",
-      "source": {
-        "label": "Client",
-        "title": "SK On",
-        "venue": "Impactive AI 데이터사이언스팀 · 캡스톤 디자인"
-      },
       "sections": [
         {
           "title": "과제",

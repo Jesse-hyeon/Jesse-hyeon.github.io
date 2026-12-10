@@ -1346,11 +1346,6 @@ const english = {
       "detailRole": "Early data analysis, Causal analysis",
       "skills": ["PCMCI+", "LPCMCI"],
       "domain": "EV batteries, Demand forecasting",
-      "source": {
-        "label": "Client",
-        "title": "SK On",
-        "venue": "Impactive AI Data Science team · Capstone design"
-      },
       "sections": [
         {
           "title": "Problem",

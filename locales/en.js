@@ -1402,16 +1402,10 @@ const english = {
             {
               "gallery": [
                 {
-                  "src": "./assets/projects/sk-on/baseline-univariate-ml.webp",
+                  "src": "./assets/projects/sk-on/baseline-families.webp",
                   "width": 2000,
-                  "height": 939,
-                  "alt": "Search process for univariate and ML-based models"
-                },
-                {
-                  "src": "./assets/projects/sk-on/baseline-kernel-linear.webp",
-                  "width": 2000,
-                  "height": 939,
-                  "alt": "Search process for kernel-based and linear regression models"
+                  "height": 1687,
+                  "alt": "Search process for the four model families: univariate, ML-based, kernel-based and linear regression"
                 },
                 {
                   "src": "./assets/projects/sk-on/gbr-svm.webp",

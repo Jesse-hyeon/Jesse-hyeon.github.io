@@ -1402,16 +1402,10 @@ const korean = {
             {
               "gallery": [
                 {
-                  "src": "./assets/projects/sk-on/baseline-univariate-ml.webp",
+                  "src": "./assets/projects/sk-on/baseline-families.webp",
                   "width": 2000,
-                  "height": 939,
-                  "alt": "단변량 모델과 ML 기반 모델의 탐색 과정 도식"
-                },
-                {
-                  "src": "./assets/projects/sk-on/baseline-kernel-linear.webp",
-                  "width": 2000,
-                  "height": 939,
-                  "alt": "커널 기반 모델과 선형 회귀 모델의 탐색 과정 도식"
+                  "height": 1687,
+                  "alt": "단변량, ML 기반, 커널 기반, 선형 회귀 네 가지 모델 계열의 탐색 과정 도식"
                 },
                 {
                   "src": "./assets/projects/sk-on/gbr-svm.webp",

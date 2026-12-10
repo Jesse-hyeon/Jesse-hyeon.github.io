@@ -1546,28 +1546,6 @@ const korean = {
                 "**디자인-프론트:** 서로를 위해 해야 할 일, 디자인 시스템이 필요한 이유",
                 "**기획-백엔드:** 기능명세서 작성법"
               ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/likelion/brand-sprint.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "브랜드 스프린트의 정의를 설명한 슬라이드",
-                  "caption": "브랜드 스프린트란"
-                }
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/likelion/brand-formula.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "우리 브랜드가 무엇을 누구에게 왜, 어떻게 판매하는지 채우는 브랜드 문장 슬라이드",
-                  "caption": "브랜드 스프린트: 브랜드 문장 채우기"
-                }
-              ]
             }
           ]
         },

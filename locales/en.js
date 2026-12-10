@@ -1546,28 +1546,6 @@ const english = {
                 "**Design and front end:** what each owes the other and why a design system is needed",
                 "**Planning and back end:** how to write a feature specification"
               ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/likelion/brand-sprint.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "Slide defining a brand sprint",
-                  "caption": "What is a brand sprint"
-                }
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/likelion/brand-formula.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "Brand sentence slide to fill in what, for whom, why and how a brand sells",
-                  "caption": "Brand sprint: filling in the brand sentence"
-                }
-              ]
             }
           ]
         },

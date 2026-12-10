@@ -1025,6 +1025,21 @@ const english = {
               ]
             },
             {
+              "p": "With this matrix, quadrants 1 and 2, high in causality, became monitoring variables and quadrants 1 and 4, high in correlation, became forecasting model variables, giving practitioners both risk detection and better forecast accuracy."
+            }
+          ]
+        },
+        {
+          "title": "Validation results",
+          "heading": "Validation results",
+          "blocks": [
+            {
+              "subheading": "Quantitative validation: lower forecast error, better direction accuracy"
+            },
+            {
+              "p": "I fed the selected variable sets into a 1D CNN forecasting model and compared performance with the existing model through 100 independent runs over a five-quarter test window."
+            },
+            {
               "table": {
                 "label": "Forecast performance by variable selection approach",
                 "columns": [
@@ -1061,16 +1076,18 @@ const english = {
               }
             },
             {
-              "p": "With this matrix, quadrants 1 and 2, high in causality, became monitoring variables and quadrants 1 and 4, high in correlation, became forecasting model variables, giving practitioners both risk detection and better forecast accuracy."
-            }
-          ]
-        },
-        {
-          "title": "Point in time",
-          "heading": "Point in time: leading variables for the 2022 Q4 forecast",
-          "blocks": [
+              "p": "The variables selected with causal discovery cut the mean error from 15.63% to 12.52%, and nearly halved the error in plunge periods, the existing model's biggest weakness, from 32.17% to 16.09%. Direction accuracy also rose 21 points, from 53% to 74%, confirming the value of structural causal variables when the market turns sharply."
+            },
             {
-              "p": "Using 2017 Q4–2022 Q3 data, I identified the variables that mattered ahead of 2022 Q4. **Oversupply signals** such as total inventory (−0.86) and quarterly industry inventory value (−0.86) appeared together with **weakening demand** such as DRAM revenue, pointing to a sharp drop."
+              "subheading": "Qualitative validation: causal reading by point in time, turning point and period"
+            },
+            {
+              "p": "To check that the better forecasts matched actual market logic, I examined the causal variables from three angles."
+            },
+            {
+              "list": [
+                "**Point-in-time analysis (forecasting 2022 Q4):** In data from 2017 Q4 to 2022 Q3, oversupply signals such as total inventory (-0.86) and industry inventory value (-0.86) appeared together with a weakening DRAM revenue signal (+0.61), foreshadowing the plunge."
+              ]
             },
             {
               "figures": [

@@ -93,14 +93,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "T-LAB is a tech-startup society that connects AI research with real company projects. Working with Impactive AI, it runs 12 or more projects every semester, mainly in time-series forecasting and AI service planning."
-            },
-            {
-              "list": [
-                "**Real company projects:** Members take on tasks based on real industry data, such as demand forecasting, AI new-product planning and project consulting for large and mid-sized companies.",
-                "**Research and intellectual property:** Undergraduates carry research through to papers in domestic and international journals, conference presentations and patent filings.",
-                "**Intensive study and training:** An ML study on time-series forecasting fundamentals, a vacation boot camp in hands-on data modeling, and Trendbird sessions on global tech trends."
-              ]
+              "p": "T-LAB is a tech-startup society that connects AI research with real company projects. Working with Impactive AI, it runs 10+ projects every semester, mainly in time-series forecasting and AI service planning."
             },
             {
               "gallery": [

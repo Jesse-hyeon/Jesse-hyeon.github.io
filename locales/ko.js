@@ -1464,10 +1464,10 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/likelion/session.webp",
-                  "width": 1290,
-                  "height": 708,
-                  "alt": "책상마다 모여 포스트잇을 붙이며 토의하는 필드미팅 현장",
+                  "src": "./assets/projects/likelion/field-meeting.webp",
+                  "width": 1600,
+                  "height": 1020,
+                  "alt": "책상에 둘러앉은 필드미팅 참가자들이 카메라를 보며 박수 치는 모습",
                   "caption": "필드미팅 세션 현장"
                 }
               ]

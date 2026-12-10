@@ -1464,10 +1464,10 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/likelion/session.webp",
-                  "width": 1290,
-                  "height": 708,
-                  "alt": "Participants discussing around desks covered in sticky notes at the field meeting",
+                  "src": "./assets/projects/likelion/field-meeting.webp",
+                  "width": 1600,
+                  "height": 1020,
+                  "alt": "Field meeting participants seated around desks, clapping and looking up at the camera",
                   "caption": "The field meeting in session"
                 }
               ]

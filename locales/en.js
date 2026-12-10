@@ -828,7 +828,7 @@ const english = {
           "heading": "About the service",
           "blocks": [
             {
-              "p": "Deepflow Materials is an Impactive AI service that forecasts steel, non-ferrous metal, energy, chemical and agricultural prices 6 to 12 months ahead to support buyers' decisions. A forecast alone struggles to answer “why is it going up?”, so I saw the need for a causal analysis part that automatically finds what moved the price and shows it intuitively."
+              "p": "Deepflow Materials is an Impactive AI service that forecasts steel, non-ferrous metal, energy, chemical and agricultural prices 6 to 12 months ahead to support buyers' decisions. But a forecast alone struggles to answer “why is it going up?”, so I decided the service needed a causal analysis part that automatically finds what moved the price and shows it intuitively."
             }
           ]
         },

@@ -855,12 +855,6 @@ const korean = {
           ]
         }
       ],
-      "links": [
-        {
-          "label": "서비스 페이지 보기",
-          "url": "https://www.impactive-ai.com/deepflow-materials"
-        }
-      ],
       "related": [
         {
           "id": "sk-hynix-phase-2"

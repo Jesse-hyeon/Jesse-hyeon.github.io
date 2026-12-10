@@ -855,12 +855,6 @@ const english = {
           ]
         }
       ],
-      "links": [
-        {
-          "label": "View product page",
-          "url": "https://www.impactive-ai.com/deepflow-materials"
-        }
-      ],
       "related": [
         {
           "id": "sk-hynix-phase-2"

@@ -1185,6 +1185,15 @@ const english = {
               ]
             }
           ]
+        },
+        {
+          "title": "Outcome and follow-on",
+          "heading": "Outcome and follow-on",
+          "blocks": [
+            {
+              "p": "Along with the better forecasts, the approach of explaining structurally what leads sharp price changes won over the practitioners, and the work continued into a second PoC. The potential of causal-discovery-based variable selection shown in the first PoC became the starting point for the second, which quantified what drives price rises and falls at each point in time."
+            }
+          ]
         }
       ]
     },

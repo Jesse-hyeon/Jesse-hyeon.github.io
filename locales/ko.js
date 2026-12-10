@@ -851,6 +851,49 @@ const korean = {
                 "**가격 추이와 시간축 정렬:** 상단 가격 추이와 하단 Impact Score를 같은 시간축에 배치해, 어느 시점에 어떤 요인이 작용했는지 한눈에 읽히도록 설계했습니다.",
                 "**조회 기간 전환:** 6개월, 1년, 2년 단위로 기간을 전환하며 단기 변동과 중장기 흐름을 함께 살필 수 있게 구성했습니다."
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/impactive-ai/final-ui.webp",
+                  "width": 1600,
+                  "height": 1198,
+                  "alt": "월별 가격 추이와 요인 구성 차트 아래에 요인군별 Impact Score를 위아래로 쌓은 인과분석 차트 화면",
+                  "caption": "최종 선정한 인과분석 차트 UI"
+                }
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/impactive-ai/draft-magnitude.webp",
+                  "width": 1600,
+                  "height": 808,
+                  "alt": "요인군별 기여 크기를 누적 막대로 쌓고 아래에 월간 가격 변동률을 둔 차트",
+                  "caption": "검토안: 기여 크기 누적"
+                },
+                {
+                  "src": "./assets/projects/impactive-ai/draft-share.webp",
+                  "width": 1600,
+                  "height": 772,
+                  "alt": "월별 요인군 구성비를 100% 누적 막대로 보여주고 아래에 월간 가격 변동률을 둔 차트",
+                  "caption": "검토안: 요인군 구성비"
+                },
+                {
+                  "src": "./assets/projects/impactive-ai/draft-compare.webp",
+                  "width": 1342,
+                  "height": 458,
+                  "alt": "두 시점의 요인군별 상승 견인과 하락 견인 차이를 좌우 막대로 비교한 차트",
+                  "caption": "검토안: 두 시점 비교"
+                },
+                {
+                  "src": "./assets/projects/impactive-ai/draft-variables.webp",
+                  "width": 1418,
+                  "height": 604,
+                  "alt": "개별 변수의 기여를 막대로, 실제 가격 변동률을 선으로 겹쳐 그린 차트",
+                  "caption": "검토안: 변수별 기여"
+                }
+              ]
             }
           ]
         }

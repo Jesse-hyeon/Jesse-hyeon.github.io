@@ -851,6 +851,49 @@ const english = {
                 "**Aligned with the price trend:** The price trend on top and the Impact Score below share one time axis, so it reads at a glance which factor acted when.",
                 "**Switching the period:** Users can switch between 6 months, 1 year and 2 years to look at short-term swings and longer trends together."
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/impactive-ai/final-ui.webp",
+                  "width": 1600,
+                  "height": 1198,
+                  "alt": "Causal analysis chart screen with monthly price and factor mix on top and Impact Scores by factor group stacked above and below zero",
+                  "caption": "The causal analysis chart UI we chose"
+                }
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/impactive-ai/draft-magnitude.webp",
+                  "width": 1600,
+                  "height": 808,
+                  "alt": "Stacked bars of contribution size by factor group above the monthly price change",
+                  "caption": "Draft: stacked contribution size"
+                },
+                {
+                  "src": "./assets/projects/impactive-ai/draft-share.webp",
+                  "width": 1600,
+                  "height": 772,
+                  "alt": "100% stacked bars of each month's factor group shares above the monthly price change",
+                  "caption": "Draft: factor group shares"
+                },
+                {
+                  "src": "./assets/projects/impactive-ai/draft-compare.webp",
+                  "width": 1342,
+                  "height": 458,
+                  "alt": "Diverging bars comparing upward and downward drivers by factor group between two points in time",
+                  "caption": "Draft: comparing two points in time"
+                },
+                {
+                  "src": "./assets/projects/impactive-ai/draft-variables.webp",
+                  "width": 1418,
+                  "height": 604,
+                  "alt": "Bars of each variable's contribution overlaid with a line of the actual price change",
+                  "caption": "Draft: contribution by variable"
+                }
+              ]
             }
           ]
         }

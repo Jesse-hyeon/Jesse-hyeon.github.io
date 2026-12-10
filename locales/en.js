@@ -1194,9 +1194,9 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
-                  "width": 1764,
-                  "height": 410,
+                  "src": "./assets/projects/sk-siltron/framework.webp",
+                  "width": 2000,
+                  "height": 460,
                   "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
                   "caption": "The same causal feature selection framework as the SK hynix PoC, applied to wafer demand."
                 }

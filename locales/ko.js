@@ -1194,9 +1194,9 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
-                  "width": 1764,
-                  "height": 410,
+                  "src": "./assets/projects/sk-siltron/framework.webp",
+                  "width": 2000,
+                  "height": 460,
                   "alt": "목표에서 출발해 인과분석과 상관분석으로 변수를 걸러 모델링하고, xAI 분석과 도메인 피드백으로 최적 변수 집합을 확정하는 3단계 흐름도",
                   "caption": "SK 하이닉스 PoC와 같은 인과분석 기반 변수 선정 프레임워크를 웨이퍼 수요에 적용했습니다."
                 }

@@ -1099,13 +1099,12 @@ const english = {
                   "caption": "Leading variables by lag; red is a positive and blue a negative causal link."
                 }
               ]
-            }
-          ]
-        },
-        {
-          "title": "Turning point",
-          "heading": "Turning point: the signals before the 2022 Q3 drop",
-          "blocks": [
+            },
+            {
+              "list": [
+                "**Turning point analysis (just before the 2022 Q3 plunge):** Taking 2022 Q3, when the price turned, as the reference, demand-side DRAM market revenue (+0.79) and PC bit demand (+0.64) had turned down a quarter earlier, while supply-side worldwide DRAM supply (-0.74) and MCU inventory days (-0.61) had been rising from three quarters before, giving leading signals."
+              ]
+            },
             {
               "figures": [
                 {
@@ -1116,9 +1115,6 @@ const english = {
                   "caption": "DRAM ASP and the 2022–2023 downturn."
                 }
               ]
-            },
-            {
-              "p": "Anchoring on the 2022 Q3 break, I traced which causes moved first and read them as demand or supply. DRAM market revenue, for instance, peaked in 2022 Q1 and turned down a quarter before prices did."
             },
             {
               "chart": {
@@ -1178,15 +1174,11 @@ const english = {
                   "caption": "Lagged causal graph at 2022 Q3 (PCMCI, ParCorr)."
                 }
               ]
-            }
-          ]
-        },
-        {
-          "title": "Regimes",
-          "heading": "Regimes: what drives surges and drops",
-          "blocks": [
+            },
             {
-              "p": "I counted how often each variable appeared in past surges (2016 Q4–2017 Q2, 2023 Q4–2024 Q2) and drops (2019 Q1–Q3, 2022 Q3–2023 Q1). A variable counted as a surge or drop driver only if it was **selected in at least 40% of that regime's analysis points** and appeared **at least 20 points more often than in the other regimes**."
+              "list": [
+                "**Period analysis (past surges and plunges):** I kept only variables selected at 40% or more of the analysis points in a period and appearing at least 20 points more often than in other periods, to find recurring patterns. In surges, falling IDM inventory (-0.73) and rising end-user spending (+0.72) showed up a quarter ahead; in plunges, supply expansion indicators such as production-based supply (-0.75) and total shipments appeared repeatedly two to three quarters ahead."
+              ]
             },
             {
               "figures": [
@@ -1198,9 +1190,6 @@ const english = {
                   "caption": "Surge drivers and their average causal coefficients; falling inventory and rising end-user spending lead by a quarter."
                 }
               ]
-            },
-            {
-              "p": "In drops, **supply expansion** variables such as production-based supply (0.75) and total DRAM shipments kept appearing two to three quarters ahead."
             }
           ]
         }

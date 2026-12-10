@@ -306,7 +306,7 @@ html { scrollbar-color: var(--line) transparent; }
 
 
 .chart-group th { text-transform: none; letter-spacing: 0.02em; }
-.article-figure + .article-copy, .article-figure + .chart-card, .article-gallery + .article-copy, .article-gallery + .chart-card, .article-gallery + .article-list { margin-top: 32px; }
+.article-figure + .article-copy, .article-figure + .chart-card, .article-gallery + .article-copy, .article-gallery + .chart-card, .article-gallery + .article-list, .article-figure + .article-list { margin-top: 32px; }
 .detail-header + .article-section { margin-top: 36px; padding-top: 0; border-top: 0; }
 .article-copy { white-space: pre-line; }
 /* One PDF link at a time: the contents rail on wide screens, the end-of-article button when the rail is hidden. */

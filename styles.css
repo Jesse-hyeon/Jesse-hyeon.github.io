@@ -171,6 +171,8 @@ html { scrollbar-color: var(--line) transparent; }
 .article-subtitle { display: block; }
 .detail-header { scroll-margin-top: 96px; }
 .detail-facts { display: grid; grid-template-columns: 0.9fr 1.3fr 1.4fr 1.1fr; gap: 16px 20px; margin: 28px 0 0; padding: 16px 0; border-top: 1px solid #eaeaea; border-bottom: 1px solid #eaeaea; }
+/* Two facts sit as a compact pair; the four-column widths would crowd them together. */
+.detail-facts:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, max-content); column-gap: clamp(48px, 9vw, 96px); }
 .detail-fact { display: grid; align-content: start; gap: 6px; min-width: 0; }
 .detail-fact:first-child { min-width: max-content; }
 .detail-facts dd { margin: 0; color: var(--ink); font-size: 0.875rem; line-height: 1.5; word-break: keep-all; }

@@ -1453,7 +1453,7 @@ const english = {
         },
         {
           "title": "Field meeting",
-          "heading": "Field meeting: Dot Session",
+          "heading": "Planning the field meeting",
           "blocks": [
             {
               "p": "When planners, designers and developers first work together as one team, the biggest obstacle is the communication cost that comes from differences in perspective and language between roles. To reduce it, I designed a three-week field meeting that combined soft-skill sessions, project retrospectives and shared insights."

@@ -1621,6 +1621,35 @@ const english = {
                 "**Clearing the collaboration bottleneck with fast AI-based validation:** On a short schedule, running planning, design and development one after another made fixes far too costly whenever the results did not line up. To reduce this, we built an AI prototype first to validate quickly, and switched to working in each other's areas from planning through design, which raised the quality of the result.",
                 "**Two teams from our chapter in the final round:** Two teams from a single school reached the final. The other finalist team's PM was a new member who had joined that year, so I felt proud and rewarded to see that the year of track work and collaboration, starting with the winter field meetings, held up in practice."
               ]
+            },
+            {
+              "caption": "At the Central Hackathon",
+              "gallery": [
+                {
+                  "src": "./assets/projects/likelion/central-award.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "Group photo in front of the stage holding the Top Excellence Award sign"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-stage.webp",
+                  "width": 1600,
+                  "height": 1202,
+                  "alt": "A participant in the event T-shirt seen from behind, facing the venue banners"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-venue.webp",
+                  "width": 1068,
+                  "height": 801,
+                  "alt": "The Central Hackathon venue filled with participants at work"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-speaking.webp",
+                  "width": 1600,
+                  "height": 1202,
+                  "alt": "Speaking at the venue with a microphone and a tablet"
+                }
+              ]
             }
           ]
         }

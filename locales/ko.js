@@ -1621,6 +1621,35 @@ const korean = {
                 "**AI 기반 빠른 검증으로 협업 병목 해결:** 짧은 일정 속에서 기획, 디자인, 개발을 순차적으로 나누어 진행하면 결과물이 어긋났을 때 수정 비용이 지나치게 커지는 문제가 있었습니다. 이를 줄이기 위해 AI로 프로토타입을 먼저 만들어 빠르게 검증하고, 기획부터 디자인까지 서로의 영역에 관여하는 방식으로 전환해 완성도를 끌어올렸습니다.",
                 "**지부 2개 팀 최종 결선 진출:** 한 학교에서 두 팀이 최종 결선에 오르는 성과를 거뒀습니다. 특히 다른 결선 팀의 PM이 그해 새로 합류한 아기사자였기에, 겨울방학 필드미팅부터 이어온 1년간의 트랙과 협업 과정이 실전에서 통했다는 자부심과 보람을 느꼈습니다."
               ]
+            },
+            {
+              "caption": "중앙해커톤 현장",
+              "gallery": [
+                {
+                  "src": "./assets/projects/likelion/central-award.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "최우수상 팻말을 들고 무대 앞에서 찍은 단체 사진"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-stage.webp",
+                  "width": 1600,
+                  "height": 1202,
+                  "alt": "행사 티셔츠를 입고 현장 현수막 앞에 선 뒷모습"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-venue.webp",
+                  "width": 1068,
+                  "height": 801,
+                  "alt": "참가자들이 가득 모여 작업 중인 중앙해커톤 행사장"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-speaking.webp",
+                  "width": 1600,
+                  "height": 1202,
+                  "alt": "마이크와 태블릿을 들고 현장에서 발언하는 모습"
+                }
+              ]
             }
           ]
         }

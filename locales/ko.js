@@ -609,14 +609,14 @@ const korean = {
                   "width": 1616,
                   "height": 1074,
                   "alt": "val 단독 점수와 구리 가격 변동률을 겹쳐 그린 2019년부터 2025년까지의 시계열. 두 선의 흐름이 자주 어긋난다.",
-                  "caption": "기존 val 단독 점수"
+                  "caption": "val 단독 점수"
                 },
                 {
                   "src": "./assets/papers/kads2026/score-dynamic.webp",
                   "width": 1616,
                   "height": 1074,
                   "alt": "동적 요인 기여 점수와 구리 가격 변동률을 겹쳐 그린 2019년부터 2025년까지의 시계열. 두 선이 대부분의 구간에서 함께 움직이고, 아래에 요인군별 기여가 누적 영역으로 표시된다.",
-                  "caption": "제안한 동적 요인 기여 점수"
+                  "caption": "동적 요인 기여 점수"
                 }
               ]
             },
@@ -627,7 +627,6 @@ const korean = {
               "chart": {
                 "type": "bars",
                 "title": "요인군별 등장 빈도",
-                "tag": "Appearance rate",
                 "rowLabel": "요인군",
                 "valueLabel": "등장 빈도",
                 "detailLabel": "방향 일치율",

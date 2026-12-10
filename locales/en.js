@@ -609,14 +609,14 @@ const english = {
                   "width": 1616,
                   "height": 1074,
                   "alt": "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.",
-                  "caption": "Existing val-only score"
+                  "caption": "val-only score"
                 },
                 {
                   "src": "./assets/papers/kads2026/score-dynamic.webp",
                   "width": 1616,
                   "height": 1074,
                   "alt": "Time series from 2019 to 2025 overlaying the dynamic driver contribution score and copper price change; the lines move together in most periods, with stacked group contributions below.",
-                  "caption": "Proposed dynamic driver contribution score"
+                  "caption": "Dynamic driver contribution score"
                 }
               ]
             },
@@ -627,7 +627,6 @@ const english = {
               "chart": {
                 "type": "bars",
                 "title": "How often each driver group appeared",
-                "tag": "Appearance rate",
                 "rowLabel": "Driver group",
                 "valueLabel": "Appearance",
                 "detailLabel": "Directional agreement",

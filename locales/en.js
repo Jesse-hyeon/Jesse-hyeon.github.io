@@ -1164,64 +1164,52 @@ const english = {
       "detailRole": "Causal analysis, Feature selection",
       "skills": ["PCMCI+", "LightGBM"],
       "domain": "Silicon wafers, Demand forecasting",
-      "hero": {
-        "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
-        "width": 1764,
-        "height": 410,
-        "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
-        "caption": "The same causal feature selection framework as the SK hynix PoC, applied to wafer demand."
-      },
       "sections": [
         {
-          "title": "Brief",
-          "heading": "Brief: 1,565 variables, 123 samples",
+          "title": "The task",
+          "heading": "The task",
           "blocks": [
             {
-              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find which of **1,565 variables** (semiconductor shipments and revenue, economic indicators, customer wafer input, company financials) move ahead of demand. This was a study-style PoC: I **explained the causal method** refined in the SK hynix PoC **and demonstrated it on their data**, and the client looked into applying it to its own data."
-            },
-            {
-              "p": "Missing-data analysis showed the variable pool only became usable from 2015, leaving **123 monthly samples** to work with."
+              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find leading factors that move before demand does among 1,565 variables, including semiconductor shipments and sales, economic and industry indicators, customer wafer input and company financials. The aim was not just forecast accuracy but a set of variables that could detect signs of a sharp change in demand in advance and explain them. It was a study-style PoC that explained to the client the causal discovery method refined in the SK hynix PoC and validated it on real data, and the client considered applying it to their own data. Analyzing missing values across the 1,565 monthly, quarterly and annual variables showed that the pool across four categories became large enough from 2015. I therefore designed the analysis around the 1,256 variables available from 2015 and 123 monthly samples."
             }
           ]
         },
         {
-          "title": "Algorithm",
-          "heading": "Choosing the algorithm: few samples, many variables, nonlinearity",
+          "title": "Method design",
+          "heading": "Method design",
           "blocks": [
             {
-              "p": "I compared causal discovery algorithms against three constraints."
+              "p": "I compared causal discovery algorithms against the constraints: only 123 months of samples, more than 1,200 variables, and nonlinear relationships. Granger causality does not strictly control for conditional independence, so it produces many spurious links and is weak against autocorrelation, while VARLiNGAM and DYNOTEARS are limited in detecting nonlinearity. We therefore chose PCMCI and PCMCI+, which narrow candidates in the PC step and test them in the MCI step, making them robust with high dimensions and small samples."
+            },
+            {
+              "p": "Built around the chosen method, three steps reduced the 1,565 variables to a final 38."
             },
             {
               "list": [
-                "**Small-sample identifiability:** can it recover structure from 123 samples?",
-                "**High-dimensional regularization:** is it stable when variables far outnumber samples?",
-                "**Nonlinear detection:** can it pick up nonlinear relationships?"
+                "**Correlation analysis and removing multicollinearity:** Checked relationships with linear Pearson correlation and nonlinear mutual information, then used Elastic Net to clear out overlapping variables, leaving 136 candidates.",
+                "**Estimating leading relationships with causal discovery:** Applied PCMCI and PCMCI+ to estimate causal coefficients with the influence of third variables controlled, along with lead lags.",
+                "**Sign consistency and most-recent-lag rules:** To filter out variables distorted by hidden common factors or reverse causality, kept only those whose causal and correlation coefficients shared a sign. When several lags shared that sign, chose the most recent one, to keep intermediate variables from diluting the signal and to speed up practical response."
               ]
             },
             {
-              "p": "Granger causality does not handle conditional independence rigorously, so it produces spurious links and struggles with autocorrelation; VARLiNGAM and DYNOTEARS cannot detect nonlinear links. **PCMCI and PCMCI+**, which prune candidates in a PC step and verify them in an MCI step, held up best on all three, so I used them."
-            }
-          ]
-        },
-        {
-          "title": "Feature selection",
-          "heading": "Feature selection: screen with correlation, confirm with causality",
-          "blocks": [
-            {
-              "list": [
-                "**Correlation screen:** checked linear (Pearson) and nonlinear (mutual information) relationships and used Elastic Net to drop overlapping variables, leaving **136**.",
-                "**Causal analysis:** estimated each variable's causal coefficient and lead time with PCMCI and PCMCI+.",
-                "**Selection rule:** kept variables whose causal and correlation coefficients share a sign, taking the most recent lag when several qualified."
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
+                  "width": 1764,
+                  "height": 410,
+                  "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
+                  "caption": "The same causal feature selection framework as the SK hynix PoC, applied to wafer demand."
+                }
               ]
             }
           ]
         },
         {
-          "title": "Results",
-          "heading": "Results: error down from 7.1% to 3.8% with PCMCI+ features",
+          "title": "Validation results",
+          "heading": "Validation results",
           "blocks": [
             {
-              "p": "I fed different feature sets into the same LightGBM model and compared errors over ten rolling test windows from 2024.03 to 2025.02, each forecasting one to three months ahead."
+              "p": "To test the effect of the variable sets fairly, I fed the same LightGBM model different input variables only, and compared errors over 10 windows from March 2024 to February 2025, moving one month at a time and forecasting one to three months ahead."
             },
             {
               "chart": {
@@ -1248,7 +1236,7 @@ const english = {
                   {
                     "label": "PCMCI (linear)",
                     "values": [
-                      5.0
+                      5
                     ]
                   },
                   {
@@ -1280,14 +1268,7 @@ const english = {
               }
             },
             {
-              "p": "The 38 variables chosen with **PCMCI+ and a linear test** gave the lowest error, consistent with prior work showing linear tests are more powerful than nonlinear ones when samples are few and dimensions are high."
-            },
-            {
-              "list": [
-                "**24 semiconductor product variables:** shipments and revenue for displays, image sensors, NOR flash and more, by product and region",
-                "**8 customer input variables:** 300mm wafer input by customer",
-                "**5 economic indicators and 1 financial variable:** equipment spending, the US leading index and others"
-              ]
+              "p": "The 38 variables chosen with the PCMCI+ linear test had the lowest error, a MAPE of 3.8%. That is nearly half the 7.1% with all variables, and they were also best on RMSE and MAE. The result agrees with earlier research that, with few samples and many dimensions, linear tests have more stable power than nonlinear ones."
             }
           ]
         }

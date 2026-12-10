@@ -822,18 +822,6 @@ const korean = {
       "detailRole": "솔루션 기획, 파이프라인, 시각화",
       "skills": ["인과탐색", "Impact Score"],
       "domain": "원자재 가격 예측 서비스",
-      "source": {
-        "label": "Product",
-        "title": "Deepflow Materials",
-        "venue": "Impactive AI 원자재 가격 예측 서비스"
-      },
-      "hero": {
-        "src": "./assets/projects/impactive-ai/causal-chart.webp",
-        "width": 938,
-        "height": 1108,
-        "alt": "Deepflow Materials 소개 페이지의 '상세 분석 제공' 섹션. 위쪽 차트는 2024년 월별 가격 추이와 요인 구성을, 아래쪽 차트는 공급·수요·거시·재고·지수·환율·기타 요인의 Impact Score를 양수와 음수로 나눠 쌓은 막대로 보여준다. 6M·1Y·2Y 기간 선택이 있다.",
-        "caption": "Deepflow Materials의 인과분석 차트. 아래 막대가 월별 요인별 Impact Score입니다."
-      },
       "sections": [
         {
           "title": "서비스 소개",

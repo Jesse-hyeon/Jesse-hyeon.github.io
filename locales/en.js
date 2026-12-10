@@ -822,18 +822,6 @@ const english = {
       "detailRole": "Solution planning, Pipeline, Visualization",
       "skills": ["Causal discovery", "Impact Score"],
       "domain": "Commodity price forecasting",
-      "source": {
-        "label": "Product",
-        "title": "Deepflow Materials",
-        "venue": "Impactive AI's commodity price forecasting service"
-      },
-      "hero": {
-        "src": "./assets/projects/impactive-ai/causal-chart.webp",
-        "width": 938,
-        "height": 1108,
-        "alt": "The 'Detailed analysis' section of the Deepflow Materials page. The top chart shows monthly 2024 prices with their factor mix; the bottom chart stacks Impact Scores for supply, demand, macro, inventory, index, FX and other factors above and below zero, with 6M, 1Y and 2Y range options.",
-        "caption": "The causal analysis chart in Deepflow Materials; the lower bars are monthly Impact Scores by factor."
-      },
       "sections": [
         {
           "title": "About the service",

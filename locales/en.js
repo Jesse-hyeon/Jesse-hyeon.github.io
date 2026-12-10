@@ -870,31 +870,28 @@ const english = {
                   "src": "./assets/projects/impactive-ai/draft-magnitude.webp",
                   "width": 1600,
                   "height": 808,
-                  "alt": "Stacked bars of contribution size by factor group above the monthly price change",
-                  "caption": "Draft: stacked contribution size"
+                  "alt": "Stacked bars of contribution size by factor group above the monthly price change"
                 },
                 {
                   "src": "./assets/projects/impactive-ai/draft-share.webp",
                   "width": 1600,
                   "height": 772,
-                  "alt": "100% stacked bars of each month's factor group shares above the monthly price change",
-                  "caption": "Draft: factor group shares"
+                  "alt": "100% stacked bars of each month's factor group shares above the monthly price change"
                 },
                 {
                   "src": "./assets/projects/impactive-ai/draft-compare.webp",
                   "width": 1342,
                   "height": 458,
-                  "alt": "Diverging bars comparing upward and downward drivers by factor group between two points in time",
-                  "caption": "Draft: comparing two points in time"
+                  "alt": "Diverging bars comparing upward and downward drivers by factor group between two points in time"
                 },
                 {
                   "src": "./assets/projects/impactive-ai/draft-variables.webp?v=2",
                   "width": 1265,
                   "height": 450,
-                  "alt": "Bars of each variable's contribution overlaid with a line of the actual price change",
-                  "caption": "Draft: contribution by variable"
+                  "alt": "Bars of each variable's contribution overlaid with a line of the actual price change"
                 }
-              ]
+              ],
+              "caption": "Visualization options we considered"
             }
           ]
         }

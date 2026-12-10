@@ -870,31 +870,28 @@ const korean = {
                   "src": "./assets/projects/impactive-ai/draft-magnitude.webp",
                   "width": 1600,
                   "height": 808,
-                  "alt": "요인군별 기여 크기를 누적 막대로 쌓고 아래에 월간 가격 변동률을 둔 차트",
-                  "caption": "검토안: 기여 크기 누적"
+                  "alt": "요인군별 기여 크기를 누적 막대로 쌓고 아래에 월간 가격 변동률을 둔 차트"
                 },
                 {
                   "src": "./assets/projects/impactive-ai/draft-share.webp",
                   "width": 1600,
                   "height": 772,
-                  "alt": "월별 요인군 구성비를 100% 누적 막대로 보여주고 아래에 월간 가격 변동률을 둔 차트",
-                  "caption": "검토안: 요인군 구성비"
+                  "alt": "월별 요인군 구성비를 100% 누적 막대로 보여주고 아래에 월간 가격 변동률을 둔 차트"
                 },
                 {
                   "src": "./assets/projects/impactive-ai/draft-compare.webp",
                   "width": 1342,
                   "height": 458,
-                  "alt": "두 시점의 요인군별 상승 견인과 하락 견인 차이를 좌우 막대로 비교한 차트",
-                  "caption": "검토안: 두 시점 비교"
+                  "alt": "두 시점의 요인군별 상승 견인과 하락 견인 차이를 좌우 막대로 비교한 차트"
                 },
                 {
                   "src": "./assets/projects/impactive-ai/draft-variables.webp?v=2",
                   "width": 1265,
                   "height": 450,
-                  "alt": "개별 변수의 기여를 막대로, 실제 가격 변동률을 선으로 겹쳐 그린 차트",
-                  "caption": "검토안: 변수별 기여"
+                  "alt": "개별 변수의 기여를 막대로, 실제 가격 변동률을 선으로 겹쳐 그린 차트"
                 }
-              ]
+              ],
+              "caption": "검토했던 시각화 방식"
             }
           ]
         }

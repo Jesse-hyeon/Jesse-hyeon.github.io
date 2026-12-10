@@ -1606,17 +1606,6 @@ const korean = {
                   "caption": "홀리데이 해커톤 포스터와 배너"
                 }
               ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/likelion/hackathon-slides.webp",
-                  "width": 1198,
-                  "height": 679,
-                  "alt": "해커톤 당일 팀별 발표자료와 회고 템플릿을 한 화면에 모아 둔 피그마 보드",
-                  "caption": "당일 발표자료와 회고 템플릿 모음"
-                }
-              ]
             }
           ]
         }

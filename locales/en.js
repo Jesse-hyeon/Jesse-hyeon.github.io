@@ -1606,17 +1606,6 @@ const english = {
                   "caption": "Holiday Hackathon posters and banner"
                 }
               ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/likelion/hackathon-slides.webp",
-                  "width": 1198,
-                  "height": 679,
-                  "alt": "Figma board gathering the teams' demo day slides and the retrospective template",
-                  "caption": "Demo day slides and retrospective template"
-                }
-              ]
             }
           ]
         }

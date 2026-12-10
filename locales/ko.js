@@ -1545,13 +1545,20 @@ const korean = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/likelion/feature-spec.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "기능명세서가 필요한 이유를 설명한 Functional Specification 슬라이드",
                   "caption": "기획 - 백엔드 세션: 기능명세서가 필요한 이유"
+                },
+                {
+                  "src": "./assets/projects/likelion/design-qa.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "디자인한 대로 개발됐는지 확인하는 QA 과정을 설명한 슬라이드",
+                  "caption": "디자인 - 프론트 세션: 디자인 QA란"
                 }
               ]
             }

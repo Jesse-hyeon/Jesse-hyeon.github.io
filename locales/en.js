@@ -1545,13 +1545,20 @@ const english = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/likelion/feature-spec.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "A Functional Specification slide explaining why a feature specification is needed",
                   "caption": "Planning - Back end session: why a feature specification"
+                },
+                {
+                  "src": "./assets/projects/likelion/design-qa.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "A slide explaining QA, the process of checking that the design was built as intended",
+                  "caption": "Design - Front end session: what is design QA"
                 }
               ]
             }

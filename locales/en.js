@@ -135,13 +135,16 @@ const english = {
             },
             {
               "list": [
-                "**Fixed-structure assumption and differing observation frequencies:** In reality, variables are observed at different frequencies and their relationships change over time, so producing a single graph for the whole period made it hard to explain changes between regimes.",
-                "**Latent confounding and no benchmark for evaluation:** Unobserved common factors can create spurious causal links, and because the true structure of real data is unknown, the estimates were difficult to verify.",
-                "**Limited interpretability at specific points in time:** Edge strength and lag information alone made it hard to see intuitively how much each factor contributed to a surge or drop at a given moment."
+                "**Differing observation frequencies:** Because variables were observed at different intervals, aligning their lagged relationships on one time axis and estimating them was constrained.",
+                "**Spurious causality from common factors:** When an unobserved common factor was involved, spurious relationships appeared even between variables with no actual causal link.",
+                "**Structure that changes over time:** Producing one fixed graph for the whole period made it hard to reflect a causal structure that shifts over time.",
+                "**Comparing causal graphs in extreme situations:** The causal structure differs between normal periods and extremes such as surges and drops, but a single graph could not compare the regimes.",
+                "**Evaluating against the truth in real data:** Unlike synthetic data, the actual causal structure of real data is unknown, so the accuracy of the estimates was difficult to verify objectively.",
+                "**Limited interpretability at specific points in time:** Edge strength and lag information alone made it hard to see intuitively how much each factor contributed to a change at a given moment."
               ]
             },
             {
-              "p": "I kept researching to organize these constraints met in real data and to turn the results into a form usable for practical decisions."
+              "p": "Recent research in time-series causal discovery is likewise moving toward relaxing strict theoretical assumptions and overcoming these limits to widen its use on real data. Building on that direction, I kept researching to organize the constraints of real-world settings and to turn the results into a form usable for practical decisions."
             }
           ]
         },

@@ -1400,22 +1400,15 @@ const english = {
               ]
             },
             {
-              "gallery": [
+              "figures": [
                 {
-                  "src": "./assets/projects/sk-on/baseline-families.webp",
+                  "src": "./assets/projects/sk-on/baseline-search.webp",
                   "width": 2000,
-                  "height": 1687,
-                  "alt": "Search process for the four model families: univariate, ML-based, kernel-based and linear regression"
-                },
-                {
-                  "src": "./assets/projects/sk-on/gbr-svm.webp",
-                  "width": 2000,
-                  "height": 855,
-                  "alt": "GBR adds trees in sequence to shrink residuals; SVM learns a regression surface with a kernel function"
+                  "height": 2378,
+                  "alt": "One diagram covering the search process for univariate, ML-based, kernel-based and linear regression models, and how GBR and SVM forecast",
+                  "caption": "Baseline search process by model family"
                 }
-              ],
-              "caption": "Baseline search process by model family",
-              "stack": true
+              ]
             }
           ]
         },

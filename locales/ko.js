@@ -1400,22 +1400,15 @@ const korean = {
               ]
             },
             {
-              "gallery": [
+              "figures": [
                 {
-                  "src": "./assets/projects/sk-on/baseline-families.webp",
+                  "src": "./assets/projects/sk-on/baseline-search.webp",
                   "width": 2000,
-                  "height": 1687,
-                  "alt": "단변량, ML 기반, 커널 기반, 선형 회귀 네 가지 모델 계열의 탐색 과정 도식"
-                },
-                {
-                  "src": "./assets/projects/sk-on/gbr-svm.webp",
-                  "width": 2000,
-                  "height": 855,
-                  "alt": "트리를 순차적으로 더해 잔차를 줄이는 GBR과, 커널 함수로 회귀면을 학습하는 SVM의 비교 도식"
+                  "height": 2378,
+                  "alt": "단변량, ML 기반, 커널 기반, 선형 회귀의 탐색 과정과 GBR, SVM의 예측 방식을 한 장에 정리한 도식",
+                  "caption": "모델 계열별 베이스라인 탐색 과정"
                 }
-              ],
-              "caption": "모델 계열별 베이스라인 탐색 과정",
-              "stack": true
+              ]
             }
           ]
         },

@@ -1562,7 +1562,13 @@ const english = {
           "heading": "Shape Session",
           "blocks": [
             {
-              "p": "We invited **alumni who had already achieved results** to give talks, and then moved on to the Holiday Hackathon."
+              "p": "I designed this stage to carry the sense of collaboration built through Dot and Line into real team projects. Before the hackathon proper, I scheduled alumni talks and an MT to broaden everyone's view of real product making and to build teamwork."
+            },
+            {
+              "list": [
+                "**Talk 1:** A planning mentor from the 11th cohort shared the growth experiences and collaborative attitude not to miss over the year.",
+                "**Talk 2:** The vice president of the 12th cohort, who had been through 16 projects, shared the real process and the trial and error from team building to development and presentation."
+              ]
             }
           ]
         },

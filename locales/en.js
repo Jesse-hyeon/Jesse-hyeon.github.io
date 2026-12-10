@@ -494,7 +494,7 @@ const english = {
       "summary": "",
       "projectTitle": "Causal Discovery Research",
       "projectSummary": "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
-      "detailRole": "First author, End-to-end",
+      "detailRole": "First author",
       "skills": [
         "LPCMCI",
         "Tigramite"

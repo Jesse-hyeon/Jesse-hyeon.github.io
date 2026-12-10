@@ -494,7 +494,7 @@ const korean = {
       "summary": "",
       "projectTitle": "인과발견 연구",
       "projectSummary": "LPCMCI 기반 동적 요인 기여 프레임워크로 구리 가격 변동 요인 해석",
-      "detailRole": "제1저자, 전 과정",
+      "detailRole": "제1저자",
       "skills": [
         "LPCMCI",
         "Tigramite"

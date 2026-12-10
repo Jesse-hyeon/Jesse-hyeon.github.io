@@ -30,6 +30,7 @@ const entries = [
   },
   {
     "id": "causal-discovery",
+    "hiddenFacts": ["methods", "domain"],
     "group": "2026",
     "order": 2,
     "category": "award",

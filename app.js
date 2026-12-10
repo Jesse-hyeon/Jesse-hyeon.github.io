@@ -285,7 +285,7 @@ function articleSection(block, number, numbered) {
   node.id = "section-" + number;
   node.append(element("h2", "", (numbered ? sectionNumber(number) : "") + (block.heading || block.title)));
   for (const item of blocks) {
-    if (item.p) node.append(richText(element("p", "article-copy"), item.p));
+    if (item.p) node.append(richText(element("p", item.justify ? "article-copy article-copy--justify" : "article-copy"), item.p));
     else if (item.list) {
       const list = element("ul", "article-list");
       for (const value of item.list) list.append(richText(element("li"), value));

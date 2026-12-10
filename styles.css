@@ -319,3 +319,5 @@ html { scrollbar-color: var(--line) transparent; }
 @media (min-width: 901px) { #career { margin-top: 0; } #career > h2 { margin-top: -4px; } }
 /* Korean copy wraps between words; only a single over-long string may break inside. */
 p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
+/* Abstract text runs flush to both edges, so Korean may break between characters. */
+.article-copy.article-copy--justify { text-align: justify; word-break: normal; hyphens: auto; }

@@ -233,26 +233,6 @@ function chartCard(chart) {
   return figure;
 }
 let figureCount = 0;
-// Figures open in place; modified clicks still follow the link to the image file.
-function openLightbox(source, byPointer) {
-  const box = element("dialog", "lightbox");
-  box.setAttribute("aria-label", source.alt);
-  const close = element("button", "lightbox-close");
-  close.type = "button";
-  close.setAttribute("aria-label", language === "en" ? "Close" : "닫기");
-  const image = element("img");
-  image.src = source.src;
-  image.alt = source.alt;
-  box.append(close, image);
-  box.addEventListener("click", () => box.close());
-  box.addEventListener("close", () => {
-    box.remove();
-    // Closing returns focus to the figure; after a mouse or touch open, don't leave a focus ring on it.
-    if (byPointer) document.activeElement?.blur();
-  });
-  document.body.append(box);
-  box.showModal();
-}
 function articleFigure(item, className = "article-figure") {
   const figure = element("figure", className);
   if (!item.src) {
@@ -268,9 +248,7 @@ function articleFigure(item, className = "article-figure") {
     }
     return figure;
   }
-  const frame = link("article-figure-frame", "", item.src);
-  frame.target = "_blank";
-  frame.rel = "noopener noreferrer";
+  const frame = element("div", "article-figure-frame");
   const image = element("img");
   image.src = item.src;
   image.alt = item.alt || "";
@@ -279,11 +257,6 @@ function articleFigure(item, className = "article-figure") {
   if (item.width) image.setAttribute("width", String(item.width));
   if (item.height) image.setAttribute("height", String(item.height));
   frame.append(image);
-  frame.addEventListener("click", event => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    openLightbox(image, event.detail > 0);
-  });
   figure.append(frame);
   figureCount += 1;
   if (item.caption) {

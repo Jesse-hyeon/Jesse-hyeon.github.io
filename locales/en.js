@@ -986,18 +986,6 @@ const english = {
         "Python"
       ],
       "domain": "Semiconductors, DRAM prices",
-      "source": {
-        "label": "Client",
-        "title": "SK hynix",
-        "venue": "Impactive AI data science team · quarterly DRAM ASP data"
-      },
-      "hero": {
-        "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
-        "width": 1764,
-        "height": 410,
-        "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
-        "caption": "Causal feature selection framework: data analysis, modeling, finalized feature set."
-      },
       "sections": [
         {
           "title": "Brief",

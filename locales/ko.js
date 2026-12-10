@@ -986,18 +986,6 @@ const korean = {
         "Python"
       ],
       "domain": "반도체, DRAM 가격",
-      "source": {
-        "label": "Client",
-        "title": "SK 하이닉스",
-        "venue": "Impactive AI 데이터사이언스팀 · DRAM ASP 분기 데이터"
-      },
-      "hero": {
-        "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
-        "width": 1764,
-        "height": 410,
-        "alt": "목표에서 출발해 인과분석과 상관분석으로 변수를 걸러 모델링하고, xAI 분석과 도메인 피드백으로 최적 변수 집합을 확정하는 3단계 흐름도",
-        "caption": "인과분석 기반 변수 선정 프레임워크: 데이터 분석 → 모델링 → 최종 변수 확정."
-      },
       "sections": [
         {
           "title": "과제",

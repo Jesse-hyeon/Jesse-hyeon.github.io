@@ -1379,9 +1379,52 @@ const english = {
             },
             {
               "list": [
-                "**Standardizing data and designing domain features:** Combined shipment records, vehicle production and sales data from market research firms, and customers' order forecasts over time at the PGM and month level, converting cell counts into vehicle units. To capture supply and demand pressure that raw records miss, I designed derived variables: cumulative cell inventory (shipments - production), cumulative vehicle inventory (production - sales), moving averages and inventory adjustment indicators.",
+                "**Standardizing data and designing domain features:** Combined shipment records, vehicle production and sales data from market research firms, and customers' order forecasts over time at the PGM and month level, converting cell counts into vehicle units. To capture supply and demand pressure that raw records miss, I designed derived variables: cumulative cell inventory (shipments - production), cumulative vehicle inventory (production - sales), moving averages and inventory adjustment indicators."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-on/derived-variables.webp",
+                  "width": 2000,
+                  "height": 992,
+                  "alt": "Derived variables in five branches: shipments, vehicle production, vehicle sales, battery inventory and customer demand",
+                  "caption": "Derived variable design"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Causal discovery cross-checked across algorithms:** With monthly data, each PGM had fewer than 100 samples, so a single model's p-values were unstable. To make up for this, I ran three causal discovery algorithms, PCMCI, PCMCI+ and LPCMCI, and applied a conservative rule that kept only relationships found by at least two of them with stable confidence intervals.",
                 "**Baseline comparison across four model families:** Data length and variation patterns differed by program, so one model was unlikely to fit all. I set up the comparison across four families: univariate (ARIMA, Prophet), tree-based (LightGBM, XGBoost, Random Forest), kernel-based (SVM, GPR) and linear regression (Ridge, Lasso, Elastic Net)."
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/sk-on/baseline-univariate-ml.webp",
+                  "width": 2000,
+                  "height": 939,
+                  "alt": "Search process for univariate and ML-based models"
+                },
+                {
+                  "src": "./assets/projects/sk-on/baseline-kernel-linear.webp",
+                  "width": 2000,
+                  "height": 939,
+                  "alt": "Search process for kernel-based and linear regression models"
+                }
+              ],
+              "caption": "Baseline search process by model family"
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-on/gbr-svm.webp",
+                  "width": 2000,
+                  "height": 855,
+                  "alt": "GBR adds trees in sequence to shrink residuals; SVM learns a regression surface with a kernel function",
+                  "caption": "How GBR and SVM forecast"
+                }
               ]
             }
           ]

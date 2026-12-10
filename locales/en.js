@@ -1612,8 +1612,17 @@ const english = {
         {
           "title": "National Hackathon",
           "heading": "National Hackathon",
-          "headingOnly": true,
-          "blocks": []
+          "blocks": [
+            {
+              "p": "We entered the largest hackathon in Korea, with around 250 teams from across the country. As president of the 13th cohort I supported operations such as official mentoring communication and group travel, while also serving as PM of one team, leading everything from service planning to design and development, and won the Grand Excellence Award."
+            },
+            {
+              "list": [
+                "**Clearing the collaboration bottleneck with fast AI-based validation:** On a short schedule, running planning, design and development one after another made fixes far too costly whenever the results did not line up. To reduce this, we built an AI prototype first to validate quickly, and switched to working in each other's areas from planning through design, which raised the quality of the result.",
+                "**Two teams from our chapter in the final round:** Two teams from a single school reached the final. The other finalist team's PM was a new member who had joined that year, so I felt proud and rewarded to see that the year of track work and collaboration, starting with the winter field meetings, held up in practice."
+              ]
+            }
+          ]
         }
       ]
     },

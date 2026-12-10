@@ -864,6 +864,7 @@ const english = {
               ]
             },
             {
+              "even": true,
               "gallery": [
                 {
                   "src": "./assets/projects/impactive-ai/draft-magnitude.webp",
@@ -887,9 +888,9 @@ const english = {
                   "caption": "Draft: comparing two points in time"
                 },
                 {
-                  "src": "./assets/projects/impactive-ai/draft-variables.webp",
-                  "width": 1418,
-                  "height": 604,
+                  "src": "./assets/projects/impactive-ai/draft-variables.webp?v=2",
+                  "width": 1265,
+                  "height": 450,
                   "alt": "Bars of each variable's contribution overlaid with a line of the actual price change",
                   "caption": "Draft: contribution by variable"
                 }

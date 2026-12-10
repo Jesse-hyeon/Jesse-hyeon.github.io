@@ -864,6 +864,7 @@ const korean = {
               ]
             },
             {
+              "even": true,
               "gallery": [
                 {
                   "src": "./assets/projects/impactive-ai/draft-magnitude.webp",
@@ -887,9 +888,9 @@ const korean = {
                   "caption": "검토안: 두 시점 비교"
                 },
                 {
-                  "src": "./assets/projects/impactive-ai/draft-variables.webp",
-                  "width": 1418,
-                  "height": 604,
+                  "src": "./assets/projects/impactive-ai/draft-variables.webp?v=2",
+                  "width": 1265,
+                  "height": 450,
                   "alt": "개별 변수의 기여를 막대로, 실제 가격 변동률을 선으로 겹쳐 그린 차트",
                   "caption": "검토안: 변수별 기여"
                 }

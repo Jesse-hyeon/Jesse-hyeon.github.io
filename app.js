@@ -294,7 +294,7 @@ function articleSection(block, number, numbered) {
     else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
     else if (item.gallery) {
       // A shared caption makes the whole row one numbered figure.
-      const gallery = element(item.caption ? "figure" : "div", "article-gallery");
+      const gallery = element(item.caption ? "figure" : "div", item.even ? "article-gallery article-gallery--even" : "article-gallery");
       const before = figureCount;
       for (const image of item.gallery) gallery.append(articleFigure(image));
       if (item.caption) {

@@ -895,13 +895,6 @@ const english = {
               "p": "Through this review, individual variables were grouped into supply, demand, macro, inventory, index, exchange rate and other, and the final chart places the price trend on top and bars stacked above and below zero underneath on one time axis."
             },
             {
-              "list": [
-                "**Separating rises and falls:** Factors are stacked above or below zero by the direction they push, so they do not cancel each other out and size and direction show at once.",
-                "**Aligned with the price trend:** The price trend on top and the Impact Score below share one time axis, so it reads directly which factor acted when.",
-                "**Switching the period:** Users can switch between 6 months, 1 year and 2 years to look at short-term swings and longer trends together."
-              ]
-            },
-            {
               "figures": [
                 {
                   "src": "./assets/projects/impactive-ai/final-ui.webp",
@@ -910,6 +903,13 @@ const english = {
                   "alt": "Causal analysis chart screen with monthly price and factor mix on top and Impact Scores by factor group stacked above and below zero",
                   "caption": "The causal analysis chart UI we chose"
                 }
+              ]
+            },
+            {
+              "list": [
+                "**Separating rises and falls:** Factors are stacked above or below zero by the direction they push, so they do not cancel each other out and size and direction show at once.",
+                "**Aligned with the price trend:** The price trend on top and the Impact Score below share one time axis, so it reads directly which factor acted when.",
+                "**Switching the period:** Users can switch between 6 months, 1 year and 2 years to look at short-term swings and longer trends together."
               ]
             }
           ]

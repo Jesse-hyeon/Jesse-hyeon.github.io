@@ -101,6 +101,22 @@ const english = {
                 "**Research and intellectual property:** Undergraduates carry research through to papers in domestic and international journals, conference presentations and patent filings.",
                 "**Intensive study and training:** An ML study on time-series forecasting fundamentals, a vacation boot camp in hands-on data modeling, and Trendbird sessions on global tech trends."
               ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/t-lab/group.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "Group photo of members"
+                },
+                {
+                  "src": "./assets/projects/t-lab/bbq.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "Barbecue gathering with members"
+                }
+              ]
             }
           ]
         },
@@ -145,13 +161,7 @@ const english = {
             },
             {
               "p": "Recent research in time-series causal discovery is likewise moving toward relaxing strict theoretical assumptions and overcoming these limits to widen its use on real data. Building on that direction, I kept researching to organize the constraints of real-world settings and to turn the results into a form usable for practical decisions."
-            }
-          ]
-        },
-        {
-          "title": "Activities in pictures",
-          "heading": "Activities in pictures",
-          "blocks": [
+            },
             {
               "gallery": [
                 {
@@ -165,18 +175,6 @@ const english = {
                   "width": 1600,
                   "height": 1200,
                   "alt": "Development screen with a causal graph document and code"
-                },
-                {
-                  "src": "./assets/projects/t-lab/group.webp",
-                  "width": 1600,
-                  "height": 1200,
-                  "alt": "Group photo of members"
-                },
-                {
-                  "src": "./assets/projects/t-lab/bbq.webp",
-                  "width": 1600,
-                  "height": 1067,
-                  "alt": "Barbecue gathering with members"
                 }
               ]
             }

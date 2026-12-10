@@ -309,10 +309,11 @@ function articleSection(block, number, numbered) {
   }
   return node;
 }
-let tocObserver = null;
+let tocCleanup = null;
 let tocLocked = false;
 function showDetail() {
-  tocObserver?.disconnect();
+  tocCleanup?.();
+  tocCleanup = null;
   figureCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
     const back = link("back-link", "", pageUrl("experience"));
@@ -455,23 +456,30 @@ function showDetail() {
   layout.append(toc, article);
   main.append(back, layout);
 
-  if (typeof IntersectionObserver === "function" && tocItems.length > 1) {
-    const visible = new Set();
-    tocObserver = new IntersectionObserver(observed => {
-      for (const item of observed) {
-        if (item.isIntersecting) visible.add(item.target.id); else visible.delete(item.target.id);
-      }
-      const current = tocItems.find(item => visible.has(item.id));
-      if (!current || tocLocked) return;
+  if (tocItems.length > 1) {
+    const update = () => {
+      if (tocLocked) return;
+      // The first part showing between the top edge and mid-screen is the one being read.
+      const line = window.innerHeight * 0.45;
+      let current = tocItems.find(item => {
+        const box = document.getElementById(item.id)?.getBoundingClientRect();
+        return box && box.bottom > 96 && box.top < line;
+      });
+      // A short last section never reaches the line, so the end of the page selects it.
+      const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      if (atEnd) current = tocItems[tocItems.length - 1];
+      if (!current) return;
       for (const [id, anchor] of tocLinks) {
         if (id === current.id) anchor.setAttribute("aria-current", "true");
         else anchor.removeAttribute("aria-current");
       }
-    }, { rootMargin: "-96px 0px -55% 0px" });
-    for (const item of tocItems) {
-      const target = document.getElementById(item.id);
-      if (target) tocObserver.observe(target);
-    }
+    };
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    tocCleanup = () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
   }
 }
 function applyTranslations() {

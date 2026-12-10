@@ -233,6 +233,22 @@ function chartCard(chart) {
   return figure;
 }
 let figureCount = 0;
+// Figures open in place; modified clicks still follow the link to the image file.
+function openLightbox(source) {
+  const box = element("dialog", "lightbox");
+  box.setAttribute("aria-label", source.alt);
+  const close = element("button", "lightbox-close");
+  close.type = "button";
+  close.setAttribute("aria-label", language === "en" ? "Close" : "닫기");
+  const image = element("img");
+  image.src = source.src;
+  image.alt = source.alt;
+  box.append(close, image);
+  box.addEventListener("click", () => box.close());
+  box.addEventListener("close", () => box.remove());
+  document.body.append(box);
+  box.showModal();
+}
 function articleFigure(item, className = "article-figure") {
   const figure = element("figure", className);
   if (!item.src) {
@@ -259,6 +275,11 @@ function articleFigure(item, className = "article-figure") {
   if (item.width) image.setAttribute("width", String(item.width));
   if (item.height) image.setAttribute("height", String(item.height));
   frame.append(image);
+  frame.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openLightbox(image);
+  });
   figure.append(frame);
   figureCount += 1;
   if (item.caption) {

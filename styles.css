@@ -320,3 +320,14 @@ html { scrollbar-color: var(--line) transparent; }
 @media (min-width: 901px) { #career { margin-top: 0; } #career > h2 { margin-top: -4px; } }
 /* Korean copy wraps between words; only a single over-long string may break inside. */
 p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
+
+/* Image viewer: one figure over a dimmed page; a click anywhere or Esc closes it. */
+.lightbox { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; cursor: zoom-out; }
+.lightbox[open] { display: grid; place-items: center; }
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.86); }
+.lightbox img { display: block; width: auto; height: auto; max-width: calc(100vw - 32px); max-height: calc(100vh - 128px); max-height: calc(100dvh - 128px); }
+.lightbox-close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.14); cursor: pointer; }
+.lightbox-close::before, .lightbox-close::after { content: ""; position: absolute; top: 21px; left: 13px; width: 18px; height: 2px; background: #fff; transform: rotate(45deg); }
+.lightbox-close::after { transform: rotate(-45deg); }
+.lightbox-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+body:has(.lightbox[open]) { overflow: hidden; }

@@ -978,20 +978,20 @@ const english = {
       "domain": "Semiconductors, DRAM prices",
       "sections": [
         {
-          "title": "Brief",
-          "heading": "Brief: find the variables that warn of sharp DRAM price moves",
+          "title": "The task",
+          "heading": "The task",
           "blocks": [
             {
-              "p": "SK hynix asked for two things to forecast quarterly DRAM average selling price (ASP): a search for the best ML/DL model, and **causal analysis to select key variables at each point in time**. The targets were a next-quarter (M+3) error under 10% and selection logic that **practitioners would agree with**."
+              "p": "To forecast quarterly DRAM ASP, SK hynix asked for a search for the best ML and DL model and for point-in-time variable selection based on causal discovery. With quarterly data, even ten years gave only about 40 samples, and the existing model averaged around 15% error and performed far worse when prices fell sharply. The goal was therefore a next-quarter forecast error within 10%, and the key was a variable selection logic that practitioners would agree with."
             },
             {
-              "p": "I owned the causal analysis: I designed the method and **proposed and built the visual formats** so that practitioners could read the results directly."
+              "p": "I took the causal analysis part of the project, designing the method, and also proposed and built the visualization format so practitioners could read the results directly. The overall framework had three groups of variables."
             },
             {
               "list": [
-                "**Risk signals:** variables found by causal analysis that move ahead of sharp price changes",
-                "**Predictive features:** variables that improve accuracy, found with xAI (Integrated Gradients)",
-                "**Final features:** model inputs chosen by combining both analyses with domain feedback"
+                "**Risk detection variables:** Leading variables that move ahead of sharp price changes, found with causal discovery",
+                "**Forecast performance variables:** Variables that contribute to forecast accuracy, found with Integrated Gradients, an XAI technique",
+                "**Final variables:** The model inputs fixed by combining both analyses with feedback from domain experts"
               ]
             }
           ]

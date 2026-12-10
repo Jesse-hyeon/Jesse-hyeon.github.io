@@ -518,42 +518,53 @@ const english = {
           ]
         },
         {
-          "title": "Problem",
-          "heading": "Problem: why the existing statistic falls short",
+          "title": "Problem definition",
+          "heading": "Problem definition",
           "blocks": [
             {
-              "p": "The conditional independence test statistic (`val`) produced by PCMCI-family causal discovery measures how clearly two variables are linked, but not how much a driver actually moved at a given point in time, or in which direction."
+              "p": "`val`, the conditional independence test statistic produced by PCMCI-family causal discovery algorithms, only measures how clear the relationship between two variables is; it does not reflect which way, or by how much, the causal variable actually moved at a given time. Add unobserved common factors such as geopolitical shocks and a market structure that changes from phase to phase, and existing methods alone struggle to explain real price movements."
             },
             {
-              "p": "So even with a causal graph in hand, it could not directly answer the question practitioners ask most: **“Why did copper prices rise this month?”**"
+              "p": "As a result, even after finding a causal graph, it was hard to directly answer the question practitioners ask most, **“Why did the copper price rise this month?”**, or to explain the drivers of change at a specific point in time."
             }
           ]
         },
         {
-          "title": "Method",
-          "heading": "Method: the dynamic driver contribution score",
+          "title": "Proposed method",
+          "heading": "Proposed method",
           "blocks": [
             {
-              "p": "I designed an interpretable contribution measure that combines the strength of the causal structure with how much each driver actually moved at its lag."
+              "p": "I combined the strength of the causal structure with the actual lagged change in the causal variable to design a contribution measure that can explain price movements at each point in time."
             },
             {
               "list": [
-                "Ran **LPCMCI**, which accounts for latent confounders, over 36-month sliding windows to estimate causal structure that shifts over time.",
-                "Multiplied each lagged edge's `val` by the driver's within-window standardized value at that lag to get the dynamic driver contribution score.",
-                "Aggregated the scores into demand, supply, inventory, and macro groups to decompose what drove each month's price move."
+                "Applied **LPCMCI**, which accounts for latent confounding, repeatedly over a 36-month sliding window moving one month at a time, to estimate a dynamic causal structure that differs by period.",
+                "Multiplied the `val` of each selected lagged edge by the within-window standardized value of the causal variable at that lag to get the dynamic driver contribution score. Reflecting how far the variable moved relative to its usual level, not just the raw change, made the score easier to interpret.",
+                "Aggregated the scores into four driver groups, demand, supply, inventory and macro, to break down the key drivers of each month's price rise or fall."
               ]
             },
             {
-              "p": "Data: 13 monthly time series including the LME copper spot price, Jan 2016–Aug 2025 (116 months)."
+              "p": "The experiments used 13 monthly time series over 116 months, January 2016 to August 2025: the LME copper spot price and 12 market variables."
             }
           ]
         },
         {
-          "title": "Results",
-          "heading": "Results: agreement with actual price moves",
+          "title": "Experimental results",
+          "heading": "Experimental results",
           "blocks": [
             {
-              "p": "Compared against the actual month-over-month change in copper prices, the proposed score reached a Pearson correlation of ==0.75== and was the most consistent of the three scoring methods on every measure."
+              "p": "Comparing three scoring methods against the actual month-on-month change in the copper price, the proposed dynamic driver contribution score agreed best on every measure, with a Pearson correlation of ==0.75==, a Spearman correlation of 0.68 and a direction agreement rate of 0.75. In particular, agreement rose sharply when `val` was combined with the window-standardized value instead of the raw value, confirming the value of reflecting strength relative to usual variation."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/papers/kads2026/val-only.webp",
+                  "width": 597,
+                  "height": 396,
+                  "alt": "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.",
+                  "caption": "Before: val-only score vs. copper price change. The lines often diverge (Korean labels)."
+                }
+              ]
             },
             {
               "chart": {
@@ -603,14 +614,10 @@ const english = {
               }
             },
             {
+              "p": "By driver group, inventory and demand appeared most often in explaining price movements, at 76.5% and 75.3%, while supply, which relies mostly on monthly aggregate indicators and is slow to reflect short-term shocks, appeared less often. Direction agreement ranged only from 63.9% to 66.0% across the four groups, a gap of at most 2.1 percentage points, confirming stable interpretation that does not lean on any one group."
+            },
+            {
               "figures": [
-                {
-                  "src": "./assets/papers/kads2026/val-only.webp",
-                  "width": 597,
-                  "height": 396,
-                  "alt": "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.",
-                  "caption": "Before: val-only score vs. copper price change. The lines often diverge (Korean labels)."
-                },
                 {
                   "src": "./assets/papers/kads2026/dynamic-contribution.webp",
                   "width": 597,
@@ -619,9 +626,6 @@ const english = {
                   "caption": "After: dynamic driver contribution and its group breakdown, moving with the price (Korean labels)."
                 }
               ]
-            },
-            {
-              "p": "By group, inventory and demand appeared most often in explaining price moves. Directional agreement stayed within 64–66% for all four groups, so no single group carried the result."
             },
             {
               "chart": {

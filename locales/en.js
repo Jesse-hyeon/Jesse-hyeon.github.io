@@ -1004,6 +1004,17 @@ const english = {
               "p": "To filter out spurious signals among some 100 supply, demand and macro indicators, I set selection rules that combine causal discovery with correlation analysis."
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/framework-matrix.webp",
+                  "width": 2400,
+                  "height": 728,
+                  "alt": "Three-step flow: causal and correlation analysis are combined in a causal-correlation matrix to screen features, followed by modeling, post-hoc analysis and domain feedback that finalize the optimal feature set",
+                  "caption": "Causal feature selection framework"
+                }
+              ]
+            },
+            {
               "list": [
                 "Applied PCMCI, based on conditional independence tests, to estimate which variables lead DRAM ASP, with their lags and causal coefficients.",
                 "Ran regression-based correlation analysis alongside it and kept only variables whose causal and regression coefficients shared a sign.",
@@ -1014,14 +1025,7 @@ const english = {
               "p": "To put the selected variables to use by purpose, I designed a four-quadrant matrix split at a correlation of 0.5 and a causal coefficient of 0.3. For correlation, which shows how strongly things move together, 0.5 or above was treated as reliable. For the causal coefficient, which measures the net effect with conditional independence and lags controlled, 0.3 or above was judged meaningful causality, following earlier research."
             },
             {
-              "gallery": [
-                {
-                  "src": "./assets/projects/sk-hynix-phase-1/framework-matrix.webp",
-                  "width": 2400,
-                  "height": 728,
-                  "alt": "Three-step flow: causal and correlation analysis are combined in a causal-correlation matrix to screen features, followed by modeling, post-hoc analysis and domain feedback that finalize the optimal feature set",
-                  "caption": "Causal feature selection framework"
-                },
+              "figures": [
                 {
                   "src": "./assets/projects/sk-hynix-phase-1/quadrant-matrix.webp",
                   "width": 1600,
@@ -1029,8 +1033,7 @@ const english = {
                   "alt": "Four quadrants split at a correlation of 0.5 and a causal coefficient of 0.3. Quadrants 1 and 2, high in causation, are monitoring features; quadrants 1 and 4, high in correlation, are modeling features.",
                   "caption": "Four-quadrant matrix by correlation and causal coefficient"
                 }
-              ],
-              "fit": true
+              ]
             },
             {
               "p": "With this matrix, quadrants 1 and 2, high in causality, became monitoring variables and quadrants 1 and 4, high in correlation, became forecasting model variables, giving practitioners both risk detection and better forecast accuracy."
@@ -1094,34 +1097,23 @@ const english = {
             },
             {
               "list": [
-                "**Point-in-time analysis (forecasting 2022 Q4):** In data from 2017 Q4 to 2022 Q3, oversupply signals such as total inventory (-0.86) and industry inventory value (-0.86) appeared together with a weakening DRAM revenue signal (+0.61), foreshadowing the plunge."
+                "**Point-in-time analysis:** From the previous five years of quarterly data, I identified significant variables leading the 2022 Q4 price. Oversupply signals, with strong negative causality from total industry inventory and quarterly inventory value, appeared together with a weakening-demand signal, with clear positive causality from DRAM revenue, foreshadowing the plunge."
               ]
             },
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-1/point-in-time-2022q4.webp",
-                  "width": 1914,
-                  "height": 682,
-                  "alt": "Timeline from 2021 Q4 to 2022 Q2 placing each variable that influenced DRAM ASP at its lag with its causal coefficient; red is positive, blue negative.",
-                  "caption": "Leading variables by lag; red is a positive and blue a negative causal link."
+                  "src": "./assets/projects/sk-hynix-phase-1/lag-causal-graph.webp",
+                  "width": 1746,
+                  "height": 981,
+                  "alt": "Causal graph from t−3 to t linking ASP, desktop PC bit demand, IDM inventory, industry operating income and worldwide supply",
+                  "caption": "Time-lagged causal graph"
                 }
               ]
             },
             {
               "list": [
-                "**Turning point analysis (just before the 2022 Q3 plunge):** Taking 2022 Q3, when the price turned, as the reference, demand-side DRAM market revenue (+0.79) and PC bit demand (+0.64) had turned down a quarter earlier, while supply-side worldwide DRAM supply (-0.74) and MCU inventory days (-0.61) had been rising from three quarters before, giving leading signals."
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/sk-hynix-phase-1/dram-asp-downturn.webp",
-                  "width": 1484,
-                  "height": 384,
-                  "alt": "DRAM ASP from 2020 Q1 to 2024 Q3 with the 2022 Q2–2023 Q2 downturn shaded.",
-                  "caption": "DRAM ASP and the 2022–2023 downturn."
-                }
+                "**Turning point analysis:** Taking 2022 Q3, when the price turned, as the reference, I traced the causal variables that moved just before it, split into demand and supply. On the demand side, DRAM market revenue and desktop PC bit demand turned down a quarter earlier, a strong positive leading signal. On the supply side, worldwide DRAM supply and MCU inventory days had been rising from three quarters before, foreshadowing oversupply with strong negative causality."
               ]
             },
             {
@@ -1168,34 +1160,27 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-1/asp-vs-revenue.webp",
-                  "width": 2048,
-                  "height": 758,
-                  "alt": "Quarterly DRAM ASP and DRAM revenue; revenue turns down after 2022 Q1 and ASP follows, annotated with a causal coefficient of +0.79.",
-                  "caption": "DRAM revenue (orange) turns first and ASP (blue) follows; causal coefficient +0.79."
-                },
-                {
-                  "src": "./assets/projects/sk-hynix-phase-1/causal-graph-2022q3.webp",
-                  "width": 1746,
-                  "height": 1174,
-                  "alt": "Lagged causal graph from t−3 to t among ASP, desktop PC bit demand, IDM inventory, industry operating income and global supply; edge colour shows the sign and size of the ParCorr statistic.",
-                  "caption": "Lagged causal graph at 2022 Q3 (PCMCI, ParCorr)."
+                  "src": "./assets/projects/sk-hynix-phase-1/asp-revenue-focus.webp",
+                  "width": 2000,
+                  "height": 468,
+                  "alt": "DRAM ASP and DRAM revenue from 2021 Q2 to 2023 Q2, with the downturn after 2022 Q2 shaded and a causal coefficient of +0.79",
+                  "caption": "DRAM ASP and DRAM revenue"
                 }
               ]
             },
             {
               "list": [
-                "**Period analysis (past surges and plunges):** I kept only variables selected at 40% or more of the analysis points in a period and appearing at least 20 points more often than in other periods, to find recurring patterns. In surges, falling IDM inventory (-0.73) and rising end-user spending (+0.72) showed up a quarter ahead; in plunges, supply expansion indicators such as production-based supply (-0.75) and total shipments appeared repeatedly two to three quarters ahead."
+                "**Period analysis:** Across past surges and plunges, I kept only variables selected at 40% or more of the analysis points and appearing at least 20 points more often than in other periods, to find recurring patterns. In surges, falling IDM inventory and rising end-user spending showed up a quarter ahead with high causal strength; in plunges, supply expansion indicators such as production-based supply and total shipments appeared repeatedly two to three quarters ahead."
               ]
             },
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-1/surge-drivers.webp",
-                  "width": 2048,
-                  "height": 720,
-                  "alt": "Timeline of surge drivers from t−3 to t−1 with average causal coefficients, including IDM inventory (0.73), end-user spending (0.72) and industry operating income (0.69) at t−1.",
-                  "caption": "Surge drivers and their average causal coefficients; falling inventory and rising end-user spending lead by a quarter."
+                  "src": "./assets/projects/sk-hynix-phase-1/asp-upturn-downturn.webp",
+                  "width": 1484,
+                  "height": 383,
+                  "alt": "DRAM ASP from 2015 Q1 to 2024 Q3 with two surge periods and two plunge periods shaded",
+                  "caption": "DRAM ASP surges and plunges"
                 }
               ]
             }

@@ -377,7 +377,7 @@ const korean = {
       "title": "Causal X",
       "summary": "원자재 가격 변동의 원인과 영향 시차를 분석하는 구매 지원 서비스",
       "label": "창업",
-      "detailRole": "서비스 기획, 모델링, 영업",
+      "detailRole": "제품 기획, 모델링, 고객 검증",
       "skills": ["Causal Discovery", "Causal Inference"],
       "domain": "원자재, 농산물",
       "relatedNotes": { "causal-discovery": "시계열 인과발견 기반 원자재 가격 변동 요인 분석 연구 성과 발표" },

@@ -21,6 +21,7 @@ const entries = [
   },
   {
     "id": "causal-x",
+    "hiddenFacts": ["methods", "domain"],
     "group": "2026",
     "order": 1,
     "category": "project",

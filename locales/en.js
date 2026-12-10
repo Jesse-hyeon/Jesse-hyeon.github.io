@@ -1014,7 +1014,14 @@ const english = {
               "p": "To put the selected variables to use by purpose, I designed a four-quadrant matrix split at a correlation of 0.5 and a causal coefficient of 0.3. For correlation, which shows how strongly things move together, 0.5 or above was treated as reliable. For the causal coefficient, which measures the net effect with conditional independence and lags controlled, 0.3 or above was judged meaningful causality, following earlier research."
             },
             {
-              "figures": [
+              "gallery": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-1/framework-matrix.webp",
+                  "width": 2400,
+                  "height": 728,
+                  "alt": "Three-step flow: causal and correlation analysis are combined in a causal-correlation matrix to screen features, followed by modeling, post-hoc analysis and domain feedback that finalize the optimal feature set",
+                  "caption": "Causal feature selection framework"
+                },
                 {
                   "src": "./assets/projects/sk-hynix-phase-1/quadrant-matrix.webp",
                   "width": 1600,
@@ -1022,7 +1029,8 @@ const english = {
                   "alt": "Four quadrants split at a correlation of 0.5 and a causal coefficient of 0.3. Quadrants 1 and 2, high in causation, are monitoring features; quadrants 1 and 4, high in correlation, are modeling features.",
                   "caption": "Four-quadrant matrix by correlation and causal coefficient"
                 }
-              ]
+              ],
+              "fit": true
             },
             {
               "p": "With this matrix, quadrants 1 and 2, high in causality, became monitoring variables and quadrants 1 and 4, high in correlation, became forecasting model variables, giving practitioners both risk detection and better forecast accuracy."
@@ -1235,7 +1243,7 @@ const english = {
                   "width": 2000,
                   "height": 460,
                   "alt": "Three-step flow: causal and correlation analysis screen features, a model is trained and explained with xAI, and domain feedback finalizes the optimal feature set",
-                  "caption": "The same causal feature selection framework as the SK hynix PoC, applied to wafer demand."
+                  "caption": "Causal feature selection framework"
                 }
               ]
             }

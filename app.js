@@ -325,6 +325,11 @@ function articleSection(block, number, numbered) {
       const gallery = element(item.caption ? "figure" : "div", item.even ? "article-gallery article-gallery--even" : "article-gallery");
       const before = figureCount;
       for (const image of item.gallery) gallery.append(articleFigure(image));
+      if (item.fit) {
+        // Column widths follow each image's shape, so the row shares one height.
+        gallery.classList.add("article-gallery--fit");
+        gallery.style.setProperty("--columns", item.gallery.map(image => "minmax(0, " + (image.width / image.height).toFixed(3) + "fr)").join(" "));
+      }
       if (item.caption) {
         figureCount = before + 1;
         const caption = element("figcaption");

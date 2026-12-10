@@ -1581,10 +1581,13 @@ const english = {
         },
         {
           "title": "Holiday Hackathon",
-          "heading": "Holiday Hackathon: a demo three weeks later",
+          "heading": "Holiday Hackathon",
           "blocks": [
             {
-              "p": "Following the earlier sessions, the junior members (mentees) **refined their ideas over three weeks, built them for real and demonstrated them**. The event closed with a demo day on February 21, 2025, and I was in charge of **planning and running it**."
+              "p": "The Holiday Hackathon is a three-week hackathon run by Like Lion at Handong, where the planning, design and development tracks form one team and complete a deployable web service. I designed it to carry the track skills and collaboration experience from the earlier intensive sessions into a real service launch, and planned and ran the whole process from refining ideas to demoing them."
+            },
+            {
+              "p": "For 2025, the Year of the Snake, we chose \"flexibility\", a theme with plenty of room to expand, and set the direction with the \"BAAAM!\" concept: enjoying the trial and error of a first hackathon as a festival of growth. We kept holding weekly field meetings during the hackathon for individual and team retrospectives and organizer feedback, and as a result all four teams made it through to deployment and a demo on Demo Day."
             },
             {
               "figures": [
@@ -1596,9 +1599,6 @@ const english = {
                   "caption": "Holiday Hackathon demo day (Feb 21, 2025)"
                 }
               ]
-            },
-            {
-              "p": "Each team's slides were collected in one place and presented in order, and a retrospective template wrapped up the day."
             },
             {
               "figures": [

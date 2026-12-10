@@ -818,8 +818,8 @@ const english = {
     },
     "impactive-ai": {
       "title": "Impactive AI Causal Analysis Solution Planning and Development",
-      "summary": "Devised a custom contribution metric to address the practical interpretation limits of existing causal coefficients and implemented it in causal analysis charts",
-      "detailRole": "Scoring logic, Chart UI",
+      "summary": "Planned and built a causal analysis chart that automatically analyzes why commodity prices move and that buyers can read at a glance",
+      "detailRole": "Solution planning, Pipeline, Visualization",
       "skills": ["Causal discovery", "Impact Score"],
       "domain": "Commodity price forecasting",
       "source": {
@@ -836,36 +836,33 @@ const english = {
       },
       "sections": [
         {
-          "title": "Product",
-          "heading": "Product: price forecasts for commodity buyers",
+          "title": "About the service",
+          "heading": "About the service",
           "blocks": [
             {
-              "p": "Deepflow Materials is Impactive AI's service that forecasts steel, non-ferrous metal, energy, chemical and agricultural prices six to twelve months ahead for procurement teams. A forecast alone cannot answer why a price is rising, so the product needed a way to show what moved it."
+              "p": "Deepflow Materials is an Impactive AI service that forecasts steel, non-ferrous metal, energy, chemical and agricultural prices 6 to 12 months ahead to support buyers' decisions. A forecast alone struggles to answer “why is it going up?”, so I saw the need for a causal analysis part that automatically finds what moved the price and shows it intuitively."
             }
           ]
         },
         {
-          "title": "What I built",
-          "heading": "What I built: an Impact Score chart by factor",
+          "title": "Automating the analysis",
+          "heading": "Automating the analysis",
+          "headingOnly": true,
+          "blocks": []
+        },
+        {
+          "title": "Visualization",
+          "heading": "Visualization",
           "blocks": [
             {
-              "p": "I owned the scoring logic and chart UI of the **causal analysis chart** in the product's detailed analysis view, computing per-factor Impact Scores on a causal structure found with constraint-based discovery and visualizing them. For each month it groups the factors that pushed the price up or down into supply, demand, macro, inventory, index, FX and other, stacked above and below zero."
+              "p": "I designed how the causal analysis chart on the service's detailed analysis screen is visualized and how the screen is structured. Instead of exposing the complex causal graph as it is, I grouped the factors that pushed the price up or down each month into supply, demand, macro, inventory, index, exchange rate and other, and stacked them above and below zero to make it intuitive."
             },
             {
               "list": [
-                "**Up and down kept apart:** pushes are stacked by direction so opposing factors do not cancel out.",
-                "**Aligned with price:** shares a time axis with the price chart above, so the reader sees which factor acted in which month.",
-                "**Range selector:** view six months, one year or two years."
+                "**Separating rises and falls:** Factors are stacked above or below by the direction they push, so they do not cancel each other out.",
+                "**Aligned with the price trend:** The price trend on top and the Impact Score below share one time axis, so it reads at a glance which factor acted when.",
+                "**Switching the period:** Users can switch between 6 months, 1 year and 2 years to look at short-term swings and longer trends together."
               ]
-            }
-          ]
-        },
-        {
-          "title": "Research to product",
-          "heading": "From research to product",
-          "blocks": [
-            {
-              "p": "I designed the Impact Score in the SK hynix phase 2 PoC to explain what pushed DRAM prices up or down. Extending it to commodities in general moved that analysis out of a consulting report and into **a product feature customers check every month**."
             }
           ]
         }

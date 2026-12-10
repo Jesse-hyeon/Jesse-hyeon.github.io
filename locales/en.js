@@ -497,34 +497,6 @@ const english = {
       "domain": "Commodity time series",
       "sections": [
         {
-          "title": "Abstract",
-          "heading": "Abstract",
-          "blocks": [
-            {
-              "p": "Identifying the drivers of price movements provides a basis for practical decisions beyond simple price forecasting. Causal discovery methods that search time-series data for lagged relationships between variables are used for this kind of interpretation, but the conditional independence test statistic (`val`) produced by existing algorithms is closer to a measure of how clearly a relationship between variables appears within the conditioning set. It therefore does not reflect the direction and size of the change that actually occurred in a causal variable at a given time, which limits reading it directly as each factor's contribution to a price rise or fall. To narrow this interpretive gap, this study proposes a dynamic driver contribution framework that combines LPCMCI, an extension of the PCMCI family, with sliding-window analysis. Specifically, `val` is combined with the standardized value of the causal variable at the corresponding lag to compute a dynamic driver contribution score, which is used to interpret the main contributing factors in each phase of price movement. Applied to the monthly rate of change of the LME copper spot price, the dynamic driver contribution score agreed with the direction of price movements better than the existing `val`-based score. Decomposing the monthly contributions of demand, supply, inventory and macro factors also confirmed that the main contributing factors in each phase can be identified.",
-              "justify": true
-            },
-            {
-              "gallery": [
-                {
-                  "src": "./assets/papers/kads2026/presentation.webp",
-                  "width": 1024,
-                  "height": 768,
-                  "alt": "Presenting the method with slides at the conference",
-                  "caption": "Presenting the paper at the conference"
-                },
-                {
-                  "src": "./assets/papers/kads2026/certificate.webp",
-                  "width": 1024,
-                  "height": 768,
-                  "alt": "Korean Association of Data Science Best Paper Award certificate dated June 19, 2026",
-                  "caption": "Best Paper Award certificate"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "title": "Problem definition",
           "heading": "Problem definition",
           "blocks": [
@@ -681,6 +653,24 @@ const english = {
                   }
                 ]
               }
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/papers/kads2026/presentation.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "Presenting the method with slides at the conference",
+                  "caption": "Presenting the paper at the conference"
+                },
+                {
+                  "src": "./assets/papers/kads2026/certificate.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "Korean Association of Data Science Best Paper Award certificate dated June 19, 2026",
+                  "caption": "Best Paper Award certificate"
+                }
+              ]
             }
           ]
         }

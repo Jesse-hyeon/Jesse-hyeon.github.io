@@ -1534,10 +1534,7 @@ const english = {
           "heading": "Line Session",
           "blocks": [
             {
-              "p": "The week of **connecting the points**. We began with the definition of collaboration and a brand sprint (what, why, how, identity, naming), then listed and presented the elements of good collaboration and held an IR pitch on random items."
-            },
-            {
-              "p": "Roles were then paired to cover what each needs from the other."
+              "p": "I designed this stage to turn the understanding of roles from the Dot Session into real collaboration. First, a brand sprint, creating a brand and finishing a one-minute pitch in a short time, gave experience in quick decision-making and dividing roles. Then roles that meet in real projects were paired up to check common communication bottlenecks in advance."
             },
             {
               "list": [

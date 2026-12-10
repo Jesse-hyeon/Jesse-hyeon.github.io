@@ -109,10 +109,13 @@ const english = {
           "heading": "Activities",
           "blocks": [
             {
+              "p": "At T-LAB I built fundamentals in time-series forecasting and practised reading market problems through global tech trends. I then took those skills into real company projects and startup competitions."
+            },
+            {
               "list": [
-                "**ML study:** time-series forecasting and study",
-                "**Causal discovery:** starting from feature selection in forecasting models, learned and applied time-series causal discovery",
-                "**Trendbird study:** summarized and shared tech and investing trend material, pitched the startup idea I would pursue, and played a virtual-investment game"
+                "**ML study and boot camp:** I built fundamentals with the future sales forecasting case in a machine learning problem-solving textbook, comparing ARIMA-family statistical models, tree-based boosting models and Transformer-family deep learning models hands-on. In the vacation boot camp I gained practical experience with data on health insurance claim counts by disease and stock price forecasting, and built on that to carry out the COMMAX sales forecasting project.",
+                "**Trendbird study:** I summarized and shared global tech and investing trends, and studied proven cases abroad to develop a sense for the problems a market wants solved and for product-market fit. Pitching service ideas of my own and playing a virtual-investment game broadened my business perspective.",
+                "**Sharing new techniques:** So that the society could learn new AI workflows together, when the concepts of prompt engineering, context engineering and harnesses first appeared, I wrote up how to set up skills and shared it with the study group."
               ]
             }
           ]

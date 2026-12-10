@@ -556,17 +556,6 @@ const english = {
               "p": "Comparing three scoring methods against the actual month-on-month change in the copper price, the proposed dynamic driver contribution score agreed best on every measure, with a Pearson correlation of ==0.75==, a Spearman correlation of 0.68 and a direction agreement rate of 0.75. In particular, agreement rose sharply when `val` was combined with the window-standardized value instead of the raw value, confirming the value of reflecting strength relative to usual variation."
             },
             {
-              "figures": [
-                {
-                  "src": "./assets/papers/kads2026/val-only.webp",
-                  "width": 597,
-                  "height": 396,
-                  "alt": "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.",
-                  "caption": "Before: val-only score vs. copper price change. The lines often diverge (Korean labels)."
-                }
-              ]
-            },
-            {
               "chart": {
                 "title": "Agreement with price moves by scoring method",
                 "tag": "Copper Monthly Δ",
@@ -614,18 +603,25 @@ const english = {
               }
             },
             {
-              "p": "By driver group, inventory and demand appeared most often in explaining price movements, at 76.5% and 75.3%, while supply, which relies mostly on monthly aggregate indicators and is slow to reflect short-term shocks, appeared less often. Direction agreement ranged only from 63.9% to 66.0% across the four groups, a gap of at most 2.1 percentage points, confirming stable interpretation that does not lean on any one group."
-            },
-            {
-              "figures": [
+              "gallery": [
                 {
-                  "src": "./assets/papers/kads2026/dynamic-contribution.webp",
-                  "width": 597,
-                  "height": 396,
+                  "src": "./assets/papers/kads2026/score-val.webp",
+                  "width": 1616,
+                  "height": 1074,
+                  "alt": "Time series from 2019 to 2025 overlaying the val-only score and copper price change; the two lines often diverge.",
+                  "caption": "Existing val-only score"
+                },
+                {
+                  "src": "./assets/papers/kads2026/score-dynamic.webp",
+                  "width": 1616,
+                  "height": 1074,
                   "alt": "Time series from 2019 to 2025 overlaying the dynamic driver contribution score and copper price change; the lines move together in most periods, with stacked group contributions below.",
-                  "caption": "After: dynamic driver contribution and its group breakdown, moving with the price (Korean labels)."
+                  "caption": "Proposed dynamic driver contribution score"
                 }
               ]
+            },
+            {
+              "p": "By driver group, inventory and demand appeared most often in explaining price movements, at 76.5% and 75.3%, while supply, which relies mostly on monthly aggregate indicators and is slow to reflect short-term shocks, appeared less often. Direction agreement ranged only from 63.9% to 66.0% across the four groups, a gap of at most 2.1 percentage points, confirming stable interpretation that does not lean on any one group."
             },
             {
               "chart": {

@@ -1551,14 +1551,14 @@ const english = {
                   "width": 1600,
                   "height": 900,
                   "alt": "A Functional Specification slide explaining why a feature specification is needed",
-                  "caption": "Planning - Back end session: why a feature specification"
+                  "caption": "Planning - Back end session"
                 },
                 {
                   "src": "./assets/projects/likelion/design-qa.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "A slide explaining QA, the process of checking that the design was built as intended",
-                  "caption": "Design - Front end session: what is design QA"
+                  "caption": "Design - Front end session"
                 }
               ]
             }
@@ -1596,14 +1596,14 @@ const english = {
                   "width": 1800,
                   "height": 1200,
                   "alt": "Group photo of participants and organizers in front of the Holiday Hackathon demo day banner",
-                  "caption": "Holiday Hackathon demo day (Feb 21, 2025)"
+                  "caption": "Holiday Hackathon demo day"
                 },
                 {
                   "src": "./assets/projects/likelion/holiday-posters.webp",
                   "width": 1160,
                   "height": 774,
                   "alt": "Holiday Hackathon posters in three colours on a window, with a standing banner beside them",
-                  "caption": "Holiday Hackathon posters and banner"
+                  "caption": "Event posters and banner"
                 }
               ]
             }

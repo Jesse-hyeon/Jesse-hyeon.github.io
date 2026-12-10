@@ -1551,14 +1551,14 @@ const korean = {
                   "width": 1600,
                   "height": 900,
                   "alt": "기능명세서가 필요한 이유를 설명한 Functional Specification 슬라이드",
-                  "caption": "기획 - 백엔드 세션: 기능명세서가 필요한 이유"
+                  "caption": "기획 - 백엔드 세션"
                 },
                 {
                   "src": "./assets/projects/likelion/design-qa.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "디자인한 대로 개발됐는지 확인하는 QA 과정을 설명한 슬라이드",
-                  "caption": "디자인 - 프론트 세션: 디자인 QA란"
+                  "caption": "디자인 - 프론트 세션"
                 }
               ]
             }
@@ -1596,14 +1596,14 @@ const korean = {
                   "width": 1800,
                   "height": 1200,
                   "alt": "홀리데이 해커톤 데모데이 현수막 앞에서 참가자와 운영진이 함께 찍은 단체 사진",
-                  "caption": "홀리데이 해커톤 데모데이 (2025.02.21)"
+                  "caption": "홀리데이 해커톤 데모데이"
                 },
                 {
                   "src": "./assets/projects/likelion/holiday-posters.webp",
                   "width": 1160,
                   "height": 774,
                   "alt": "유리창에 붙인 세 가지 색의 홀리데이 해커톤 포스터와 옆에 세운 배너",
-                  "caption": "홀리데이 해커톤 포스터와 배너"
+                  "caption": "행사 포스터와 배너"
                 }
               ]
             }

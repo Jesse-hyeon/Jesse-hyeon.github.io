@@ -93,14 +93,13 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "T-LAB is a **tech-startup society** sponsored by Impactive AI, researching mostly **time-series data**."
+              "p": "T-LAB is a tech-startup society that connects AI research with real company projects. Working with Impactive AI, it runs 12 or more projects every semester, mainly in time-series forecasting and AI service planning."
             },
             {
               "list": [
-                "**Company projects:** real projects for a variety of companies",
-                "**Research:** papers in domestic and international journals, and patent filings",
-                "**Study groups:** machine learning study, a vacation training program, and Trendbird",
-                "**Close mentoring:** a dozen or more projects run every semester under close guidance from the advising professor"
+                "**Real company projects:** Members take on tasks based on real industry data, such as demand forecasting, AI new-product planning and project consulting for large and mid-sized companies.",
+                "**Research and intellectual property:** Undergraduates carry research through to papers in domestic and international journals, conference presentations and patent filings.",
+                "**Intensive study and training:** An ML study on time-series forecasting fundamentals, a vacation boot camp in hands-on data modeling, and Trendbird sessions on global tech trends."
               ]
             }
           ]

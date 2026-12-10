@@ -1459,7 +1459,7 @@ const english = {
               "p": "When planners, designers and developers first work together as one team, the biggest obstacle is the communication cost that comes from differences in perspective and language between roles. To reduce it, I designed a three-week field meeting that combined soft-skill sessions, project retrospectives and shared insights."
             },
             {
-              "p": "The curriculum has three stages, Dot, Line and Shape, named to show how collaboration expands: a Dot Session to first understand each role, a Line Session where adjoining roles align their working language, and a Shape Session where one complete team builds a real product."
+              "p": "To show how collaboration expands, I designed a three-stage curriculum that moves from Dot (Dot Session), understanding each role, through Line (Line Session), aligning working language across roles, to Shape (Shape Session), entering a real hackathon as one complete team."
             },
             {
               "figures": [

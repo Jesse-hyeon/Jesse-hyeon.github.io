@@ -121,35 +121,6 @@ const english = {
           ]
         },
         {
-          "title": "Projects I did at T-LAB",
-          "heading": "Projects I did at T-LAB",
-          "blocks": [
-            {
-              "p": "In 2025 I took part, through the society, in projects for SK Siltron, SK hynix and SK On, and in the G-Star Startup Competition. Details are in the linked experiences below."
-            }
-          ]
-        },
-        {
-          "title": "ML study: time-series forecasting",
-          "heading": "ML study: time-series forecasting",
-          "blocks": [
-            {
-              "p": "I built forecasting fundamentals by working through the **future sales forecasting** case in a machine learning problem-solving textbook, and compared a range of models hands-on."
-            },
-            {
-              "list": [
-                "**Statistical:** ARIMA, SARIMA, auto ARIMA",
-                "**Boosting and tree-based:** LightGBM, XGBoost, CatBoost, K-means combination",
-                "**Quantum-inspired boosting:** QBoost",
-                "**Deep learning:** Transformer, Non-stationary Transformer"
-              ]
-            },
-            {
-              "p": "Later I forecast a variety of time series: **commodity prices**, **COMMAX item-level sales**, **health insurance claim counts by disease**, and **stock prices** in a side project."
-            }
-          ]
-        },
-        {
           "title": "Why I studied causal discovery",
           "heading": "Why I studied causal discovery",
           "blocks": [

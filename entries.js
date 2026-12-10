@@ -78,6 +78,7 @@ const entries = [
   },
   {
     "id": "sk-siltron",
+    "hideLinked": true,
     "group": "2025",
     "order": 2,
     "category": "project",

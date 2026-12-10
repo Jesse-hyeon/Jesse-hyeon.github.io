@@ -1164,11 +1164,6 @@ const korean = {
       "detailRole": "인과분석 설계, 변수 선정",
       "skills": ["PCMCI+", "LightGBM"],
       "domain": "반도체 웨이퍼, 수요 예측",
-      "source": {
-        "label": "Client",
-        "title": "SK 실트론",
-        "venue": "Impactive AI 데이터사이언스팀 · 월별 웨이퍼 수요량"
-      },
       "hero": {
         "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
         "width": 1764,

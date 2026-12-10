@@ -1164,11 +1164,6 @@ const english = {
       "detailRole": "Causal analysis, Feature selection",
       "skills": ["PCMCI+", "LightGBM"],
       "domain": "Silicon wafers, Demand forecasting",
-      "source": {
-        "label": "Client",
-        "title": "SK siltron",
-        "venue": "Impactive AI data science team · monthly wafer demand"
-      },
       "hero": {
         "src": "./assets/projects/sk-hynix-phase-1/framework.webp",
         "width": 1764,

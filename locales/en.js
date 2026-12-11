@@ -1585,7 +1585,7 @@ const english = {
               ]
             },
             {
-              "p": "I concluded that multi-item demand forecasting needs an evaluation scheme that reads NRMSE, MAE and sMAPE together in light of each item's scale, rather than relying on one metric."
+              "p": "This confirmed that multi-item demand forecasting needs an evaluation scheme that reads NRMSE, MAE and sMAPE together in light of each item's scale, rather than relying on one metric."
             }
           ]
         }

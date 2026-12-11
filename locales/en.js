@@ -692,13 +692,6 @@ const english = {
         "Python"
       ],
       "domain": "Semiconductors, DRAM prices",
-      "hero": {
-        "src": "./assets/projects/sk-hynix-phase-2/inventory-impact.webp",
-        "width": 2000,
-        "height": 1898,
-        "alt": "Chart overlaying quarterly DRAM price change (black line) with the inventory Impact Score (orange bars) from 2015 to 2025, annotated at 2021 Q1 and 2022 Q4–2023 Q2, above a table of market events compiled by practitioners.",
-        "caption": "Inventory Impact Score against actual price change. The table below lists market events compiled by practitioners, highlighting where the model's reading matches."
-      },
       "sections": [
         {
           "title": "The task",

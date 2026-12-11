@@ -692,13 +692,6 @@ const korean = {
         "Python"
       ],
       "domain": "반도체, DRAM 가격",
-      "hero": {
-        "src": "./assets/projects/sk-hynix-phase-2/inventory-impact.webp",
-        "width": 2000,
-        "height": 1898,
-        "alt": "2015년부터 2025년까지 분기별 DRAM 가격 변화율(검은 선)과 재고 변수의 Impact Score(주황 막대)를 겹친 차트. 2021 Q1, 2022 Q4–2023 Q2 구간에 해석이 달려 있고, 아래에 현업이 정리한 주요 시장 이벤트 표가 있다.",
-        "caption": "재고 변수의 Impact Score와 실제 가격 변화. 아래 표는 현업이 정리한 시장 이벤트로, 모델 해석과 시점이 맞는 구간을 표시했습니다."
-      },
       "sections": [
         {
           "title": "과제 설명",

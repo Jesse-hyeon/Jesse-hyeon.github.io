@@ -1480,23 +1480,15 @@ const english = {
               "p": "COMMAX makes smart home devices and intercoms. To reduce its overstock and shortages, the task was to forecast monthly shipments per item up to six months ahead from ten years of ERP shipment data. With 5,526 items, 69.6% of them short-lived ones with less than a year of actual shipments, modeling every item the same way was not workable."
             },
             {
-              "gallery": [
+              "figures": [
                 {
                   "src": "./assets/projects/commax/sales-duration.webp",
                   "width": 960,
                   "height": 978,
                   "alt": "Histograms of item counts by sales duration and by active sales months; 3,851 items (69.6%) had under a year of active months",
                   "caption": "Items by length of sales history (Korean labels)"
-                },
-                {
-                  "src": "./assets/projects/commax/adi-cv-matrix.webp",
-                  "width": 1280,
-                  "height": 665,
-                  "alt": "Quadrant chart splitting 4,673 items into Smooth, Erratic, Intermittent and Lumpy at ADI 1.34 and CV 0.49",
-                  "caption": "Demand pattern classification by ADI and CV (Korean labels)"
                 }
-              ],
-              "stretch": true
+              ]
             }
           ]
         },
@@ -1532,7 +1524,22 @@ const english = {
             },
             {
               "list": [
-                "**Demand pattern classification and target selection (ADI, CV):** I first filtered out discontinued items, items with short sales histories and items with no shipments in the last six months. I corrected inconsistent domestic and export labels using each item's main destination country, and focused on domestic items rather than export items with irregular bulk orders. I then classified forecasting difficulty by demand interval (ADI) and variability (CV²) into Smooth, Erratic, Intermittent and Lumpy. About half (49.7%) of active items were Lumpy, extreme in both intermittency and variability, so I excluded them and selected the priority items.",
+                "**Demand pattern classification and target selection (ADI, CV):** I first filtered out discontinued items, items with short sales histories and items with no shipments in the last six months. I corrected inconsistent domestic and export labels using each item's main destination country, and focused on domestic items rather than export items with irregular bulk orders. I then classified forecasting difficulty by demand interval and variability into Smooth, Erratic, Intermittent and Lumpy. About half of active items were Lumpy, extreme in both intermittency and variability, so I excluded them and selected the priority items."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/commax/adi-cv-matrix.webp",
+                  "width": 1280,
+                  "height": 665,
+                  "alt": "Quadrant chart splitting 4,673 items into Smooth, Erratic, Intermittent and Lumpy at ADI 1.34 and CV 0.49",
+                  "caption": "Demand pattern classification by ADI and CV (Korean labels)"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Distribution correction and multivariate features:** I log-transformed the target to reduce the training instability caused by extreme differences in volume between items. To lag, moving average, exponential moving average and volatility features from past shipments I added external variables such as KOSIS macro and construction indicators, exchange rates and an economic policy uncertainty index, for 184 candidates in total, and selected the key ones by XGBoost importance on a time-ordered training window.",
                 "**Time-series validation and multiple metrics:** I compared four tree-based models, LightGBM, XGBoost, CatBoost and Random Forest, on time-ordered training, validation and test windows. Since volumes differ greatly between items, I evaluated them on NRMSE, MAE, sMAPE and R² together rather than a single metric."
               ]

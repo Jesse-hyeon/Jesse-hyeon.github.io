@@ -1480,15 +1480,22 @@ const english = {
               "p": "COMMAX makes smart home devices and intercoms. To reduce its overstock and shortages, the task was to forecast monthly shipments per item up to six months ahead from ten years of ERP shipment data. With 5,526 items, 69.6% of them short-lived ones with less than a year of actual shipments, modeling every item the same way was not workable."
             },
             {
-              "figures": [
+              "gallery": [
                 {
-                  "src": "./assets/projects/commax/sales-overview.webp",
-                  "width": 2044,
-                  "height": 1002,
-                  "alt": "Histograms of item counts by sales duration and by active sales months; 3,851 items (69.6%) had under a year of active months",
-                  "caption": "Items by length of sales history (Korean labels)"
+                  "src": "./assets/projects/commax/headquarters.webp",
+                  "width": 1298,
+                  "height": 1314,
+                  "alt": "Exterior of the COMMAX building with its sign"
+                },
+                {
+                  "src": "./assets/projects/commax/sales-duration.webp",
+                  "width": 964,
+                  "height": 976,
+                  "alt": "Histograms of item counts by sales duration and by active sales months; 3,851 items (69.6%) had under a year of active months"
                 }
-              ]
+              ],
+              "caption": "COMMAX headquarters and items by length of sales history (Korean labels)",
+              "stretch": true
             }
           ]
         },

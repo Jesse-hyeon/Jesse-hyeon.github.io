@@ -1480,15 +1480,22 @@ const korean = {
               "p": "스마트홈과 인터폰 제조사인 코맥스의 재고 과잉과 부족을 줄이기 위해, 10년 치 ERP 출고 데이터를 바탕으로 품목별 월간 출고량을 최대 6개월 앞서 예측하는 과제였습니다. 전체 품목이 5,526개에 달하는 데다 실제 출고가 발생한 기간이 1년 미만인 단기 판매 품목이 69.6%를 차지해, 전 품목을 같은 방식으로 일괄 모델링하기 어려운 구조였습니다."
             },
             {
-              "figures": [
+              "gallery": [
                 {
-                  "src": "./assets/projects/commax/sales-overview.webp",
-                  "width": 2044,
-                  "height": 1002,
-                  "alt": "판매 지속기간과 활성 판매월 기준 품목 수 히스토그램. 활성 판매월 1년 미만 품목이 3,851개(69.6%)로 가장 많다",
-                  "caption": "판매 기간별 품목 분포"
+                  "src": "./assets/projects/commax/headquarters.webp",
+                  "width": 1298,
+                  "height": 1314,
+                  "alt": "COMMAX 간판이 달린 코맥스 사옥 외관"
+                },
+                {
+                  "src": "./assets/projects/commax/sales-duration.webp",
+                  "width": 964,
+                  "height": 976,
+                  "alt": "판매 지속기간과 활성 판매월 기준 품목 수 히스토그램. 활성 판매월 1년 미만 품목이 3,851개(69.6%)로 가장 많다"
                 }
-              ]
+              ],
+              "caption": "코맥스 사옥과 판매 기간별 품목 분포",
+              "stretch": true
             }
           ]
         },

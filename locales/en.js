@@ -747,7 +747,29 @@ const english = {
             },
             {
               "list": [
-                "**Parameters and sliding window:** setting pc_alpha too low drops the conditioning variables that block spurious correlations early on, which actually increases false positives (FP). I verified this by comparing edge counts and set it to 0.1. An expanding window over the whole period also mixed different market regimes and made edges disappear, so I used a five-year sliding window that covers the roughly four-year DRAM price cycle and meets the minimum sample size.",
+                "**Parameters and sliding window:** setting pc_alpha too low drops the conditioning variables that block spurious correlations early on, which actually increases false positives (FP). I verified this by comparing edge counts and set it to 0.1. In designing the window, I took into account the consistency throughout time assumption: the causal structure between variables at a given lag stays the same at every point in time. An expanding window over the whole period keeps only the edges that hold throughout, so as it grew and mixed different market regimes, the number of significant edges fell. To track the local causal structure, I therefore used a five-year sliding window that covers the roughly four-year DRAM price cycle and meets the minimum sample size."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/pc-alpha-edges.webp",
+                  "width": 1740,
+                  "height": 965,
+                  "alt": "Line chart comparing total edge count and edges connected to ASP at pc_alpha 0.05, 0.1, 0.2 and 0.3. Edges jump at 0.05 and stay low from 0.1 up.",
+                  "caption": "Edge counts by pc_alpha value"
+                },
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/edge-stability.webp",
+                  "width": 1557,
+                  "height": 727,
+                  "alt": "Line chart of the causal structure instability index and the number of significant edges from 2015 to 2025. Significant edges fall from about 500 to about 60.",
+                  "caption": "Fewer significant edges as the expanding window grows"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Stricter significance:** checking only the p-value at the MCI step can miss spurious links created by a common cause, so I counted a link as significant only if it had also survived the PC step as a parent candidate."
               ]
             },

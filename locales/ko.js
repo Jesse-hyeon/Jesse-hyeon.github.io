@@ -1443,9 +1443,9 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/inventory-lag-shift.webp",
+                  "src": "./assets/projects/sk-on/inventory-lag-shift.webp?v=2",
                   "width": 2000,
-                  "height": 985,
+                  "height": 1049,
                   "alt": "시차를 적용하기 전과 후를 나란히 비교한 선 그래프",
                   "caption": "시차 2를 적용하기 전과 후의 셀 재고와 출하"
                 }

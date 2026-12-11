@@ -1443,9 +1443,9 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/inventory-lag-shift.webp",
+                  "src": "./assets/projects/sk-on/inventory-lag-shift.webp?v=2",
                   "width": 2000,
-                  "height": 985,
+                  "height": 1049,
                   "alt": "Line charts comparing the series before and after applying the lag",
                   "caption": "Cell inventory and shipments before and after a lag of 2"
                 }

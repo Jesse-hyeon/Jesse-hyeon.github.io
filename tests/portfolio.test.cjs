@@ -83,7 +83,10 @@ function render(url, storage = new Map()) {
     },
     history: { replaceState(_, __, target) { location.href = new URL(target, location).href; } },
     requestAnimationFrame: callback => callback(),
-    window: { addEventListener(event, callback) { windowEvents[event] = callback; } },
+    window: {
+      addEventListener(event, callback) { windowEvents[event] = callback; },
+      removeEventListener(event, callback) { if (windowEvents[event] === callback) delete windowEvents[event]; },
+    },
   });
   for (const file of ["locales/ko.js", "locales/en.js", "entries.js", "app.js"]) {
     vm.runInContext(read(file), context);
@@ -185,7 +188,8 @@ test("Every activity opens its own factual detail page in both languages", () =>
     for (const record of records) {
       const detail = render("/detail.html?id=" + record.id + "&lang=" + language);
       assert(!detail.location.redirect, record.id + " must open its own page");
-      assert.equal(detail.document.querySelector(".detail-facts").children.length, 4);
+      // Detail pages show period and role only.
+      assert.equal(detail.document.querySelector(".detail-facts").children.length, 2);
       const expected = vm.runInContext("locales." + language + ".entries", detail.context)[record.id].title;
       assert(detail.main.textContent.includes(expected));
       assert(detail.main.textContent.includes(record.startDate.replace("-", ".")));

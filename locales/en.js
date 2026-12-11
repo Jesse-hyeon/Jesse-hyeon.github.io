@@ -1357,7 +1357,7 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/order-gap.webp?v=2",
+                  "src": "./assets/projects/sk-on/order-gap.webp?v=3",
                   "width": 1600,
                   "height": 918,
                   "alt": "Bar diagram showing that taking more than the plan causes a stockout and taking less causes overstock",

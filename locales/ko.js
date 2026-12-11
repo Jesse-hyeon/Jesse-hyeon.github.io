@@ -1357,7 +1357,7 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/order-gap.webp?v=2",
+                  "src": "./assets/projects/sk-on/order-gap.webp?v=3",
                   "width": 1600,
                   "height": 918,
                   "alt": "발주 계획보다 더 가져가면 재고 부족이, 덜 가져가면 재고 과잉이 생기는 것을 보여주는 막대 도식",

@@ -1900,16 +1900,16 @@ const english = {
                   "alt": "A participant in the event T-shirt seen from behind, facing the venue banners"
                 },
                 {
-                  "src": "./assets/projects/likelion/central-venue.webp",
-                  "width": 1068,
-                  "height": 801,
-                  "alt": "The Central Hackathon venue filled with participants at work"
+                  "src": "./assets/projects/likelion/central-hoodies.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "Group in matching hoodies seen from behind, facing the stage"
                 },
                 {
-                  "src": "./assets/projects/likelion/central-speaking.webp",
-                  "width": 1600,
-                  "height": 1202,
-                  "alt": "Speaking at the venue with a microphone and a tablet"
+                  "src": "./assets/projects/likelion/central-hall.webp",
+                  "width": 1384,
+                  "height": 1038,
+                  "alt": "The hackathon zone filled with hundreds of participants at work"
                 }
               ]
             }
@@ -2086,6 +2086,23 @@ const english = {
               "list": [
                 "**Round 3, final:** On the final stage among the top 10 teams, I presented a service demo and how it could be applied on site, answered the judges' questions, and we won the Top Excellence Award."
               ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/likelion/central-venue.webp",
+                  "width": 1068,
+                  "height": 801,
+                  "alt": "The Central Hackathon venue filled with participants at work"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-speaking.webp",
+                  "width": 1600,
+                  "height": 1202,
+                  "alt": "Speaking at the venue with a microphone and a tablet"
+                }
+              ],
+              "caption": "At the venue and presenting"
             }
           ]
         }

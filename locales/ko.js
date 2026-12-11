@@ -1900,16 +1900,16 @@ const korean = {
                   "alt": "행사 티셔츠를 입고 현장 현수막 앞에 선 뒷모습"
                 },
                 {
-                  "src": "./assets/projects/likelion/central-venue.webp",
-                  "width": 1068,
-                  "height": 801,
-                  "alt": "참가자들이 가득 모여 작업 중인 중앙해커톤 행사장"
+                  "src": "./assets/projects/likelion/central-hoodies.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "후드티를 입은 참가자들이 무대를 향해 선 단체 뒷모습"
                 },
                 {
-                  "src": "./assets/projects/likelion/central-speaking.webp",
-                  "width": 1600,
-                  "height": 1202,
-                  "alt": "마이크와 태블릿을 들고 현장에서 발언하는 모습"
+                  "src": "./assets/projects/likelion/central-hall.webp",
+                  "width": 1384,
+                  "height": 1038,
+                  "alt": "수백 명의 참가자가 작업 중인 해커톤존 전경"
                 }
               ]
             }
@@ -2086,6 +2086,23 @@ const korean = {
               "list": [
                 "**3차 최종 본선:** 상위 10개 팀이 겨루는 최종 무대에서 서비스 시연과 현장 적용 가능성을 발표하고 심사위원 질의에 대응해 최우수상을 받았습니다."
               ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/likelion/central-venue.webp",
+                  "width": 1068,
+                  "height": 801,
+                  "alt": "참가자들이 가득 모여 작업 중인 중앙해커톤 행사장"
+                },
+                {
+                  "src": "./assets/projects/likelion/central-speaking.webp",
+                  "width": 1600,
+                  "height": 1202,
+                  "alt": "마이크와 태블릿을 들고 현장에서 발언하는 모습"
+                }
+              ],
+              "caption": "중앙해커톤 현장과 발표"
             }
           ]
         }

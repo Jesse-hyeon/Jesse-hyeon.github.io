@@ -807,7 +807,29 @@ const english = {
             },
             {
               "list": [
-                "**Tracking the trend from past causal structure alone:** even after removing contemporaneous links and the price's own autocorrelation, so that only the causal structure of past external variables remained, the model followed the rising and falling phases of actual ASP QoQ reliably. Expanding from 6 to 50 variables made it track sharp swings more precisely.",
+                "**Tracking the trend from past causal structure alone:** even after removing contemporaneous links and the price's own autocorrelation, so that only the causal structure of past external variables remained, the model followed the rising and falling phases of actual ASP QoQ reliably. Expanding from 6 to 50 variables made it track sharp swings more precisely."
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/impact-5-vars.webp",
+                  "width": 1800,
+                  "height": 906,
+                  "alt": "Net Impact Score against ASP QoQ, with a stacked chart by category, using 5 variables. The score stays at zero in most quarters.",
+                  "caption": "With 5 variables"
+                },
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/impact-50-vars.webp",
+                  "width": 1800,
+                  "height": 906,
+                  "alt": "Net Impact Score against ASP QoQ, with a stacked chart by category, using 50 variables. The score follows the rising and falling phases of price.",
+                  "caption": "With 50 variables"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Cross-checking against practitioners' answers:** I compared the model's Impact Scores with practitioners' quarterly market events (Huawei sanctions, pandemic supply bottlenecks, production cuts by the three major memory makers, the take-off of AI demand and so on) and their answers on which category drove price. In about 70% of the quarters with a significant signal, the direction of the push matched their judgment. In the slump from Q3 2022 to Q1 2023 in particular, inventory and macro factors were both correctly captured as pulling prices down."
               ]
             },

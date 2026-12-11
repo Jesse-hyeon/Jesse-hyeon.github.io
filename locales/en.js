@@ -1588,15 +1588,6 @@ const english = {
               "p": "I concluded that multi-item demand forecasting needs an evaluation scheme that reads NRMSE, MAE and sMAPE together in light of each item's scale, rather than relying on one metric."
             }
           ]
-        },
-        {
-          "title": "Lessons",
-          "heading": "Lessons: what to decide before the model",
-          "blocks": [
-            {
-              "p": "Setting **criteria for which items are predictable** came before improving accuracy."
-            }
-          ]
         }
       ]
     },

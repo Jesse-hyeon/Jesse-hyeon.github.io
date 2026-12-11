@@ -1472,11 +1472,6 @@ const korean = {
       "detailRole": "데이터 분석, 모델링",
       "skills": ["LightGBM", "XGBoost"],
       "domain": "스마트홈 기기, 수요 예측",
-      "source": {
-        "label": "Client",
-        "title": "COMMAX",
-        "venue": "Impactive AI 데이터사이언스팀 · 품목별 월간 출고량"
-      },
       "sections": [
         {
           "title": "과제",

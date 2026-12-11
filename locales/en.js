@@ -1472,11 +1472,6 @@ const english = {
       "detailRole": "Data analysis, Modeling",
       "skills": ["LightGBM", "XGBoost"],
       "domain": "Smart home devices, Demand forecasting",
-      "source": {
-        "label": "Client",
-        "title": "COMMAX",
-        "venue": "Impactive AI Data Science team · Monthly shipments by item"
-      },
       "sections": [
         {
           "title": "Problem",

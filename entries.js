@@ -107,7 +107,8 @@ const entries = [
     "startDate": "2025-10",
     "endDate": "2025-11",
     "parentId": "impactive-internship",
-    "detail": true
+    "detail": true,
+    "hideLinked": true
   },
   {
     "id": "likelion-leadership",

@@ -712,38 +712,36 @@ const english = {
           ]
         },
         {
-          "title": "Model setup",
-          "heading": "Model setup: allowing for causes we cannot see",
+          "title": "Method design",
           "blocks": [
+            {
+              "subheading": "Causal discovery design: modeling hidden causes and regime changes"
+            },
+            {
+              "p": "In the real semiconductor market it is hard to observe every variable that affects price, and the causal structure itself changes over time. I examined these statistical assumptions and designed the analysis pipeline around them."
+            },
             {
               "list": [
-                "**Chose LPCMCI:** not every cause of DRAM prices is observed, so I used LPCMCI, which allows hidden common causes and relaxes the causal sufficiency assumption.",
-                "**pc_alpha = 0.1:** set too low, the conditioning variables that block spurious links drop out first and false positives rise; I confirmed this by comparing edge counts.",
-                "**20-quarter sliding window:** five years covers the roughly four-year price cycle and the minimum sample size, so the causal structure can be tracked as it shifts.",
-                "**Stricter significance:** instead of relying on the MCI p-value alone, I kept only links that also survived the PC step as parent candidates, filtering out links created by a common cause."
+                "**Same-level variables, grouped by category:** I kept variables at one level of aggregation so that total demand and its segments (PC, server, mobile and so on) would not mix and create duplicate causal links. Because demand alone cannot fully explain price movements, I also expanded step by step from 6 to 50 variables covering supply, inventory and macro indicators, and sorted them into five groups so that influence could be compared consistently across categories.",
+                "**Adopted LPCMCI:** because unobserved common causes may exist, I used LPCMCI, which relaxes the causal sufficiency assumption and also expresses uncertainty about edge direction.",
+                "**Parameters and sliding window:** setting pc_alpha too low drops the conditioning variables that block spurious correlations early on, which actually increases false positives (FP). I verified this by comparing edge counts and set it to 0.1. An expanding window over the whole period also mixed different market regimes and made edges disappear, so I used a five-year sliding window that covers the roughly four-year DRAM price cycle and meets the minimum sample size.",
+                "**Stricter significance:** checking only the p-value at the MCI step can miss spurious links created by a common cause, so I counted a link as significant only if it had also survived the PC step as a parent candidate."
               ]
-            }
-          ]
-        },
-        {
-          "title": "Impact Score",
-          "heading": "Impact Score: reading the push, not just the sign",
-          "blocks": [
+            },
             {
-              "p": "A causal coefficient alone could only say that supply and price move in opposite directions. It could not say whether supply actually **pushed prices up or down** in a given quarter."
+              "subheading": "Impact Score: quantifying how hard a factor pushed price, not just its direction"
+            },
+            {
+              "p": "A causal coefficient only gives the direction of a relationship, such as \"supply and price move in opposite directions\". It was hard to tell whether supply actually pushed prices up or down in a particular quarter. To solve this, I borrowed the idea of historical decomposition from econometrics and designed the Impact Score, which works on top of the causal structure validated by LPCMCI."
             },
             {
               "quote": "Impact Score = causal strength × Z(change in the cause at t − lag)"
             },
             {
               "list": [
-                "Borrowed historical decomposition from the SVAR literature, but decomposed only along the structure LPCMCI had validated.",
-                "Standardized **within each window** rather than over the full period, so the factor that mattered most at a turning point stands out.",
-                "Summed upward and downward pushes **separately**, so opposing factors no longer cancel into a single direction."
+                "**Normalization within each window:** I z-normalized each cause's change within each sliding window rather than over the full period, which picks up the factor that mattered most at a regime shift.",
+                "**Upward and downward pushes summed separately:** simply adding up the variables in a category let positive and negative effects cancel out, leaving only one direction. Summing upward and downward pushes separately shows the opposing pressures in the market at the same time."
               ]
-            },
-            {
-              "p": "In the 2018 Q1–2022 Q4 window, for example, inventory had a causal strength of −0.661 and a three-quarter-lagged change of +1.03σ, giving an Impact Score of −0.674: **rising inventory pulled prices down**."
             }
           ]
         },

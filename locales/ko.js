@@ -2028,7 +2028,7 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/eoulrim/prototype-vs-design.webp",
+                  "src": "./assets/projects/eoulrim/prototype-vs-design.webp?v=2",
                   "width": 2000,
                   "height": 951,
                   "alt": "수산물 등록 화면의 프로토타입과 완성된 디자인 비교",

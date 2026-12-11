@@ -2028,7 +2028,7 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/eoulrim/prototype-vs-design.webp",
+                  "src": "./assets/projects/eoulrim/prototype-vs-design.webp?v=2",
                   "width": 2000,
                   "height": 951,
                   "alt": "The seafood registration screen as a prototype and as the finished design",

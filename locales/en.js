@@ -2663,7 +2663,7 @@ const english = {
           "heading": "Key output",
           "blocks": [
             {
-              "p": "The planning track led my teammates and me to start **Groom**, a sheet music manager."
+              "p": "The planning track led my teammates and me to start **Groom**, a sheet music manager. It has since grown into a service with more than 20 teams signed up, and we still run it today."
             },
             {
               "figures": [

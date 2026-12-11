@@ -878,7 +878,7 @@ const english = {
               ]
             },
             {
-              "p": "I also identified the limits of the current method and what to do next."
+              "p": "I also laid out the limits of the current method and the next steps."
             },
             {
               "list": [

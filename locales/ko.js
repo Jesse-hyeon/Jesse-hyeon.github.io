@@ -1482,9 +1482,9 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/commax/sales-duration.webp",
-                  "width": 960,
-                  "height": 978,
+                  "src": "./assets/projects/commax/sales-overview.webp",
+                  "width": 2044,
+                  "height": 1002,
                   "alt": "판매 지속기간과 활성 판매월 기준 품목 수 히스토그램. 활성 판매월 1년 미만 품목이 3,851개(69.6%)로 가장 많다",
                   "caption": "판매 기간별 품목 분포"
                 }

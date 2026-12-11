@@ -1482,9 +1482,9 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/commax/sales-duration.webp",
-                  "width": 960,
-                  "height": 978,
+                  "src": "./assets/projects/commax/sales-overview.webp",
+                  "width": 2044,
+                  "height": 1002,
                   "alt": "Histograms of item counts by sales duration and by active sales months; 3,851 items (69.6%) had under a year of active months",
                   "caption": "Items by length of sales history (Korean labels)"
                 }

@@ -1708,13 +1708,7 @@ const english = {
           "title": "About Like Lion",
           "blocks": [
             {
-              "p": "Like Lion is Korea's largest IT startup club network, with some 2,000 students from 58 universities taking part each year."
-            },
-            {
-              "list": [
-                "As of May 2024, more than 12,000 university students had taken part and built 1,800 services.",
-                "Over the past 12 years it has produced many startups, including Banksalad, Jasoseol.com and SentBe."
-              ]
+              "p": "Like Lion is Korea's largest university club network for IT startups, with about 2,300 students from 80 universities taking part each year. As of 2026, more than 15,000 students had participated and built over 2,300 services, and since its launch in 2013 it has produced many startups, including Banksalad, Jasoseol.com and SentBe."
             }
           ]
         },

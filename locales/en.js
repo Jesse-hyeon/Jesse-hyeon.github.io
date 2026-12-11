@@ -1504,7 +1504,31 @@ const english = {
           "title": "Method design",
           "blocks": [
             {
-              "p": "Because demand patterns and shipment volumes varied widely across thousands of items, I designed three steps, from diagnosing which items were forecastable before modeling through to the evaluation criteria."
+              "p": "Because demand patterns and shipment volumes varied widely across thousands of items, I designed four steps, from diagnosing which items were forecastable before modeling through to the evaluation criteria."
+            },
+            {
+              "list": [
+                "**EDA:** Before modeling, I explored ten years of shipment data: volume distribution, each item's sales period and share of active months, yearly and monthly trends, concentration by product group and time-series decomposition. This showed a strongly right-skewed structure, with shipments concentrated in a few top items and categories, and the decomposition revealed a long-term decline and a clear yearly pattern (a February low, a March rebound and a December peak), which guided preprocessing and feature design."
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/commax/seasonal-decomposition.webp",
+                  "width": 2012,
+                  "height": 800,
+                  "alt": "Time-series decomposition of monthly shipments into trend and seasonal effect, with a February low and a December peak",
+                  "caption": "Time-series decomposition of monthly shipments (Korean labels)"
+                },
+                {
+                  "src": "./assets/projects/commax/monthly-shipments.webp",
+                  "width": 1964,
+                  "height": 522,
+                  "alt": "Bar charts of monthly shipments from 2022 to 2025",
+                  "caption": "Monthly shipments over the last four years (Korean labels)"
+                }
+              ],
+              "stretch": true
             },
             {
               "list": [

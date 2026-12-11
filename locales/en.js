@@ -830,7 +830,7 @@ const english = {
             },
             {
               "list": [
-                "**Cross-checking against practitioners' answers:** I compared the model's Impact Scores with practitioners' quarterly market events (Huawei sanctions, pandemic supply bottlenecks, production cuts by the three major memory makers, the take-off of AI demand and so on) and their answers on which category drove price. In about 70% of the quarters with a significant signal, the direction of the push matched their judgment. In the slump from Q3 2022 to Q1 2023 in particular, inventory and macro factors were both correctly captured as pulling prices down."
+                "**Cross-checking against practitioners' answers:** I compared the model's Impact Scores with practitioners' quarterly market events and their answers on which category drove price. In about 70% of the quarters with a significant signal, the direction of the push matched their judgment. In the slump from Q3 2022 to Q1 2023 in particular, inventory and macro factors were both correctly captured as pulling prices down."
               ]
             },
             {

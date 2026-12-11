@@ -2026,6 +2026,17 @@ const english = {
               "p": "With AI tools advancing quickly, I judged that building a working screen first, testing it and revising fast would be far more effective than writing long planning documents and handing them off stage by stage. As the team's PM, I led the work from field research through planning, prototyping, CNN model development and the final presentation, and applied a new way of collaborating that suits the times directly to the hackathon."
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/prototype-vs-design.webp",
+                  "width": 2000,
+                  "height": 951,
+                  "alt": "The seafood registration screen as a prototype and as the finished design",
+                  "caption": "Prototype (left) and finished design (right)"
+                }
+              ]
+            },
+            {
               "list": [
                 "**From a sequential process to prototype first:** In the usual sequential process (idea → planning → design → development → release), changes cost more the later they come. We switched to idea → prototype → first release → design and development refinement → final release, and got actively involved in each other's work across roles, from planning through design.",
                 "**Working screens instead of feature specs:** Instead of handing over feature specifications and static wireframes covered in text notes, I used AI tools to build a clickable frontend prototype first and shared that. Teammates did not have to get from zero to one from a blank page; they could check a screen running locally and go straight to refining the design and starting development."

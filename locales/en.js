@@ -2645,14 +2645,14 @@ const english = {
                   "width": 1600,
                   "height": 1067,
                   "alt": "Handong Like Lion members at the Portfolio Project Festival",
-                  "caption": "Handong Like Lion Portfolio Project Festival"
+                  "caption": "Portfolio Project Festival"
                 },
                 {
                   "src": "./assets/projects/likelion/hackathon-wide.webp",
                   "width": 1600,
                   "height": 1067,
-                  "alt": "Participants at the 12th anniversary hackathon",
-                  "caption": "Like Lion 12th Anniversary Hackathon"
+                  "alt": "Participants at the 12th cohort Central Hackathon",
+                  "caption": "12th Cohort Central Hackathon"
                 }
               ]
             }

@@ -2645,14 +2645,14 @@ const korean = {
                   "width": 1600,
                   "height": 1067,
                   "alt": "포트폴리오 프로젝트 페스티벌에 모인 한동대 멋쟁이사자처럼 구성원들",
-                  "caption": "한동대 멋쟁이사자처럼 포트폴리오 프로젝트 페스티벌"
+                  "caption": "포트폴리오 프로젝트 페스티벌"
                 },
                 {
                   "src": "./assets/projects/likelion/hackathon-wide.webp",
                   "width": 1600,
                   "height": 1067,
-                  "alt": "12주년 기념 해커톤 현장에서 모인 참가자들",
-                  "caption": "멋쟁이사자처럼 12주년 기념 해커톤"
+                  "alt": "12기 중앙해커톤 현장에서 모인 참가자들",
+                  "caption": "12기 중앙해커톤"
                 }
               ]
             }

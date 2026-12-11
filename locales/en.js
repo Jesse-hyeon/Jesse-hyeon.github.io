@@ -850,6 +850,17 @@ const english = {
               ]
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/demand-supply-impact.webp",
+                  "width": 1800,
+                  "height": 777,
+                  "alt": "Stacked bars of quarterly demand (green) and supply (red) Impact Scores from 2015 to 2026, with actual ASP QoQ as a line. Supply bars are large in both rising and falling phases.",
+                  "caption": "Demand and supply Impact Scores against actual ASP QoQ"
+                }
+              ]
+            },
+            {
               "subheading": "Detecting structural change and setting the next steps"
             },
             {

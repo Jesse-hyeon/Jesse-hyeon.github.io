@@ -850,6 +850,17 @@ const korean = {
               ]
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/demand-supply-impact.webp",
+                  "width": 1800,
+                  "height": 777,
+                  "alt": "2015년부터 2026년까지 분기별 수요(녹색)와 공급(빨간색)의 Impact Score를 누적 막대로, 실제 ASP QoQ를 선으로 그린 차트. 상승과 하락 구간에서 공급 막대가 크게 나타난다.",
+                  "caption": "수요와 공급의 Impact Score와 실제 ASP QoQ"
+                }
+              ]
+            },
+            {
               "subheading": "구조 변화 탐지와 후속 고도화 방향 도출"
             },
             {

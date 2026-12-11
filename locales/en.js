@@ -836,7 +836,7 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-2/expert-validation.webp",
+                  "src": "./assets/projects/sk-hynix-phase-2/expert-validation.webp?v=2",
                   "width": 1800,
                   "height": 2550,
                   "alt": "Top: inventory Impact Score against actual price change, annotated for three periods. Middle: market events compiled by practitioners. Bottom: practitioners' answers against per-category Impact Scores from 2020 Q1 to 2024 Q1, with matching directions highlighted in yellow.",
@@ -864,7 +864,7 @@ const english = {
               "subheading": "Detecting structural change and setting the next steps"
             },
             {
-              "p": "I quantified how much the causal structure moved by computing the Jaccard similarity of the sets of causal edges into DRAM price across windows. Similarity fell close to zero when the market turned from rising to falling, which captured the structural change clearly. The continued change after 2024 suggested that new factors such as AI demand, which the existing five indicator groups could not easily explain, had come into play."
+              "p": "I quantified how much the causal structure moved by computing the Jaccard similarity of the sets of causal edges into DRAM price across windows. Similarity fell close to zero when the market turned from rising to falling, which captured the structural change clearly. The continued change after 2024 showed that new factors such as AI demand, which the existing five indicator groups cannot easily explain, are at work."
             },
             {
               "figures": [

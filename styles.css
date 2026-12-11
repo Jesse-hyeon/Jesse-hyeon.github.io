@@ -323,6 +323,8 @@ html { scrollbar-color: var(--line) transparent; }
 .article-quote { margin: 20px 0; padding: 4px 0 4px 18px; border-left: 2px solid var(--line); font-size: 1rem; line-height: 1.8; color: var(--ink); word-break: keep-all; }
 .article-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; }
 .article-gallery .article-figure { margin: 0; }
+.article-gallery--stretch .article-figure { display: flex; flex-direction: column; }
+.article-gallery--stretch .article-figure-frame { flex: 1; display: flex; align-items: center; background: #fff; }
 /* Charts of differing shapes share one box size, shown whole rather than cropped. */
 .article-gallery--even .article-figure img { aspect-ratio: 2 / 1; object-fit: contain; background: #fff; }
 .article-gallery > figcaption { grid-column: 1 / -1; text-align: center; font-size: 0.75rem; line-height: 1.6; color: var(--muted); word-break: keep-all; }

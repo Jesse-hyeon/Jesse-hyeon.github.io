@@ -323,6 +323,8 @@ function articleSection(block, number, numbered) {
     else if (item.gallery) {
       // A shared caption makes the whole row one numbered figure.
       const gallery = element(item.caption ? "figure" : "div", item.even ? "article-gallery article-gallery--even" : "article-gallery");
+      // Differently shaped images share one frame height, so their captions line up.
+      if (item.stretch) gallery.className += " article-gallery--stretch";
       const before = figureCount;
       for (const image of item.gallery) gallery.append(articleFigure(image));
       if (item.caption) {

@@ -1937,7 +1937,7 @@ const english = {
           "title": "Problem definition",
           "blocks": [
             {
-              "p": "The theme of the Like Lion Central Hackathon, which drew some 250 teams from across the country, was \"Connect the local economy and daily life with AI.\" We judged that AI is more of a Technology Push, where a new technology opens a market, than a Market Pull, where existing demand leads it, so local people would struggle to define their needs first. We therefore explored which AI capabilities we could build while choosing seafood auctions, a domain with a strong local character, and dug into the problems on site ourselves."
+              "p": "The theme of the Like Lion Central Hackathon, which drew some 250 teams from across the country, was \"Connect the local economy and daily life with AI.\" We judged that AI is more of a Technology Push, where a new technology opens a market, than a Market Pull, where existing demand leads it, so local people would struggle to define their needs first. We therefore explored which AI capabilities we could build while choosing seafood auctions, a domain that strongly reflects the local character of Pohang, and dug into the problems on site ourselves."
             },
             {
               "gallery": [

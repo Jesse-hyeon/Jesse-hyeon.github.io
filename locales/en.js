@@ -2043,6 +2043,21 @@ const english = {
               ]
             }
           ]
+        },
+        {
+          "title": "Award",
+          "blocks": [
+            {
+              "p": "At the Central Hackathon, which drew some 250 teams from across the country, we went through three rounds of judging and won the Top Excellence Award, placing second overall. As the team's presenter, I led everything from the 60-second pitch to the final presentation and Q&A."
+            },
+            {
+              "list": [
+                "**Round 1, AI screening:** Teams advancing to the next stage were selected on the completeness of the service plan and the working product.",
+                "**Round 2, 60-second pitch:** In a short slot, I condensed the problem we found through early-morning field checks at Jukdo Market and the core of our AI quality check solution, which put us in the top 10.",
+                "**Round 3, final:** On the final stage among the top 10 teams, I presented a service demo and how it could be applied on site, answered the judges' questions, and we won the Top Excellence Award."
+              ]
+            }
+          ]
         }
       ],
       "related": [

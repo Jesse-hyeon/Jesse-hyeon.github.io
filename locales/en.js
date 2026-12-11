@@ -2084,7 +2084,7 @@ const english = {
             },
             {
               "list": [
-                "**Round 3, final:** On the final stage among the top 10 teams, I presented a service demo and how it could be applied on site, answered the judges' questions, and we won the Top Excellence Award."
+                "**Round 3, final:** On the final stage among the top 10 teams, I presented a service demo and how it could be applied on site, and we won the Top Excellence Award."
               ]
             },
             {

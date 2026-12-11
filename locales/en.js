@@ -867,6 +867,17 @@ const english = {
               "p": "I quantified how much the causal structure moved by computing the Jaccard similarity of the sets of causal edges into DRAM price across windows. Similarity fell close to zero when the market turned from rising to falling, which captured the structural change clearly. The continued change after 2024 suggested that new factors such as AI demand, which the existing five indicator groups could not easily explain, had come into play."
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/jaccard-similarity.webp",
+                  "width": 1800,
+                  "height": 655,
+                  "alt": "Jaccard similarity of the causal structure between windows from 2015 to 2026, with actual ASP QoQ and edge count. Similarity drops to zero around regime changes and swings often after mid-2023.",
+                  "caption": "Jaccard similarity of the causal structure between windows"
+                }
+              ]
+            },
+            {
               "p": "I also identified the limits of the current method and what to do next."
             },
             {

@@ -780,7 +780,15 @@ const korean = {
               "p": "기존 인과계수만으로는 \"공급과 가격은 반대로 움직인다\"는 관계 방향만 알 수 있을 뿐, 특정 분기에 공급이 실제로 가격을 끌어올렸는지 끌어내렸는지 해석하기 어려웠습니다. 이를 해결하기 위해 계량경제학의 Historical Decomposition 개념을 차용해, LPCMCI가 검증한 인과 구조 위에서 작동하는 Impact Score를 직접 설계했습니다."
             },
             {
-              "quote": "Impact Score = 인과강도 × Z(원인 변수의 t−lag 시점 변화량)"
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/impact-score-example.webp",
+                  "width": 1040,
+                  "height": 1070,
+                  "alt": "Impact Score 계산 예시. 인과강도 0.849에 lag 1 시점 거시 변화량의 Z값을 곱하는 수식과, 그 근거가 되는 간선 결과표 및 20분기 윈도우의 변화량 표.",
+                  "caption": "Impact Score 계산 예시"
+                }
+              ]
             },
             {
               "list": [

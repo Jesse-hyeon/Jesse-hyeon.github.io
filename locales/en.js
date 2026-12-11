@@ -780,7 +780,15 @@ const english = {
               "p": "A causal coefficient only gives the direction of a relationship, such as \"supply and price move in opposite directions\". It was hard to tell whether supply actually pushed prices up or down in a particular quarter. To solve this, I borrowed the idea of historical decomposition from econometrics and designed the Impact Score, which works on top of the causal structure validated by LPCMCI."
             },
             {
-              "quote": "Impact Score = causal strength × Z(change in the cause at t − lag)"
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/impact-score-example.webp",
+                  "width": 1040,
+                  "height": 1070,
+                  "alt": "Worked example of the Impact Score: the causal strength of 0.849 multiplied by the z-score of the lag-1 macro change, with the edge result table and the 20-quarter window of changes behind it.",
+                  "caption": "Worked example of the Impact Score (Korean labels)"
+                }
+              ]
             },
             {
               "list": [

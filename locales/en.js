@@ -2664,6 +2664,17 @@ const english = {
           "blocks": [
             {
               "p": "The planning track led my teammates and me to start **Groom**, a sheet music manager."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/landing.webp",
+                  "width": 1600,
+                  "height": 1587,
+                  "alt": "Groom landing page with a preview of the sheet music editor and an introduction to the service",
+                  "caption": "Groom landing page"
+                }
+              ]
             }
           ]
         }

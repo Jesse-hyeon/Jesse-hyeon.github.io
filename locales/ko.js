@@ -2664,6 +2664,17 @@ const korean = {
           "blocks": [
             {
               "p": "기획 트랙 활동을 계기로 팀원들과 악보 관리 서비스 **Groom**을 시작했습니다."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/landing.webp",
+                  "width": 1600,
+                  "height": 1587,
+                  "alt": "Groom 랜딩페이지 화면. 악보 편집 기능 미리보기와 서비스 소개",
+                  "caption": "Groom 랜딩페이지"
+                }
+              ]
             }
           ]
         }

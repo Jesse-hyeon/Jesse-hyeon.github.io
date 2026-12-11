@@ -701,21 +701,13 @@ const english = {
       },
       "sections": [
         {
-          "title": "Brief",
-          "heading": "Brief: a forecast that explains why",
+          "title": "The task",
           "blocks": [
             {
-              "p": "Phase 2 aimed for a DRAM price outlook on par with external market research. Alongside numeric targets, **market reasoning was a hard requirement**."
+              "p": "Following Phase 1, the goal of the Phase 2 PoC was to build a DRAM price outlook system on par with external market research. Alongside quantitative targets of 95% direction accuracy and 4% error one quarter ahead, and 75% direction accuracy and 10% error two quarters ahead, it required market reasoning that practitioners could use as is."
             },
             {
-              "list": [
-                "**One quarter ahead:** 95% direction accuracy, 4% error",
-                "**Two quarters ahead:** 75% direction accuracy, 10% error",
-                "**Qualitative bar:** market reasoning practitioners can use as is"
-              ]
-            },
-            {
-              "p": "The team ran forecasting work (separate trend, direction and turning-point models) in parallel with causal structure analysis. I owned the **causal structure track**, from method design through visualization to validation with practitioners."
+              "p": "We ran two tracks in parallel: improving the forecasting models, which learned trend, direction and turning points separately, and analyzing the causal structure. I took the causal structure track and led it end to end: variable structure design, causal discovery modeling, devising our own interpretation metric, visualization, and validation against practitioners' answers."
             }
           ]
         },

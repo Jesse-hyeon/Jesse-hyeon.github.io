@@ -741,7 +741,7 @@ const korean = {
                   "width": 1800,
                   "height": 1797,
                   "alt": "위: 숨은 변수 L이 있는 DAG와, 이를 방향 불확실성 기호(흰색 원)로 표현한 PAG. 아래: 같은 데이터에 PCMCI+와 LPCMCI를 적용한 인과 그래프. LPCMCI 결과에는 흰색 점으로 불확실성이 표시된다.",
-                  "caption": "DAG와 PAG의 차이(위), PCMCI+와 LPCMCI 결과 비교(아래)"
+                  "caption": "PCMCI+와 LPCMCI 결과 비교"
                 }
               ]
             },

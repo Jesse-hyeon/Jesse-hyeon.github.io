@@ -741,7 +741,7 @@ const english = {
                   "width": 1800,
                   "height": 1797,
                   "alt": "Top: a DAG with latent variables L, and the PAG that expresses it with uncertain edge ends drawn as open circles. Bottom: causal graphs from PCMCI+ and LPCMCI, where LPCMCI marks uncertainty with white dots.",
-                  "caption": "DAG vs. PAG (top) and PCMCI+ vs. LPCMCI results (bottom; Korean labels)"
+                  "caption": "PCMCI+ vs. LPCMCI results (Korean labels)"
                 }
               ]
             },

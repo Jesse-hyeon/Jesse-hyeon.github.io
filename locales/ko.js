@@ -751,7 +751,7 @@ const korean = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/sk-hynix-phase-2/pc-alpha-edges.webp",
                   "width": 1740,
@@ -766,7 +766,8 @@ const korean = {
                   "alt": "2015년부터 2025년까지 인과 구조의 불안정성 지수와 유의 간선 수를 나타낸 선 그래프. 유의 간선 수가 약 500개에서 약 60개로 줄어든다.",
                   "caption": "Expanding 윈도우 확장에 따른 유의 간선 수 감소"
                 }
-              ]
+              ],
+              "stretch": true
             },
             {
               "list": [

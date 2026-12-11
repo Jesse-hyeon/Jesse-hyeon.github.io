@@ -751,7 +751,7 @@ const english = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/sk-hynix-phase-2/pc-alpha-edges.webp",
                   "width": 1740,
@@ -766,7 +766,8 @@ const english = {
                   "alt": "Line chart of the causal structure instability index and the number of significant edges from 2015 to 2025. Significant edges fall from about 500 to about 60.",
                   "caption": "Fewer significant edges as the expanding window grows"
                 }
-              ]
+              ],
+              "stretch": true
             },
             {
               "list": [

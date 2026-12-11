@@ -1553,7 +1553,7 @@ const english = {
                   "caption": "Shipment distribution before and after log transformation (Korean labels)"
                 },
                 {
-                  "src": "./assets/projects/commax/feature-importance.webp",
+                  "src": "./assets/projects/commax/feature-importance.webp?v=2",
                   "width": 1780,
                   "height": 945,
                   "alt": "Bar chart of the top 30 XGBoost feature importances and a donut chart of time-series versus KOSIS variables",
@@ -1570,11 +1570,22 @@ const english = {
           ]
         },
         {
-          "title": "Results",
-          "heading": "Results: about 17% better than baseline",
+          "title": "Validation results",
           "blocks": [
             {
-              "p": "On the top suitable items, NRMSE fell from **0.41 to 0.34**, meeting the target. Low-volume and spiky items remained hard to forecast."
+              "p": "On the group of top items suited to modeling, the dedicated model lowered NRMSE from a 0.41 baseline to 0.34, about 17% better, meeting the target of 0.35 or less. R² also rose from 0.07 to 0.31, and feature importance showed that, along with past shipment indicators, KOSIS domestic macro indicators were closely associated with domestic shipments."
+            },
+            {
+              "p": "Comparing forecasts item by item showed that when shipment volumes and patterns vary widely, judging a model by a single metric is badly misleading, and I presented this as a key point in the final presentation."
+            },
+            {
+              "list": [
+                "**sMAPE spikes at low volumes:** a low-volume item followed the actual trend reasonably well, with MAE 25.3 and NRMSE 0.45, yet where shipments approached zero a small error over a small denominator pushed sMAPE up to 84.6%.",
+                "**Metrics reversing with scale:** an item shipping several hundred units a month had a far larger MAE of 189.2, yet its large denominator gave an sMAPE of 46.5%, nearly half."
+              ]
+            },
+            {
+              "p": "I concluded that multi-item demand forecasting needs an evaluation scheme that reads NRMSE, MAE and sMAPE together in light of each item's scale, rather than relying on one metric."
             }
           ]
         },

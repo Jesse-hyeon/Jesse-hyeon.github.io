@@ -1469,7 +1469,7 @@ const korean = {
     "commax-demand-forecasting": {
       "title": "COMMAX 수요예측",
       "summary": "수요 패턴 기반 예측 가능 품목 선별 및 월간 출고량 예측 모델 구축",
-      "detailRole": "단독 수행, 분석부터 발표까지",
+      "detailRole": "데이터 분석, 모델링",
       "skills": ["LightGBM", "XGBoost"],
       "domain": "스마트홈 기기, 수요 예측",
       "source": {

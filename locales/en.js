@@ -1469,7 +1469,7 @@ const english = {
     "commax-demand-forecasting": {
       "title": "COMMAX Demand Forecasting",
       "summary": "Selected forecastable items based on demand patterns and built monthly shipment forecasting models",
-      "detailRole": "Solo, analysis through presentation",
+      "detailRole": "Data analysis, Modeling",
       "skills": ["LightGBM", "XGBoost"],
       "domain": "Smart home devices, Demand forecasting",
       "source": {

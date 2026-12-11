@@ -2456,11 +2456,6 @@ const korean = {
       "summary": "추천 종목 검증 서비스와 합주 콘티·악보 관리 서비스 Groom으로 각각 수상",
       "detailRole": "기획, 디자인, 개발, 발표",
       "domain": "SW 융합, 서비스 기획",
-      "source": {
-        "label": "Competition",
-        "title": "2024 SW Festival 스마트 SW 공모전 (SW 융합 부문)",
-        "venue": "한동대학교 SW중심대학 · 2024.11 · 최우수상 2건"
-      },
       "links": [
         {
           "label": "Groom 서비스 보기",

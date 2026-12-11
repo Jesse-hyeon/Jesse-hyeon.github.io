@@ -2456,11 +2456,6 @@ const english = {
       "summary": "Awarded for a stock-recommendation checker and for Groom, a setlist and sheet music manager",
       "detailRole": "Planning, Design, Development, Presentation",
       "domain": "Software convergence, Service planning",
-      "source": {
-        "label": "Competition",
-        "title": "2024 SW Festival Smart SW Contest (SW Convergence)",
-        "venue": "Handong University SW-centered College · Nov 2024 · Two Top Excellence Awards"
-      },
       "links": [
         {
           "label": "Visit Groom",

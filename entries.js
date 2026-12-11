@@ -44,7 +44,8 @@ const entries = [
     "startDate": "2025-11",
     "endDate": "2026-01",
     "parentId": "impactive-internship",
-    "detail": true
+    "detail": true,
+    "hideLinked": true
   },
   {
     "id": "impactive-ai",

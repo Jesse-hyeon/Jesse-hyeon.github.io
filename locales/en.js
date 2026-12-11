@@ -1983,6 +1983,32 @@ const english = {
               ]
             }
           ]
+        },
+        {
+          "title": "Solution",
+          "blocks": [
+            {
+              "p": "To solve these problems, we designed Eoulrim, an online seafood auction platform that connects fishers, auction floor managers, and middlemen. To lower the psychological resistance to online trading and the hassle it involves, we built the packaging units actually used at Jukdo Market and Noryangjin Fisheries Wholesale Market, along with the one-bid-per-item rule, directly into the service flow."
+            },
+            {
+              "list": [
+                "**Fishers:** Register their catch with standardized sales by weight and packaging units (styrofoam boxes, crates, nets and so on), and set their own minimum accepted price with reference to the latest prices for the same item. Settlement records can be downloaded as Excel files for easy management.",
+                "**Auction floor managers:** Transaction records are digitized for transparency, and a review screen lets AI make the first judgment on the photos fishers upload before the manager gives final approval.",
+                "**Middlemen:** Join live auctions for approved items, bid fairly with a single bid per item, and see winning bids and pickup status at a glance."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/service-screens.webp",
+                  "width": 2000,
+                  "height": 2885,
+                  "alt": "Eoulrim screens: registration and settlement for fishers, the AI disease review screen and CNN architecture for managers, and live auction and purchase history for middlemen",
+                  "caption": "Screens for fishers, managers, and middlemen (in Korean)"
+                }
+              ]
+            }
+          ]
         }
       ],
       "related": [

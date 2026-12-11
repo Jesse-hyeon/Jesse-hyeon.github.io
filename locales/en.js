@@ -2626,32 +2626,18 @@ const english = {
       "domain": "Service planning, IT startups",
       "sections": [
         {
-          "title": "What I learned in the planning track",
-          "heading": "What I learned in the planning track",
+          "title": "Curriculum",
+          "heading": "Curriculum",
           "blocks": [
+            {
+              "p": "Over a year-long program spanning school breaks and semesters, I went from the basics of service planning to hands-on team collaboration. In the winter break I built planning fundamentals through track sessions, field meetings and the Holiday Hackathon. Then, through an ideathon during the semester and a nationwide hackathon in the summer break, I learned how to complete a single service with teammates in other roles."
+            },
             {
               "list": [
-                "**Problem definition:** techniques such as the Golden Circle and 5 Whys",
-                "**Design tool:** using Figma",
-                "**Developer collaboration:** Git and GitHub",
-                "**Teamwork and pitching:** planning a service as a team and presenting it"
+                "**Track sessions:** Studied problem definition techniques such as the Golden Circle and 5 Whys, designed screens in Figma and learned to collaborate on development with Git and GitHub.",
+                "**Demo Day pitching:** At the end of each project stage, I took the Demo Day stage to present our intent and results myself, building pitching experience."
               ]
-            }
-          ]
-        },
-        {
-          "title": "What followed",
-          "heading": "What followed",
-          "blocks": [
-            {
-              "p": "Within the track, my team started **Groom**, a sheet music manager, and I still keep it running today. See the linked experience below for details."
-            }
-          ]
-        },
-        {
-          "title": "Activities in pictures",
-          "heading": "Activities in pictures",
-          "blocks": [
+            },
             {
               "gallery": [
                 {
@@ -2662,13 +2648,22 @@ const english = {
                   "caption": "Handong Like Lion Portfolio Project Festival"
                 },
                 {
-                  "src": "./assets/projects/likelion/hackathon.webp",
+                  "src": "./assets/projects/likelion/hackathon-wide.webp",
                   "width": 1600,
-                  "height": 1201,
+                  "height": 1067,
                   "alt": "Participants at the 12th anniversary hackathon",
                   "caption": "Like Lion 12th Anniversary Hackathon"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "title": "Key output",
+          "heading": "Key output",
+          "blocks": [
+            {
+              "p": "The planning track led my teammates and me to start **Groom**, a sheet music manager."
             }
           ]
         }
@@ -2677,7 +2672,8 @@ const english = {
         {
           "id": "sw-festival"
         }
-      ]
+      ],
+      "relatedTitle": "What followed"
     },
     "rpm-award-2024": {
       "title": "RPM Startup Competition — Encouragement Award",

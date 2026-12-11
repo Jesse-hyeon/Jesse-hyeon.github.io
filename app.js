@@ -423,7 +423,7 @@ function showDetail() {
   ].map(item => [item.id, item]));
   if (linked.size && !entry.hideLinked) {
     const number = sections.length + 1;
-    const label = (numbered ? sectionNumber(number) : "") + text("labels.related");
+    const label = (numbered ? sectionNumber(number) : "") + (entry.relatedTitle || text("labels.related"));
     const node = section(label, "section-" + number);
     if (numbered) node.className = "content-section article-section";
     node.append(linkedList([...linked.values()], entry.relatedNotes));

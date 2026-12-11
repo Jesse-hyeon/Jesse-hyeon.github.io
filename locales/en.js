@@ -2007,6 +2007,29 @@ const english = {
                   "caption": "Screens for fishers, managers, and middlemen (in Korean)"
                 }
               ]
+            },
+            {
+              "subheading": "Designing the AI quality check model (CNN)"
+            },
+            {
+              "p": "To solve quality checking, the top reason for opposing adoption, I built a CNN model myself that judges from the images fishers upload whether a flounder is diseased."
+            },
+            {
+              "p": "The most important design criterion was to minimize false positive losses, where healthy fish are judged diseased and thrown away. Instead of full automation, the AI first shows its feature distance from learned disease patterns and its confidence, and a person gives the final approval, which made the system easier to accept on site. We also reviewed the online seafood auction case in Flanders, Belgium, and how the service connects to the Ministry of Oceans and Fisheries' 2025 modernization policy, to support its feasibility."
+            }
+          ]
+        },
+        {
+          "title": "How we worked and results",
+          "blocks": [
+            {
+              "p": "With AI tools advancing quickly, I judged that building a working screen first, testing it and revising fast would be far more effective than the old way of writing long planning documents and handing them off stage by stage. As the team's PM, I led the work from field research through planning, prototyping, CNN model development and the final presentation, and applied a new way of collaborating that suits the times directly to the hackathon."
+            },
+            {
+              "list": [
+                "**From a sequential process to prototype first:** In the usual sequential process (idea → planning → design → development → release), changes cost more the later they come. We switched to idea → prototype → first release → design and development refinement → final release, and got actively involved in each other's work across roles, from planning through design.",
+                "**Working screens instead of feature specs:** Instead of handing over feature specifications and static wireframes covered in text notes, I used AI tools to build a clickable frontend prototype first and shared that. Teammates did not have to get from zero to one from a blank page; they could check a screen running locally and go straight to refining the design and starting development."
+              ]
             }
           ]
         }

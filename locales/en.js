@@ -883,7 +883,19 @@ const english = {
             {
               "list": [
                 "**Toward precise simulation:** the Impact Score shows only the direction and relative strength of an influence. It is not an elasticity that tells how many percent price moves when a variable changes by 1%. To fill this gap, I proposed a next step: a regression on only the parent variables confirmed by the causal graph, to estimate quantitative contributions and connect them to the forecasting model.",
-                "**Diagnosing nonlinearity from the data:** lag correlation, normality and linearity tests revealed mixed noise and strong nonlinear patterns, which gives grounds for moving to nonlinear independence tests such as GPDC or CMIknn."
+                "**Diagnosing nonlinearity from the data:** lag correlation, normality and linearity tests revealed mixed noise and strong nonlinear patterns, which gives grounds for moving to nonlinear independence tests such as GPDC or CMIknn.",
+                "**Extending the reading to the whole structure:** with validation against practitioners' answers confirming that the reading of market phases could be trusted, I proposed tracking over time not only the edges directly connected to ASP but also how the causal structure among all the variables in the model changes, to see in full how effects spread through the market."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/window-causal-graphs.webp",
+                  "width": 2400,
+                  "height": 1792,
+                  "alt": "Grid of causal graphs for each sliding window from 2010 to 2022. The connected variables and the number and direction of edges differ from window to window.",
+                  "caption": "How the causal structure among variables changes across windows"
+                }
               ]
             }
           ]

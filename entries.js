@@ -127,7 +127,8 @@ const entries = [
     "category": "award",
     "startDate": "2025-08",
     "parentId": "likelion-leadership",
-    "detail": true
+    "detail": true,
+    "hideLinked": true
   },
   {
     "id": "g-star-award",

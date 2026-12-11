@@ -1926,11 +1926,6 @@ const korean = {
         "Image Classification"
       ],
       "domain": "수산물 경매, 컴퓨터 비전",
-      "source": {
-        "label": "Competition",
-        "title": "멋쟁이사자처럼 중앙해커톤",
-        "venue": "모범택시 팀 · 6인 · 2025.08 · 최우수상"
-      },
       "links": [
         {
           "label": "발표 영상 보기 (YouTube)",

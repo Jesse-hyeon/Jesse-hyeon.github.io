@@ -1926,11 +1926,6 @@ const english = {
         "Image Classification"
       ],
       "domain": "Seafood auctions, Computer vision",
-      "source": {
-        "label": "Competition",
-        "title": "LikeLion Central Hackathon",
-        "venue": "Team Mobeom Taxi · 6 members · Aug 2025 · Top Excellence Award"
-      },
       "links": [
         {
           "label": "Watch the presentation (YouTube)",

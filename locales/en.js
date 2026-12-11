@@ -2020,10 +2020,10 @@ const english = {
           ]
         },
         {
-          "title": "How we worked and results",
+          "title": "How we collaborated",
           "blocks": [
             {
-              "p": "With AI tools advancing quickly, I judged that building a working screen first, testing it and revising fast would be far more effective than the old way of writing long planning documents and handing them off stage by stage. As the team's PM, I led the work from field research through planning, prototyping, CNN model development and the final presentation, and applied a new way of collaborating that suits the times directly to the hackathon."
+              "p": "With AI tools advancing quickly, I judged that building a working screen first, testing it and revising fast would be far more effective than writing long planning documents and handing them off stage by stage. As the team's PM, I led the work from field research through planning, prototyping, CNN model development and the final presentation, and applied a new way of collaborating that suits the times directly to the hackathon."
             },
             {
               "list": [

@@ -700,7 +700,7 @@ const english = {
               "p": "Following Phase 1, the goal of the Phase 2 PoC was to build a DRAM price outlook system on par with external market research. Alongside quantitative targets of 95% direction accuracy and 4% error one quarter ahead, and 75% direction accuracy and 10% error two quarters ahead, it required market reasoning that practitioners could use as is."
             },
             {
-              "p": "We ran two tracks in parallel: improving the forecasting models, which learned trend, direction and turning points separately, and analyzing the causal structure. I took the causal structure track and led it end to end: variable structure design, causal discovery modeling, devising our own interpretation metric, visualization, and validation against practitioners' answers."
+              "p": "On this project I took the causal structure analysis track and led it end to end: variable structure design, causal discovery modeling, devising our own interpretation metric, visualization, and validation against practitioners' answers."
             }
           ]
         },

@@ -692,11 +692,6 @@ const korean = {
         "Python"
       ],
       "domain": "반도체, DRAM 가격",
-      "source": {
-        "label": "Client",
-        "title": "SK 하이닉스",
-        "venue": "Impactive AI 데이터사이언스팀 · 예측 모델 고도화와 병렬로 진행"
-      },
       "hero": {
         "src": "./assets/projects/sk-hynix-phase-2/inventory-impact.webp",
         "width": 2000,

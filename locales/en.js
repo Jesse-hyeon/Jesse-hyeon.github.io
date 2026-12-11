@@ -692,11 +692,6 @@ const english = {
         "Python"
       ],
       "domain": "Semiconductors, DRAM prices",
-      "source": {
-        "label": "Client",
-        "title": "SK hynix",
-        "venue": "Impactive AI data science team · run in parallel with forecasting model work"
-      },
       "hero": {
         "src": "./assets/projects/sk-hynix-phase-2/inventory-impact.webp",
         "width": 2000,

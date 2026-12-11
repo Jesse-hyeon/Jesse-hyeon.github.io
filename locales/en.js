@@ -2052,8 +2052,38 @@ const english = {
             },
             {
               "list": [
-                "**Round 1, AI screening:** Teams advancing to the next stage were selected on the completeness of the service plan and the working product.",
-                "**Round 2, 60-second pitch:** In a short slot, I condensed the problem we found through early-morning field checks at Jukdo Market and the core of our AI quality check solution, which put us in the top 10.",
+                "**Round 1, AI screening:** Teams advancing to the next stage were selected on the completeness of the service plan and the working product."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/ai-screening.webp",
+                  "width": 1600,
+                  "height": 832,
+                  "alt": "First-round result screen showing that team 모범택시 ranked in about the top 4% of 247 teams",
+                  "caption": "Round 1 AI screening result (in Korean)"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Round 2, 60-second pitch:** In a short slot, I condensed the problem we found through early-morning field checks at Jukdo Market and the core of our AI quality check solution, which put us in the top 10."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/pitch.webp",
+                  "width": 1600,
+                  "height": 1530,
+                  "alt": "Pitching the service to judges at a Central Hackathon booth",
+                  "caption": "Round 2, the 60-second pitch"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Round 3, final:** On the final stage among the top 10 teams, I presented a service demo and how it could be applied on site, answered the judges' questions, and we won the Top Excellence Award."
               ]
             }

@@ -2626,25 +2626,6 @@ const english = {
       "domain": "Service planning, IT startups",
       "sections": [
         {
-          "title": "About Like Lion",
-          "heading": "About Like Lion",
-          "blocks": [
-            {
-              "p": "Like Lion is **Korea's largest IT startup club network**, bringing together **58 universities** and about **2,000 students** (2024 participants)."
-            },
-            {
-              "list": [
-                "**12,000+** university students have taken part in total",
-                "**1,800** services built in total",
-                "Many startups have grown out of it over the past 12 years"
-              ]
-            },
-            {
-              "p": "(As of May 2024)"
-            }
-          ]
-        },
-        {
           "title": "What I learned in the planning track",
           "heading": "What I learned in the planning track",
           "blocks": [

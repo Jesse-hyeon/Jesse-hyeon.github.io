@@ -1474,36 +1474,25 @@ const english = {
       "domain": "Smart home devices, Demand forecasting",
       "sections": [
         {
-          "title": "Problem",
-          "heading": "Problem: forecasting shipments by item",
+          "title": "The task",
           "blocks": [
             {
-              "p": "To reduce overstock and shortages, the task was to forecast monthly shipments per item up to six months ahead. I handled data exploration, target selection, modeling, the report and the presentation on my own."
+              "p": "COMMAX makes smart home devices and intercoms. To reduce its overstock and shortages, the task was to forecast monthly shipments per item up to six months ahead from ten years of ERP shipment data. With 5,526 items, 69.6% of them short-lived ones with less than a year of actual shipments, modeling every item the same way was not workable."
             }
           ]
         },
         {
-          "title": "Target selection",
-          "heading": "Target selection: start with what is predictable",
+          "title": "Method design",
           "blocks": [
             {
-              "p": "Many items shipped rarely, so forecasting all of them the same way was impractical."
+              "p": "Because demand patterns and shipment volumes varied widely across thousands of items, I designed three steps, from diagnosing which items were forecastable before modeling through to the evaluation criteria."
             },
             {
               "list": [
-                "Excluded discontinued items and those with short or no recent history.",
-                "Focused on domestic items rather than irregular export items.",
-                "Classified patterns by demand interval (ADI) and variability (CV²) and excluded highly irregular ones."
+                "**Demand pattern classification and target selection (ADI, CV):** I first filtered out discontinued items, items with short sales histories and items with no shipments in the last six months. I corrected inconsistent domestic and export labels using each item's main destination country, and focused on domestic items rather than export items with irregular bulk orders. I then classified forecasting difficulty by demand interval (ADI) and variability (CV²) into Smooth, Erratic, Intermittent and Lumpy. About half (49.7%) of active items were Lumpy, extreme in both intermittency and variability, so I excluded them and selected the priority items.",
+                "**Distribution correction and multivariate features:** I log-transformed the target to reduce the training instability caused by extreme differences in volume between items. To lag, moving average, exponential moving average and volatility features from past shipments I added external variables such as KOSIS macro and construction indicators, exchange rates and an economic policy uncertainty index, for 184 candidates in total, and selected the key ones by XGBoost importance on a time-ordered training window.",
+                "**Time-series validation and multiple metrics:** I compared four tree-based models, LightGBM, XGBoost, CatBoost and Random Forest, on time-ordered training, validation and test windows. Since volumes differ greatly between items, I evaluated them on NRMSE, MAE, sMAPE and R² together rather than a single metric."
               ]
-            }
-          ]
-        },
-        {
-          "title": "Modeling",
-          "heading": "Modeling: features and model comparison",
-          "blocks": [
-            {
-              "p": "I added features derived from past shipments and external macro indicators, selected them by XGBoost importance, and compared LightGBM, XGBoost, CatBoost and Random Forest with time-ordered validation."
             }
           ]
         },

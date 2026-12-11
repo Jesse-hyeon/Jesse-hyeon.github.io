@@ -739,11 +739,16 @@ const english = {
           ]
         },
         {
-          "title": "Validation",
-          "heading": "Validation: about 70% quarterly agreement with practitioners",
+          "title": "Validation results",
           "blocks": [
             {
-              "p": "I compared the per-category Impact Scores with practitioners' quarterly answers on whether demand, inventory or macro factors moved prices. In about **70% of quarters with a signal, the direction of the push matched their judgment**, and in the 2022 Q3–2023 Q1 slump both inventory and macro factors registered as pulling prices down."
+              "subheading": "Checking trend recovery and agreement with practitioners' market reading"
+            },
+            {
+              "list": [
+                "**Tracking the trend from past causal structure alone:** even after removing contemporaneous links and the price's own autocorrelation, so that only the causal structure of past external variables remained, the model followed the rising and falling phases of actual ASP QoQ reliably. Expanding from 6 to 50 variables made it track sharp swings more precisely.",
+                "**Cross-checking against practitioners' answers:** I compared the model's Impact Scores with practitioners' quarterly market events (Huawei sanctions, pandemic supply bottlenecks, production cuts by the three major memory makers, the take-off of AI demand and so on) and their answers on which category drove price. In about 70% of the quarters with a significant signal, the direction of the push matched their judgment. In the slump from Q3 2022 to Q1 2023 in particular, inventory and macro factors were both correctly captured as pulling prices down."
+              ]
             },
             {
               "figures": [
@@ -757,22 +762,23 @@ const english = {
               ]
             },
             {
-              "p": "Split into demand and supply, demand held steady while supply changes drove the swings: a **supply-driven** market."
-            }
-          ]
-        },
-        {
-          "title": "Regime shifts and next steps",
-          "heading": "Detecting regime shifts, and what comes next",
-          "blocks": [
+              "list": [
+                "**A supply-driven market:** comparing demand and supply variables separately showed that demand held relatively steady while changes in the supply chain drove price swings."
+              ]
+            },
             {
-              "p": "I measured how much the causal structure changed by computing the **Jaccard similarity** of the edge sets into DRAM price between windows. Similarity fell close to zero when the market turned from rising to falling, and the continuing change after 2024 pointed to new drivers, such as AI demand, that the existing variables did not capture."
+              "subheading": "Detecting structural change and setting the next steps"
+            },
+            {
+              "p": "I quantified how much the causal structure moved by computing the Jaccard similarity of the sets of causal edges into DRAM price across windows. Similarity fell close to zero when the market turned from rising to falling, which captured the structural change clearly. The continued change after 2024 suggested that new factors such as AI demand, which the existing five indicator groups could not easily explain, had come into play."
+            },
+            {
+              "p": "I also identified the limits of the current method and what to do next."
             },
             {
               "list": [
-                "**Limit:** the Impact Score shows the direction and size of influence, not an effect size such as how many percent prices fall when A rises 1%.",
-                "**Next:** regress on the parents confirmed by the causal graph to get quantitative contributions, and connect them to the forecasting model.",
-                "**Data diagnosis:** lag correlation, noise normality and linearity tests showed strong nonlinearity, so nonlinear tests such as GPDC and CMIknn are the next candidates."
+                "**Toward precise simulation:** the Impact Score shows only the direction and relative strength of an influence. It is not an elasticity that tells how many percent price moves when a variable changes by 1%. To fill this gap, I designed a next step: a regression on only the parent variables confirmed by the causal graph, to estimate quantitative contributions and connect them to the forecasting model.",
+                "**Diagnosing nonlinearity from the data:** lag correlation, normality and linearity tests revealed mixed noise and strong nonlinear patterns, which gives grounds for moving to nonlinear independence tests such as GPDC or CMIknn."
               ]
             }
           ]

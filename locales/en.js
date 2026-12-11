@@ -1478,6 +1478,17 @@ const english = {
           "blocks": [
             {
               "p": "COMMAX makes smart home devices and intercoms. To reduce its overstock and shortages, the task was to forecast monthly shipments per item up to six months ahead from ten years of ERP shipment data. With 5,526 items, 69.6% of them short-lived ones with less than a year of actual shipments, modeling every item the same way was not workable."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/commax/adi-cv-matrix.webp",
+                  "width": 1280,
+                  "height": 665,
+                  "alt": "Quadrant chart splitting 4,673 items into Smooth, Erratic, Intermittent and Lumpy at ADI 1.34 and CV 0.49",
+                  "caption": "Demand pattern classification by ADI and CV (Korean labels)"
+                }
+              ]
             }
           ]
         },

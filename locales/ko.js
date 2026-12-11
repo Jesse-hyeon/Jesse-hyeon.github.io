@@ -1478,6 +1478,17 @@ const korean = {
           "blocks": [
             {
               "p": "스마트홈과 인터폰 제조사인 코맥스의 재고 과잉과 부족을 줄이기 위해, 10년 치 ERP 출고 데이터를 바탕으로 품목별 월간 출고량을 최대 6개월 앞서 예측하는 과제였습니다. 전체 품목이 5,526개에 달하는 데다 실제 출고가 발생한 기간이 1년 미만인 단기 판매 품목이 69.6%를 차지해, 전 품목을 같은 방식으로 일괄 모델링하기 어려운 구조였습니다."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/commax/adi-cv-matrix.webp",
+                  "width": 1280,
+                  "height": 665,
+                  "alt": "ADI 1.34와 CV 0.49를 기준으로 4,673개 품목을 Smooth, Erratic, Intermittent, Lumpy로 나눈 사분면 도표",
+                  "caption": "ADI와 CV 기준 수요 패턴 분류"
+                }
+              ]
             }
           ]
         },

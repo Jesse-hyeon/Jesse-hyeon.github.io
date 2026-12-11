@@ -1540,7 +1540,30 @@ const english = {
             },
             {
               "list": [
-                "**Distribution correction and multivariate features:** I log-transformed the target to reduce the training instability caused by extreme differences in volume between items. To lag, moving average, exponential moving average and volatility features from past shipments I added external variables such as KOSIS macro and construction indicators, exchange rates and an economic policy uncertainty index, for 184 candidates in total, and selected the key ones by XGBoost importance on a time-ordered training window.",
+                "**Distribution correction and multivariate features:** I log-transformed the target to reduce the training instability caused by extreme differences in volume between items. To lag, moving average, exponential moving average and volatility features from past shipments I added external variables such as KOSIS macro and construction indicators, exchange rates and an economic policy uncertainty index, for 184 candidates in total, and selected the key ones by XGBoost importance on a time-ordered training window."
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/commax/log-transform.webp",
+                  "width": 1910,
+                  "height": 600,
+                  "alt": "Histograms of the target before and after log transformation: concentrated near zero before, spread out after",
+                  "caption": "Shipment distribution before and after log transformation (Korean labels)"
+                },
+                {
+                  "src": "./assets/projects/commax/feature-importance.webp",
+                  "width": 1780,
+                  "height": 945,
+                  "alt": "Bar chart of the top 30 XGBoost feature importances and a donut chart of time-series versus KOSIS variables",
+                  "caption": "Top 30 features by XGBoost importance (Korean labels)"
+                }
+              ],
+              "stretch": true
+            },
+            {
+              "list": [
                 "**Time-series validation and multiple metrics:** I compared four tree-based models, LightGBM, XGBoost, CatBoost and Random Forest, on time-ordered training, validation and test windows. Since volumes differ greatly between items, I evaluated them on NRMSE, MAE, sMAPE and R² together rather than a single metric."
               ]
             }

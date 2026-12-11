@@ -715,7 +715,22 @@ const english = {
             },
             {
               "list": [
-                "**Same-level variables, grouped by category:** I kept variables at one level of aggregation so that total demand and its segments (PC, server, mobile and so on) would not mix and create duplicate causal links. Because demand alone cannot fully explain price movements, I also expanded step by step from 6 to 50 variables covering supply, inventory and macro indicators, and sorted them into five groups so that influence could be compared consistently across categories.",
+                "**Same-level variables, grouped by category:** I kept variables at one level of aggregation so that total demand and its segments (PC, server, mobile and so on) would not mix and create duplicate causal links. Because demand alone cannot fully explain price movements, I also expanded step by step from 6 to 50 variables covering supply, inventory and macro indicators, and sorted them into five groups so that influence could be compared consistently across categories."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/variable-groups.webp",
+                  "width": 2010,
+                  "height": 980,
+                  "alt": "Hierarchy diagram splitting the variables of the causal analysis dataset provided by SK hynix into five groups: target (ASP), demand, supply, inventory and macro indicators.",
+                  "caption": "Five variable groups in the causal analysis dataset (Korean labels)"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Adopted LPCMCI:** because unobserved common causes may exist, I used LPCMCI, which relaxes the causal sufficiency assumption and also expresses uncertainty about edge direction.",
                 "**Parameters and sliding window:** setting pc_alpha too low drops the conditioning variables that block spurious correlations early on, which actually increases false positives (FP). I verified this by comparing edge counts and set it to 0.1. An expanding window over the whole period also mixed different market regimes and made edges disappear, so I used a five-year sliding window that covers the roughly four-year DRAM price cycle and meets the minimum sample size.",
                 "**Stricter significance:** checking only the p-value at the MCI step can miss spurious links created by a common cause, so I counted a link as significant only if it had also survived the PC step as a parent candidate."

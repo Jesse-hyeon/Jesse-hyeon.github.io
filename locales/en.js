@@ -731,7 +731,22 @@ const english = {
             },
             {
               "list": [
-                "**Adopted LPCMCI:** because unobserved common causes may exist, I used LPCMCI, which relaxes the causal sufficiency assumption and also expresses uncertainty about edge direction.",
+                "**Adopted LPCMCI:** because unobserved common causes may exist, I used LPCMCI, which relaxes the causal sufficiency assumption and also expresses uncertainty about edge direction."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/sk-hynix-phase-2/pcmci-vs-lpcmci.webp",
+                  "width": 1800,
+                  "height": 1797,
+                  "alt": "Top: a DAG with latent variables L, and the PAG that expresses it with uncertain edge ends drawn as open circles. Bottom: causal graphs from PCMCI+ and LPCMCI, where LPCMCI marks uncertainty with white dots.",
+                  "caption": "DAG vs. PAG (top) and PCMCI+ vs. LPCMCI results (bottom; Korean labels)"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Parameters and sliding window:** setting pc_alpha too low drops the conditioning variables that block spurious correlations early on, which actually increases false positives (FP). I verified this by comparing edge counts and set it to 0.1. An expanding window over the whole period also mixed different market regimes and made edges disappear, so I used a five-year sliding window that covers the roughly four-year DRAM price cycle and meets the minimum sample size.",
                 "**Stricter significance:** checking only the p-value at the MCI step can miss spurious links created by a common cause, so I counted a link as significant only if it had also survived the PC step as a parent candidate."
               ]

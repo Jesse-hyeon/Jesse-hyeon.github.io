@@ -1969,7 +1969,7 @@ const english = {
               "caption": "Field research at the Jukdo Market auction floor in Pohang"
             },
             {
-              "p": "After studying auction procedures and packaging units through desk research, we visited the fish auction floor at Pohang's Jukdo Market several times at 4 a.m., watching auctions and cross-checking our hypotheses through interviews. We also reviewed a 2023 Suhyup (fisheries cooperative) research report and identified the key bottleneck: 53.1% of respondents did not know about online auctions, about 60% opposed adopting them, and the top reason for opposing was the difficulty of checking quality."
+              "p": "After studying auction procedures and packaging units through desk research, we visited the fish auction floor at Pohang's Jukdo Market several times at 4 a.m., watching auctions and cross-checking our hypotheses through interviews. In addition, a 2023 Suhyup (fisheries cooperative) research report revealed the key bottleneck: 53.1% of respondents did not know about online auctions, about 60% opposed adopting them, and the top reason for opposing was the difficulty of checking quality."
             },
             {
               "figures": [

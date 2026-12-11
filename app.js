@@ -419,7 +419,7 @@ function showDetail() {
   const linked = new Map([
     ...childrenOf(entry.id),
     ...selectedEntries((entry.related || []).map(item => item.id)),
-    ...selectedEntries([entry.parentId]),
+    ...selectedEntries(entry.hideParent ? [] : [entry.parentId]),
   ].map(item => [item.id, item]));
   if (linked.size && !entry.hideLinked) {
     const number = sections.length + 1;

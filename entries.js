@@ -195,7 +195,8 @@ const entries = [
     "parentId": "likelion-leadership",
     "startDate": "2024-01",
     "endDate": "2024-12",
-    "detail": true
+    "detail": true,
+    "hideParent": true
   },
   {
     "id": "rpm-award-2024",

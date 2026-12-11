@@ -1494,7 +1494,7 @@ const english = {
                   "alt": "Histograms of item counts by sales duration and by active sales months; 3,851 items (69.6%) had under a year of active months"
                 }
               ],
-              "caption": "COMMAX headquarters and items by length of sales history (Korean labels)",
+              "caption": "Items by length of sales history (Korean labels)",
               "stretch": true
             }
           ]

@@ -685,7 +685,7 @@ const korean = {
     "sk-hynix-phase-2": {
       "title": "SK 하이닉스 2차 PoC",
       "summary": "분기별 DRAM 가격 등락 요인을 규명하는 시계열 인과 구조 분석",
-      "detailRole": "인과 구조 분석, 시각화",
+      "detailRole": "인과분석 설계, 시각화",
       "skills": [
         "LPCMCI",
         "Tigramite",

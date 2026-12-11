@@ -685,7 +685,7 @@ const english = {
     "sk-hynix-phase-2": {
       "title": "SK hynix Phase 2 PoC",
       "summary": "Time-series causal structure analysis to identify the drivers of quarterly DRAM price increases and decreases",
-      "detailRole": "Causal analysis, Visualization",
+      "detailRole": "Causal analysis design, Visualization",
       "skills": [
         "LPCMCI",
         "Tigramite",

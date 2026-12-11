@@ -882,7 +882,7 @@ const english = {
             },
             {
               "list": [
-                "**Toward precise simulation:** the Impact Score shows only the direction and relative strength of an influence. It is not an elasticity that tells how many percent price moves when a variable changes by 1%. To fill this gap, I designed a next step: a regression on only the parent variables confirmed by the causal graph, to estimate quantitative contributions and connect them to the forecasting model.",
+                "**Toward precise simulation:** the Impact Score shows only the direction and relative strength of an influence. It is not an elasticity that tells how many percent price moves when a variable changes by 1%. To fill this gap, I proposed a next step: a regression on only the parent variables confirmed by the causal graph, to estimate quantitative contributions and connect them to the forecasting model.",
                 "**Diagnosing nonlinearity from the data:** lag correlation, normality and linearity tests revealed mixed noise and strong nonlinear patterns, which gives grounds for moving to nonlinear independence tests such as GPDC or CMIknn."
               ]
             }

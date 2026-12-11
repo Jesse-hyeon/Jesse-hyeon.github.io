@@ -836,11 +836,11 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-2/expert-agreement.webp",
-                  "width": 2048,
-                  "height": 1661,
-                  "alt": "Table of quarterly ASP change, the practitioners' answer and Impact Scores for demand, supply, inventory and macro from 2020 Q1 to 2024 Q1, with cells whose direction matched highlighted in brown.",
-                  "caption": "Practitioners' answers against per-category Impact Scores; brown cells are matches."
+                  "src": "./assets/projects/sk-hynix-phase-2/expert-validation.webp",
+                  "width": 1800,
+                  "height": 2550,
+                  "alt": "Top: inventory Impact Score against actual price change, annotated for three periods. Middle: market events compiled by practitioners. Bottom: practitioners' answers against per-category Impact Scores from 2020 Q1 to 2024 Q1, with matching directions highlighted in yellow.",
+                  "caption": "Practitioners' answers against Impact Scores; yellow cells are matches (Korean labels)."
                 }
               ]
             },

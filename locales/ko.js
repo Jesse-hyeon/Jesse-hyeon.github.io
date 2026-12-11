@@ -836,11 +836,11 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-hynix-phase-2/expert-agreement.webp",
-                  "width": 2048,
-                  "height": 1661,
-                  "alt": "2020 Q1부터 2024 Q1까지 분기별 ASP 변화율, 현업 답지, 수요·공급·재고·거시 카테고리의 Impact Score를 나열한 표. 방향이 맞은 칸이 갈색으로 강조되어 있다.",
-                  "caption": "현업 답지와 카테고리별 Impact Score 비교. 갈색 칸이 방향을 맞춘 경우입니다."
+                  "src": "./assets/projects/sk-hynix-phase-2/expert-validation.webp",
+                  "width": 1800,
+                  "height": 2550,
+                  "alt": "위: 재고 Impact Score와 실제 가격 변화 차트에 세 구간의 해석을 표시. 가운데: 현업이 정리한 시장 이벤트 표. 아래: 2020 Q1부터 2024 Q1까지 현업 답지와 카테고리별 Impact Score를 비교한 표로, 방향이 맞은 칸이 노란색이다.",
+                  "caption": "현업 답지와 Impact Score 비교. 노란 칸이 방향을 맞춘 경우입니다."
                 }
               ]
             },

@@ -711,7 +711,7 @@ const english = {
               "subheading": "Causal discovery design: modeling hidden causes and regime changes"
             },
             {
-              "p": "In the real semiconductor market it is hard to observe every variable that affects price, and the causal structure itself changes over time. I examined these statistical assumptions and designed the analysis pipeline around them."
+              "p": "In the real semiconductor market it is hard to observe every variable that affects price, and the causal structure itself changes over time. I reflected these market characteristics in the statistical assumptions and designed the analysis pipeline accordingly."
             },
             {
               "list": [

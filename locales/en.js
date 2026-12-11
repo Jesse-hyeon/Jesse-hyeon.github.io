@@ -1940,7 +1940,47 @@ const english = {
               "p": "The theme of the Like Lion Central Hackathon, which drew some 250 teams from across the country, was \"Connect the local economy and daily life with AI.\" We judged that AI is more of a Technology Push, where a new technology opens a market, than a Market Pull, where existing demand leads it, so local people would struggle to define their needs first. We therefore explored which AI capabilities we could build while choosing seafood auctions, a domain with a strong local character, and dug into the problems on site ourselves."
             },
             {
-              "p": "After studying auction procedures and packaging units through desk research, we visited the fish auction floor at Pohang's Jukdo Market several times at 4 a.m., watching auctions and cross-checking our hypotheses through interviews. We also reviewed a 2023 Suhyup (fisheries cooperative) research report and identified the key bottleneck: behind the low awareness of online auctions (53.1%) and the high opposition to adopting them (about 60%), the top cause was the difficulty of checking quality."
+              "gallery": [
+                {
+                  "src": "./assets/projects/eoulrim/auction.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "People taking part in an auction at the Pohang Suhyup fish market"
+                },
+                {
+                  "src": "./assets/projects/eoulrim/auction-floor.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "The auction floor lined with boxes of fish"
+                },
+                {
+                  "src": "./assets/projects/eoulrim/catch.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "Boxes of fish waiting to be auctioned"
+                },
+                {
+                  "src": "./assets/projects/eoulrim/cooperative-office.webp",
+                  "width": 1600,
+                  "height": 1200,
+                  "alt": "An on-site interview at the cooperative office"
+                }
+              ],
+              "caption": "Field research at the Jukdo Market auction floor in Pohang"
+            },
+            {
+              "p": "After studying auction procedures and packaging units through desk research, we visited the fish auction floor at Pohang's Jukdo Market several times at 4 a.m., watching auctions and cross-checking our hypotheses through interviews. We also reviewed a 2023 Suhyup (fisheries cooperative) research report and identified the key bottleneck: 53.1% of respondents did not know about online auctions, about 60% opposed adopting them, and the top reason for opposing was the difficulty of checking quality."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/eoulrim/auction-survey.webp",
+                  "width": 1800,
+                  "height": 761,
+                  "alt": "Survey results on awareness of online auctions, attitudes toward adopting them, and reasons for opposing",
+                  "caption": "Survey on online auctions at Suhyup fish markets (in Korean)"
+                }
+              ]
             }
           ]
         }

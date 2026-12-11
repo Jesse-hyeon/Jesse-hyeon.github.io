@@ -1357,11 +1357,11 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/sk-on/order-gap.webp",
+                  "src": "./assets/projects/sk-on/order-gap.webp?v=2",
                   "width": 1600,
-                  "height": 979,
+                  "height": 918,
                   "alt": "Bar diagram showing that taking more than the plan causes a stockout and taking less causes overstock",
-                  "caption": "Gap between planned orders and actual shipments"
+                  "caption": "Gap between planned orders and actual shipments (Korean labels)"
                 }
               ]
             },

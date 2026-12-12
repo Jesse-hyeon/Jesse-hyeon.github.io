@@ -2414,6 +2414,18 @@ const english = {
                 "**Content planning and formats:** wrote each post’s title, hashtags and caption first, chose a square feed format or a vertical story and reel format, and settled the swipe order and flow with a storyboard before designing.",
                 "**Archiving and selection:** gathered the generated images in one place and finished only the work that met the concept and quality bar as final posts."
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/404-edition/brand-logo.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit",
+                  "caption": "404 Edition logo",
+                  "narrow": true
+                }
+              ]
             }
           ]
         },
@@ -2448,6 +2460,27 @@ const english = {
                   "caption": "Squid Game special edition"
                 },
                 {
+                  "src": "./assets/projects/404-edition/squid-game-green.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Card with a model in a green number 45 kit",
+                  "caption": "Squid Game special edition (green)"
+                },
+                {
+                  "src": "./assets/projects/404-edition/warhol-poster.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Poster of models in the Real Madrid X Andy Warhol concept kit",
+                  "caption": "Real Madrid X Andy Warhol"
+                },
+                {
+                  "src": "./assets/projects/404-edition/warhol-detail.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Blue and pink splatter-pattern kit with design notes",
+                  "caption": "Andy Warhol edition design detail"
+                },
+                {
                   "src": "./assets/projects/404-edition/squid-game-color.webp",
                   "width": 1080,
                   "height": 1350,
@@ -2460,12 +2493,6 @@ const english = {
                   "height": 1080,
                   "alt": "White school jacket with gold trim beside the core colour palette",
                   "caption": "Real Madrid youth school uniform"
-                },
-                {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
                 }
               ],
               "stretch": true

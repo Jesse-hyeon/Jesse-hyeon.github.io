@@ -2414,6 +2414,18 @@ const korean = {
                 "**콘텐츠 기획과 규격 설정:** 게시물 제목, 해시태그, 본문을 먼저 작성한 뒤 피드용 정사각형과 스토리 및 릴스용 세로형 중 규격을 선택하고, 디자인을 입히기 전 스토리보드로 넘김 순서와 흐름을 맞췄습니다.",
                 "**아카이빙과 선별:** 생성한 이미지를 한곳에 모아두고 콘셉트와 완성도에 맞는 작업물만 선별해 최종 게시물로 마무리했습니다."
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/404-edition/brand-logo.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "녹색 유니폼 모델 위에 옷걸이 모양의 404 edition 로고를 얹은 카드",
+                  "caption": "404 Edition 로고",
+                  "narrow": true
+                }
+              ]
             }
           ]
         },
@@ -2448,6 +2460,27 @@ const korean = {
                   "caption": "오징어 게임 스페셜 에디션"
                 },
                 {
+                  "src": "./assets/projects/404-edition/squid-game-green.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "45번 녹색 유니폼을 입은 모델 카드",
+                  "caption": "오징어 게임 스페셜 에디션 (그린)"
+                },
+                {
+                  "src": "./assets/projects/404-edition/warhol-poster.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "레알 마드리드 X 앤디 워홀 콘셉트 유니폼을 입은 모델 포스터",
+                  "caption": "레알 마드리드 X 앤디 워홀"
+                },
+                {
+                  "src": "./assets/projects/404-edition/warhol-detail.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "파랑과 분홍 스플래터 패턴 유니폼과 디자인 설명",
+                  "caption": "앤디 워홀 에디션 디자인 디테일"
+                },
+                {
                   "src": "./assets/projects/404-edition/squid-game-color.webp",
                   "width": 1080,
                   "height": 1350,
@@ -2460,12 +2493,6 @@ const korean = {
                   "height": 1080,
                   "alt": "금색 장식의 흰 교복 재킷과 핵심 컬러 팔레트 카드",
                   "caption": "레알 마드리드 유스 교복"
-                },
-                {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
                 }
               ],
               "stretch": true

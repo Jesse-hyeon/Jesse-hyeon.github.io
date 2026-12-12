@@ -2341,7 +2341,7 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/demo-day/flashcards.webp",
+                  "src": "./assets/projects/demo-day/flashcards.webp?v=2",
                   "width": 1600,
                   "height": 900,
                   "alt": "아인슈타인의 AI 노트 화면. 업로드한 자료에서 정리한 중요 용어 카드와 행렬 곱셈 설명 확대",

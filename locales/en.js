@@ -2341,7 +2341,7 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/demo-day/flashcards.webp",
+                  "src": "./assets/projects/demo-day/flashcards.webp?v=2",
                   "width": 1600,
                   "height": 900,
                   "alt": "Einstein's AI note screen with key-term cards from the uploaded material and an enlarged matrix multiplication card",

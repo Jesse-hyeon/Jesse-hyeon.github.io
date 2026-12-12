@@ -2319,7 +2319,22 @@ const english = {
             },
             {
               "list": [
-                "**Automatic class sorting and summary notes:** When a lecture PDF is uploaded, the AI infers the course name and context, automatically builds classes and chapters, and provides an overall outline and key summary notes.",
+                "**Automatic class sorting and summary notes:** When a lecture PDF is uploaded, the AI infers the course name and context, automatically builds classes and chapters, and provides an overall outline and key summary notes."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/demo-day/class.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Einstein's class screen with the uploaded file structure, AI outline, and AI-generated notes summarizing key concepts",
+                  "caption": "Class screen: file structure and AI-generated notes"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Flashcard review of key terms:** Key terms of each chapter are organized into flashcards so learners can keep reviewing in one place without capturing the screen to ask separately.",
                 "**PDF-based quizzes and wrong-answer notes:** Quizzes are generated from the uploaded material and missed questions are recorded in wrong-answer notes, so learners can review while separating what they know from what they don't.",
                 "**Conversational audio learning:** We added an AI conversation-style audio learning feature so learners can grasp the key points by ear even when their eyes are tired from long screen time."

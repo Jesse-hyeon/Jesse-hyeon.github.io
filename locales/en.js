@@ -1062,14 +1062,8 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "H-Milan is a **football club at Handong Global University**. I played as a defender at **left back**."
-            }
-          ]
-        },
-        {
-          "title": "Activities in pictures",
-          "heading": "Activities in pictures",
-          "blocks": [
+              "p": "H-Milan is a **football club at Handong University**. Playing **left back** in the defensive line, I regularly took part in team training, intra-school matches and a regional intercollegiate tournament."
+            },
             {
               "gallery": [
                 {
@@ -1100,11 +1094,13 @@ const english = {
                   "alt": "Red team starting lineup",
                   "caption": "Red team lineup"
                 }
-              ]
+              ],
+              "stretch": true
             }
           ]
         }
-      ]
+      ],
+      "numbered": true
     },
     "sk-hynix-phase-1": {
       "title": "SK hynix Phase 1 PoC",

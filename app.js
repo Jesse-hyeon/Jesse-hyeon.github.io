@@ -393,7 +393,7 @@ function showDetail() {
   const tocItems = [{ id: "overview", label: entry.overviewTitle || text("ui.overview") }];
   const sections = entry.sections || [];
   // A page whose only section is the linked-experience list still gets "01." when it has child or related entries.
-  const numbered = sections.length > 1 || (!sections.length && (childrenOf(entry.id).length > 0 || (entry.related || []).length > 0));
+  const numbered = entry.numbered || sections.length > 1 || (!sections.length && (childrenOf(entry.id).length > 0 || (entry.related || []).length > 0));
   sections.forEach((block, index) => {
     const node = articleSection(block, index + 1, numbered);
     if (!node) return;

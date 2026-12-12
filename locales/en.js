@@ -2578,15 +2578,24 @@ const english = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/groom/notion.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "Praise team setlist, song list and setlist management in Notion",
                   "caption": "Early version built as a Notion page"
+                },
+                {
+                  "src": "./assets/projects/groom/notion-pitch.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "Presenting with a microphone beside the Notion screens",
+                  "caption": "Presenting the Notion version"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             },
             {
               "list": [

@@ -2578,15 +2578,24 @@ const korean = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/groom/notion.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "노션 페이지의 찬양팀 콘티와 곡 목록, 콘티 관리 화면",
                   "caption": "노션 페이지로 구현한 초기 버전"
+                },
+                {
+                  "src": "./assets/projects/groom/notion-pitch.webp",
+                  "width": 1024,
+                  "height": 768,
+                  "alt": "노션 화면을 띄우고 마이크를 든 채 발표하는 모습",
+                  "caption": "노션 버전 발표"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             },
             {
               "list": [

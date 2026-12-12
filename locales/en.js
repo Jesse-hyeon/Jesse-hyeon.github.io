@@ -2768,7 +2768,7 @@ const english = {
     },
     "sw-festival-stock": {
       "title": "Smart SW Contest — Top Excellence Award: Smart Ants",
-      "summary": "Awarded for a service that automatically checks the returns of picks by YouTubers who recommend stocks and coins",
+      "summary": "A service that automatically checks the returns of picks by YouTubers who recommend stocks and coins",
       "detailRole": "Planning, Presentation",
       "domain": "Software convergence, Service planning",
       "sections": [
@@ -2836,7 +2836,7 @@ const english = {
     },
     "sw-festival": {
       "title": "Smart SW Contest — Top Excellence Award: Groom",
-      "summary": "Awarded for a setlist and sheet music manager for bands",
+      "summary": "A setlist and sheet music manager for bands, Groom",
       "detailRole": "Planning, Design, Development",
       "domain": "Software convergence, Service planning",
       "links": [

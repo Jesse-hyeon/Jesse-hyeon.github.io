@@ -2768,7 +2768,7 @@ const korean = {
     },
     "sw-festival-stock": {
       "title": "스마트 SW 공모전 최우수상: 똑똑한 개미",
-      "summary": "주식 및 코인 추천 유튜버의 종목 수익률 자동 검증 서비스로 수상",
+      "summary": "주식 및 코인 추천 유튜버의 종목 수익률 자동 검증 서비스",
       "detailRole": "기획, 발표",
       "domain": "SW 융합, 서비스 기획",
       "sections": [
@@ -2836,7 +2836,7 @@ const korean = {
     },
     "sw-festival": {
       "title": "스마트 SW 공모전 최우수상: Groom",
-      "summary": "합주팀을 위한 콘티 및 악보 관리 서비스로 수상",
+      "summary": "합주팀을 위한 콘티 및 악보 관리 서비스 Groom",
       "detailRole": "기획, 디자인, 개발",
       "domain": "SW 융합, 서비스 기획",
       "links": [

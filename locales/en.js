@@ -2391,6 +2391,9 @@ const english = {
                   "caption": "Wrong-answer notes for focused review"
                 }
               ]
+            },
+            {
+              "p": "Above all, the key decision was to leave out a chat feature on purpose. We deliberately reduced the freedom that makes students agonize over how to phrase a question, and designed a structure that lets them focus purely on studying by following a set learning pipeline."
             }
           ]
         },

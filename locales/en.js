@@ -2154,7 +2154,7 @@ const english = {
       "sections": [
         {
           "title": "Problem",
-          "heading": "Problem: getting answers without learning",
+          "heading": "Problem",
           "blocks": [
             {
               "p": "With the arrival of AI, a flood of learning tools appeared, but using them myself showed a different reality. The time I spent studying hadn't dropped much, and what I learned no longer stayed in memory as long as it used to. The project started from the suspicion that there is a fundamental flaw in the way we study with AI today."

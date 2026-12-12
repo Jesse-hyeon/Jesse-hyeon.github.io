@@ -2487,6 +2487,17 @@ const english = {
                 "**Link-based automatic analysis:** paste a YouTube video link into the input box on the website and see the results within 30 seconds to 1 minute.",
                 "**Returns by period:** compare how each pick’s return changed 3 days, 1 week and 2 weeks after the video was uploaded, at a glance."
               ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/stock-checker/analysis.webp",
+                  "width": 728,
+                  "height": 476,
+                  "alt": "Analysis screen listing each video’s upload date and the 3-day, 1-week and 2-week returns of IONQ, NVDA and TSLA",
+                  "caption": "Analysis screen"
+                }
+              ]
             }
           ]
         },

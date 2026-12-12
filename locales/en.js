@@ -2175,6 +2175,17 @@ const english = {
             },
             {
               "p": "The cause was passive learning: skipping the foundational stages of remembering and understanding, reading only the AI's answers and mistaking that for understanding. In the end, I concluded that what's needed now is not a smarter AI but a tool designed so that the learner is the one in charge of learning."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/bloom.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Share of student conversations by Bloom's cognitive domains: creating 39.8%, evaluating 5.5% and analyzing 30.2% (over 70% higher-order thinking), applying 10.9%, understanding 10.0%, remembering 1.8%",
+                  "caption": "Students' AI conversation patterns by Bloom's cognitive domains"
+                }
+              ]
             }
           ]
         },

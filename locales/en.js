@@ -2696,6 +2696,9 @@ const english = {
       "related": [
         {
           "id": "sw-festival"
+        },
+        {
+          "id": "sw-festival-stock"
         }
       ],
       "relatedTitle": "What followed"

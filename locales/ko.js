@@ -2696,6 +2696,9 @@ const korean = {
       "related": [
         {
           "id": "sw-festival"
+        },
+        {
+          "id": "sw-festival-stock"
         }
       ],
       "relatedTitle": "이어진 경험"

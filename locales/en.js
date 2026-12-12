@@ -246,14 +246,41 @@ const english = {
         {
           "title": "Why we ran it",
           "heading": "Why we ran it",
-          "headingOnly": true,
-          "blocks": []
+          "blocks": [
+            {
+              "p": "We started it with friends from the class of 2020, whom I grew close to through the football club, out of a wish to help local children. We agreed to open a booth during the university festival and donate the proceeds to support football equipment for Sunrin Orphanage."
+            }
+          ]
         },
         {
           "title": "Preparation and operation",
           "heading": "Preparation and operation",
-          "headingOnly": true,
-          "blocks": []
+          "blocks": [
+            {
+              "p": "One of our friends happened to have run a taco food truck for about a year, so we drew on that know-how and chose Doritos walking tacos, which are easy to enjoy at a festival, as our menu. We decorated the booth by hanging the football jerseys each of us owned and making the posters by hand."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/taco-booth/booth.webp",
+                  "width": 1290,
+                  "height": 2293,
+                  "alt": "The taco booth decorated with handmade posters, a menu board and football jerseys"
+                },
+                {
+                  "src": "./assets/projects/taco-booth/cooking.webp",
+                  "width": 568,
+                  "height": 1008,
+                  "alt": "Making a Doritos walking taco"
+                }
+              ],
+              "caption": "Posters and menu board at the festival booth, and cooking on site",
+              "proportional": true
+            },
+            {
+              "p": "Rather than splitting up roles, we all prepared ingredients, set up the site and handled cooking and sales together over two days. More people came than expected and we ran out of ingredients and chips midway, but we rushed out to restock and finished selling happily to the end."
+            }
+          ]
         }
       ],
       "links": [

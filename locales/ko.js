@@ -2286,6 +2286,14 @@ const korean = {
             }
           ]
         }
+      ],
+      "related": [
+        {
+          "id": "demo-day-award"
+        },
+        {
+          "id": "rpm-award-2025"
+        }
       ]
     },
     "demo-day-award": {
@@ -2386,6 +2394,9 @@ const korean = {
         }
       ],
       "related": [
+        {
+          "id": "rpm-award-2025"
+        },
         {
           "id": "g-star-award"
         }
@@ -2541,6 +2552,14 @@ const korean = {
         {
           "label": "RPM 스케치 영상 (YouTube)",
           "url": "https://www.youtube.com/watch?v=VSOh-GtB0NU"
+        }
+      ],
+      "related": [
+        {
+          "id": "demo-day-award"
+        },
+        {
+          "id": "g-star-award"
         }
       ]
     },

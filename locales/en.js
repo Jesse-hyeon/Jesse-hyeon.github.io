@@ -2378,72 +2378,52 @@ const english = {
       "domain": "Generative AI, Branding",
       "sections": [
         {
-          "title": "Start",
-          "heading": "Start: wanting to use new tools well",
-          "blocks": [
-            {
-              "p": "A **hobby project** started when image-generating AI was booming, out of a wish to make good use of new services such as Midjourney and Runway."
-            }
-          ]
-        },
-        {
           "title": "Concept",
-          "heading": "Concept: 404, kits that don't exist",
+          "heading": "Concept",
           "blocks": [
             {
-              "quote": "If 404 means 'not found', let's make kits that don't exist."
+              "quote": "\"If 404 means not found, let’s make uniforms that don’t exist.\""
             },
             {
-              "p": "The name stands for an **Unfound Vision**: not merely something unseen but a space no one has seen yet. We imagined pairings that never happened, such as Chelsea meeting Mercedes-Benz. These are personal concept works, unaffiliated with any club or brand."
+              "p": "I started this as a **hobby project** when image-generation AI was spreading fast, wanting to work hands-on with tools like Midjourney and Runway. Under the slogan **Unfound Vision**, which means not just something that does not exist but new territory no one has seen yet, we imagined collaborations between clubs and brands that are not real, such as Chelsea with Mercedes-Benz or Paris Baguette X PSG, and made them our concepts."
+            },
+            {
+              "figures": [
+                {
+                  "src": "",
+                  "width": 16,
+                  "height": 9,
+                  "alt": ""
+                }
+              ]
             }
           ]
         },
         {
-          "title": "Workflow",
-          "heading": "Workflow: one shared format",
+          "title": "Production and branding",
+          "heading": "Production and branding",
           "blocks": [
+            {
+              "p": "To work faster, we first set **brand guidelines and a production template**, then collaborated on that basis."
+            },
             {
               "list": [
-                "**Copy first:** post title, hashtags and caption",
-                "**Format:** feed (1080×1080) or story and reels (1080×1920)",
-                "**Storyboard:** images and text in swipe order, no design needed"
+                "**Brand guidelines:** set a consistent visual tone around a hanger logo shaped from the number 404, a neon green accent colour and the slogan Unfound Vision.",
+                "**Content planning and formats:** wrote each post’s title, hashtags and caption first, chose a square feed format or a vertical story and reel format, and settled the swipe order and flow with a storyboard before designing.",
+                "**Archiving and selection:** gathered the generated images in one place and finished only the work that met the concept and quality bar as final posts."
               ]
-            },
-            {
-              "p": "Images were archived in one place and the selected ones finished into posts, with a **brand guideline** covering logo, color and naming."
             }
           ]
         },
         {
-          "title": "Works",
-          "heading": "Works",
+          "title": "Work",
+          "heading": "Work",
           "blocks": [
             {
+              "p": "Starting from each club’s colours and identity, we planned fictional editions in **three directions**: imagined sponsor collaborations pairing unexpected names, such as Dortmund with Kakao, Tottenham with Puradak and Newcastle with Stüssy; special editions drawing on Squid Game and Andy Warhol; and lookbooks reaching into life off the pitch, such as a Real Madrid youth school uniform and Liverpool streetwear. Every piece used the same card format, with numbering on the left and the key colour palette, to keep the series consistent."
+            },
+            {
               "gallery": [
-                {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
-                },
                 {
                   "src": "",
                   "width": 1,

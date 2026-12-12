@@ -285,8 +285,9 @@ function articleFigure(item, className = "article-figure") {
   if (item.height) image.setAttribute("height", String(item.height));
   frame.append(image);
   figure.append(frame);
-  figureCount += 1;
+  // Only captioned images take a number, so the visible numbering has no gaps.
   if (item.caption) {
+    figureCount += 1;
     const caption = element("figcaption");
     caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
     figure.append(caption);

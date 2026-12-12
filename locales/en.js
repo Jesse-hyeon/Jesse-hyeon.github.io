@@ -2944,6 +2944,16 @@ const english = {
           "blocks": [
             {
               "p": "In the Addiction Psychology Society, advised by a **professor of counseling psychology**, I learned addiction treatment practice grounded in **motivational enhancement theory**, along with basic statistics and experimental design. I joined as a co-researcher while still an undergraduate new to research, focused on **model design and research methodology**, and carried the work through to a conference poster."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/addiction-psychology/group.webp",
+                  "width": 1024,
+                  "height": 769,
+                  "alt": "Members of the Addiction Psychology Society posing on the steps in front of a building"
+                }
+              ]
             }
           ]
         },

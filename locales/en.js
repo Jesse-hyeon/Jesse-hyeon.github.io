@@ -279,6 +279,17 @@ const english = {
             },
             {
               "p": "Rather than splitting up roles, we all prepared ingredients, set up the site and handled cooking and sales together over two days. More people came than expected and we ran out of ingredients and chips midway, but we rushed out to restock and finished selling happily to the end."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/taco-booth/selling.webp",
+                  "width": 1600,
+                  "height": 1021,
+                  "alt": "Friends in football jerseys preparing tacos at the festival booth",
+                  "caption": "Selling at the festival booth"
+                }
+              ]
             }
           ]
         }

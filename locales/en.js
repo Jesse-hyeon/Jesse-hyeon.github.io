@@ -2816,10 +2816,10 @@ const english = {
           "heading": "My role and lessons",
           "blocks": [
             {
-              "p": "In this project I focused on **interviewing performing arts practitioners and selling to theater company staff**."
+              "p": "In this project I focused on **interviewing performing arts practitioners and selling to theater companies**."
             },
             {
-              "p": "Preparing shows myself in my high school drama club helped me understand the field. Knowing the process and hassle behind putting on a show, I could quickly relate to the difficulties of company staff, and I proposed our service to them on that basis. Going out in person to meet and persuade them, I came to understand the problems they face."
+              "p": "Preparing shows myself in my high school drama club helped me understand the field. Knowing the process and hassle behind putting on a show, I could quickly relate to the difficulties of company staff, and I proposed our service on that basis. Going out in person to meet and persuade people in the field, I learned to hear customers’ problems up close and work them out."
             },
             {
               "gallery": [

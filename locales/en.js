@@ -370,13 +370,7 @@ const english = {
             },
             {
               "p": "Throughout, I focused on **communication with the other teams**: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also put a lot of care into coordinating participants' schedules and renting and running recording spaces to see the performance through."
-            }
-          ]
-        },
-        {
-          "title": "Work screens",
-          "heading": "Work screens",
-          "blocks": [
+            },
             {
               "gallery": [
                 {
@@ -390,14 +384,9 @@ const english = {
                   "width": 16,
                   "height": 9,
                   "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
                 }
-              ]
+              ],
+              "caption": "DAW work screens"
             }
           ]
         }

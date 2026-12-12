@@ -372,21 +372,15 @@ const english = {
               "p": "Throughout, I focused on **communication with the other teams**: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also put a lot of care into coordinating participants' schedules and renting and running recording spaces to see the performance through."
             },
             {
-              "gallery": [
+              "figures": [
                 {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
-                },
-                {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
+                  "src": "./assets/projects/choir/daw.webp",
+                  "width": 2000,
+                  "height": 1242,
+                  "alt": "Cubase project with stacked vocal, drum, bass, keyboard and guitar tracks",
+                  "caption": "DAW work screen"
                 }
-              ],
-              "caption": "DAW work screens"
+              ]
             }
           ]
         }

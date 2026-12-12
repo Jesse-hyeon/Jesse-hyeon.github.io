@@ -2462,21 +2462,46 @@ const english = {
     },
     "sw-festival-stock": {
       "title": "Smart SW Contest — Top Excellence Award: Stock Pick Checker",
-      "summary": "Awarded for a service that automatically checks the returns of stock and coin picks by YouTubers",
+      "summary": "Awarded for a service that automatically checks the returns of picks by YouTubers who recommend stocks and coins",
       "detailRole": "Planning, Presentation",
       "domain": "Software convergence, Service planning",
       "sections": [
         {
-          "title": "Stock pick checker",
-          "heading": "Checking YouTube stock picks: preventing stock-tip scams",
+          "title": "Problem",
+          "heading": "Problem",
           "blocks": [
             {
-              "p": "A service that **automatically checks the returns** of picks made by YouTubers who recommend stocks and coins, aimed at preventing stock-tip chat room scams."
+              "p": "While studying stocks and coins, I saw that many stock-pick videos ended up promoting **illegal stock-tip chat rooms**, and saw this as a problem. According to a 2023 survey by the Korea Finance Consumer Federation, **34.2%** of respondents had lost money through stock-tip rooms, while only 11% had made a profit from illegal ones. Beyond after-the-fact responses such as legal sanctions or channel suspensions, we built a service that helps individual investors judge for themselves with objective indicators."
+            }
+          ]
+        },
+        {
+          "title": "Core features",
+          "heading": "Core features",
+          "blocks": [
+            {
+              "p": "When you enter a video link from a YouTuber who recommends coins or US stocks, it **automatically analyzes the actual performance** of the picks mentioned in videos from the past month."
             },
             {
               "list": [
-                "**Team:** Smart Ants (2 members)",
-                "**My role:** service planning and presentation"
+                "**Link-based automatic analysis:** paste a YouTube video link into the input box on the website and see the results within 30 seconds to 1 minute.",
+                "**Returns by period:** compare how each pick’s return changed 3 days, 1 week and 2 weeks after the video was uploaded, at a glance."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Expected impact",
+          "heading": "Expected impact",
+          "blocks": [
+            {
+              "p": "We aimed to give individual investors a basis for rational decisions through quantitative data on past performance."
+            },
+            {
+              "list": [
+                "**Support for rational investment decisions:** judge by actual returns and price movements since the pick instead of the subjective account in the video.",
+                "**Identifying reliable YouTubers:** a basis for telling apart honest sources with proven performance, and checking their ranking, from the cumulative results of their picks.",
+                "**Preventing stock-tip room damage:** objective verification indicators let investors filter out exaggerated promotion and the lure of illegal chat rooms themselves."
               ]
             }
           ]

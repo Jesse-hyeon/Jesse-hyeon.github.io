@@ -224,22 +224,6 @@ const entries = [
     "detail": true
   },
   {
-    "id": "sabong-band-first-performance",
-    "group": "2024",
-    "order": 6,
-    "category": "activity",
-    "startDate": "2024-04",
-    "parentId": "sabong-band"
-  },
-  {
-    "id": "sabong-band-second-performance",
-    "group": "2024",
-    "order": 7,
-    "category": "activity",
-    "startDate": "2024-10",
-    "parentId": "sabong-band"
-  },
-  {
     "id": "choir-director-2024",
     "group": "2024",
     "order": 9,

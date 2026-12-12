@@ -113,8 +113,6 @@ const english = {
     "likelion-planning-track": "LikeLion Planning Track",
     "rpm-award-2024": "RPM Encouragement Award",
     "addiction-psychology": "Addiction Psychology",
-    "sabong-band-first-performance": "1st Performance",
-    "sabong-band-second-performance": "2nd Performance",
     "choir-director-2024": "2nd Direction",
     "choir-director-2023": "1st Direction",
     "t-lab": "T-LAB Society",
@@ -273,7 +271,7 @@ const english = {
         },
         {
           "title": "First show",
-          "heading": "First show",
+          "heading": "First show (2024.04)",
           "blocks": [
             {
               "gallery": [
@@ -307,7 +305,7 @@ const english = {
         },
         {
           "title": "Second show",
-          "heading": "Second show",
+          "heading": "Second show (2024.10)",
           "blocks": [
             {
               "gallery": [
@@ -3013,14 +3011,6 @@ const english = {
           ]
         }
       ]
-    },
-    "sabong-band-first-performance": {
-      title: "Sabong Band 1st Performance",
-      summary: "Planning and Performance",
-    },
-    "sabong-band-second-performance": {
-      title: "Sabong Band 2nd Performance",
-      summary: "Planning and Performance",
     },
     "choir-director-2024": {
       title: "Second Music Direction",

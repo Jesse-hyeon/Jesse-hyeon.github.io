@@ -113,8 +113,6 @@ const korean = {
     "likelion-planning-track": "멋사 기획 트랙",
     "rpm-award-2024": "RPM 장려상",
     "addiction-psychology": "중독심리학회",
-    "sabong-band-first-performance": "1차 공연",
-    "sabong-band-second-performance": "2차 공연",
     "choir-director-2024": "2차 디렉팅",
     "choir-director-2023": "1차 디렉팅",
     "t-lab": "기술창업학회 T-LAB"
@@ -273,7 +271,7 @@ const korean = {
         },
         {
           "title": "1차 공연",
-          "heading": "1차 공연",
+          "heading": "1차 공연 (2024.04)",
           "blocks": [
             {
               "gallery": [
@@ -307,7 +305,7 @@ const korean = {
         },
         {
           "title": "2차 공연",
-          "heading": "2차 공연",
+          "heading": "2차 공연 (2024.10)",
           "blocks": [
             {
               "gallery": [
@@ -3013,14 +3011,6 @@ const korean = {
           ]
         }
       ]
-    },
-    "sabong-band-first-performance": {
-      "title": "사봉밴드 1차 공연",
-      "summary": "기획 및 공연"
-    },
-    "sabong-band-second-performance": {
-      "title": "사봉밴드 2차 공연",
-      "summary": "기획 및 공연"
     },
     "choir-director-2024": {
       "title": "2차 음악 디렉팅",

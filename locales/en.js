@@ -2505,6 +2505,24 @@ const english = {
               ]
             }
           ]
+        },
+        {
+          "title": "Award",
+          "heading": "Award",
+          "blocks": [
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/stock-checker/certificate.webp",
+                  "width": 1022,
+                  "height": 1416,
+                  "alt": "Top Excellence Award certificate for team Smart Ants, 2024 Handong SW Festival Smart SW Contest",
+                  "caption": "Smart SW Contest Top Excellence Award certificate",
+                  "narrow": true
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2612,6 +2630,24 @@ const english = {
                 "**Shared score library:** keeps the team’s sheet music, with search by title, version and chord, in list or gallery view.",
                 "**Setlist PDF editing:** groups songs in playing order, tracks what was played when and exports a print-ready PDF.",
                 "**12-key chord conversion:** converts the chords on a score to any key at once, cutting the time spent transposing."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Award",
+          "heading": "Award",
+          "blocks": [
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/certificate.webp",
+                  "width": 1058,
+                  "height": 1424,
+                  "alt": "Top Excellence Award certificate for team Groom, 2024 Handong SW Festival Smart SW Contest",
+                  "caption": "Smart SW Contest Top Excellence Award certificate",
+                  "narrow": true
+                }
               ]
             }
           ]

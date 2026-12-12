@@ -320,7 +320,12 @@ function articleSection(block, number, numbered) {
     } else if (item.chart) node.append(chartCard(item.chart));
     else if (item.table) node.append(dataTable(item.table));
     else if (item.subheading) node.append(element("h3", "article-subheading", item.subheading));
-    else if (item.figures) for (const figure of item.figures) node.append(articleFigure(figure));
+    else if (item.figures) for (const figure of item.figures) {
+      const shown = articleFigure(figure);
+      // Portrait documents such as certificates stay narrower than the column.
+      if (figure.narrow) shown.className += " article-figure--narrow";
+      node.append(shown);
+    }
     else if (item.gallery) {
       // A shared caption makes the whole row one numbered figure.
       const gallery = element(item.caption ? "figure" : "div", item.even ? "article-gallery article-gallery--even" : "article-gallery");

@@ -2515,11 +2515,6 @@ const english = {
             }
           ]
         }
-      ],
-      "related": [
-        {
-          "id": "g-star-award"
-        }
       ]
     },
     "404-edition": {

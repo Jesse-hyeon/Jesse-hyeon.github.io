@@ -274,7 +274,7 @@ const korean = {
                   "alt": "도리토스 워킹 타코를 조리하는 모습"
                 }
               ],
-              "caption": "축제 부스의 포스터와 메뉴판, 조리 현장",
+              "caption": "축제 부스 현장",
               "proportional": true
             },
             {

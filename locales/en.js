@@ -274,7 +274,7 @@ const english = {
                   "alt": "Making a Doritos walking taco"
                 }
               ],
-              "caption": "Posters and menu board at the festival booth, and cooking on site",
+              "caption": "The festival booth on site",
               "proportional": true
             },
             {

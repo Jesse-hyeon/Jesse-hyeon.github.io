@@ -2151,11 +2151,6 @@ const english = {
       "summary": "commit, a service that helps students learn for themselves instead of outsourcing their thinking to AI",
       "detailRole": "PM, Planning, Frontend, Pitch",
       "domain": "EdTech, AI learning tool",
-      "source": {
-        "label": "Competition",
-        "title": "G-STAR Startup Competition",
-        "venue": "commit · Team of three · Nov 2025 · Top Excellence Award (Gyeongsangbuk-do Governor's Award)"
-      },
       "sections": [
         {
           "title": "Problem",
@@ -2185,6 +2180,9 @@ const english = {
               ]
             },
             {
+              "p": "Rather than simply growing the user base, we focused on verifying whether real learning effects occur, running a test with 100 beta users, and refined the theoretical soundness of the learning design with advice from a professor of educational technology."
+            },
+            {
               "figures": [
                 {
                   "src": "./assets/projects/g-star/dashboard.webp",
@@ -2205,9 +2203,6 @@ const english = {
                   "caption": "Knowledge tree: concept structure of study material"
                 }
               ]
-            },
-            {
-              "p": "Rather than simply growing the user base, we focused on verifying whether real learning effects occur, running a test with 100 beta users, and refined the theoretical soundness of the learning design with advice from a professor of educational technology."
             }
           ]
         },

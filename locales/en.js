@@ -2782,40 +2782,44 @@ const english = {
       "sections": [
         {
           "title": "Problem",
-          "heading": "Problem: understaffed show planning",
+          "heading": "Problem",
           "blocks": [
             {
-              "p": "In small theater companies, actors often handle planning too. In a **survey of 40** people in the field, promotion and marketing, administration and venue booking were the hardest tasks."
+              "p": "As of 2023, Korea had 4,294 performing arts organizations and the number kept growing, yet small theater companies can rarely afford dedicated planning staff, so actors often take on planning and operations themselves. In a **survey of 40** people in the field, promotion and marketing, administration and venue booking were the hardest tasks, in that order."
+            },
+            {
+              "p": "The market structure also weighed on theater companies. With an average ticket price of 41,131 won, the barrier to attending was high and show information was scattered, so about 20% of all seats were left empty or filled by non-paying guests. Booking agency fees averaging 10% and reaching 25% were also hard for small companies to bear."
             }
           ]
         },
         {
-          "title": "Service",
-          "heading": "Service: booking and promotion in one place",
+          "title": "Service planning",
+          "heading": "Service planning",
           "blocks": [
+            {
+              "p": "We planned **Alterz**, a performing arts platform that lowers the operating burden on new theater companies and small project groups. To solve the venue, audience and promotion cost problems confirmed in the field, we built core services connecting companies with audiences."
+            },
             {
               "list": [
-                "**Curling:** search and compare venues by region, budget and equipment, then handle screening, booking and payment",
-                "**Spotlight:** a promotion channel recommending shows based on audience taste and viewing history"
+                "**Curling:** a booking service to search and compare venues by region, budget and equipment, then handle screening, reservation and payment in one go.",
+                "**Spotlight:** a promotion channel recommending shows based on audience taste and viewing history.",
+                "**Promotion agency and unsold seats:** designed to ease audience building and unsold seats through promotional materials such as posters, pamphlets and teaser videos, Instagram and blog promotion, low-fee ticketing and group ticket purchases."
               ]
+            },
+            {
+              "p": "To work with real theater companies, we produced a company brochure, ran SNS and blog channels, and handled promotion for **6 theater festivals and 47 shows**, including the 8th Neulpureun Theater Festival and the 13th Seoul Future Theater Festival."
             }
           ]
         },
         {
-          "title": "Lessons",
-          "heading": "Lessons: meeting practitioners in person",
+          "title": "My role and lessons",
+          "heading": "My role and lessons",
           "blocks": [
             {
-              "p": "I **met practitioners in person to interview and sell** to them. I learned how to approach customers by listening to their situation and explaining the service."
-            }
-          ]
-        },
-        {
-          "title": "Result",
-          "heading": "Result",
-          "blocks": [
+              "p": "In this project I focused on **interviewing performing arts practitioners and selling to theater company staff**."
+            },
             {
-              "p": "The team received the **Encouragement Award** at the RPM Startup Competition."
+              "p": "Preparing shows myself in my high school drama club helped me understand the field. Knowing the process and hassle behind putting on a show, I could quickly relate to the difficulties of company staff, and I proposed our service to them on that basis. Going out in person to meet and persuade them, I came to understand the problems they face."
             }
           ]
         }

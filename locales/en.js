@@ -2335,7 +2335,22 @@ const english = {
             },
             {
               "list": [
-                "**Flashcard review of key terms:** Key terms of each chapter are organized into flashcards so learners can keep reviewing in one place without capturing the screen to ask separately.",
+                "**Flashcard review of key terms:** Key terms of each chapter are organized into flashcards so learners can keep reviewing in one place without capturing the screen to ask separately."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/demo-day/flashcards.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Einstein's AI note screen with key-term cards from the uploaded material and an enlarged matrix multiplication card",
+                  "caption": "Flashcards: key terms from the uploaded material"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**PDF-based quizzes and wrong-answer notes:** Quizzes are generated from the uploaded material and missed questions are recorded in wrong-answer notes, so learners can review while separating what they know from what they don't.",
                 "**Conversational audio learning:** We added an AI conversation-style audio learning feature so learners can grasp the key points by ear even when their eyes are tired from long screen time."
               ]

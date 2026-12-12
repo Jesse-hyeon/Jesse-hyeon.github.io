@@ -193,7 +193,8 @@ const entries = [
     "order": 8,
     "category": "activity",
     "startDate": "2023-10",
-    "endDate": "2024-12"
+    "endDate": "2024-12",
+    "hideLinked": true
   },
   {
     "id": "likelion-planning-track",

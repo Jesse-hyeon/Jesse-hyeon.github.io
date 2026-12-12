@@ -2951,7 +2951,8 @@ const korean = {
                   "src": "./assets/projects/addiction-psychology/group.webp",
                   "width": 1024,
                   "height": 769,
-                  "alt": "건물 앞 계단에 모여 단체 사진을 찍은 중독심리학회 구성원들"
+                  "alt": "건물 앞 계단에 모여 단체 사진을 찍은 중독심리학회 구성원들",
+                  "caption": "중독심리학회 단체사진"
                 }
               ]
             }

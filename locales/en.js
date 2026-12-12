@@ -2951,7 +2951,8 @@ const english = {
                   "src": "./assets/projects/addiction-psychology/group.webp",
                   "width": 1024,
                   "height": 769,
-                  "alt": "Members of the Addiction Psychology Society posing on the steps in front of a building"
+                  "alt": "Members of the Addiction Psychology Society posing on the steps in front of a building",
+                  "caption": "Addiction Psychology Society group photo"
                 }
               ]
             }

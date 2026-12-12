@@ -2357,39 +2357,17 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/demo-day/quiz.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "Einstein's quiz screen with multiple-choice questions generated from the uploaded material and an explanation for a wrong answer",
-                  "caption": "Quiz screen: questions and explanations from the uploaded material"
-                }
-              ]
-            },
-            {
-              "list": [
-                "**Conversational audio learning:** We added an AI conversation-style audio learning feature so learners can grasp the key points by ear even when their eyes are tired from long screen time."
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/demo-day/upload.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "Einstein screen recognizing courses from dragged files and creating classes",
-                  "caption": "Uploading material and creating classes"
-                }
-              ]
-            },
-            {
-              "figures": [
-                {
                   "src": "./assets/projects/demo-day/wrong-notes.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "Review screen collecting missed questions with explanations",
                   "caption": "Wrong-answer notes for focused review"
                 }
+              ]
+            },
+            {
+              "list": [
+                "**Conversational audio learning:** We added an AI conversation-style audio learning feature so learners can grasp the key points by ear even when their eyes are tired from long screen time."
               ]
             },
             {

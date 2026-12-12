@@ -2357,39 +2357,17 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "./assets/projects/demo-day/quiz.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "아인슈타인의 퀴즈 화면. 업로드한 자료로 생성된 객관식 문제와 오답 해설",
-                  "caption": "퀴즈 화면: 업로드한 자료 기반 문제와 해설"
-                }
-              ]
-            },
-            {
-              "list": [
-                "**대화형 오디오 학습:** 화면을 오래 보며 눈이 피로할 때도 귀로 핵심 내용을 파악할 수 있도록 AI 대화 형식의 오디오 학습 기능을 더했습니다."
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/demo-day/upload.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "강의자료를 끌어다 놓으면 수업을 인식해 클래스를 만드는 아인슈타인 화면",
-                  "caption": "자료 업로드와 클래스 자동 생성"
-                }
-              ]
-            },
-            {
-              "figures": [
-                {
                   "src": "./assets/projects/demo-day/wrong-notes.webp",
                   "width": 1600,
                   "height": 900,
                   "alt": "틀린 문제와 해설이 모여 있는 오답노트 화면",
                   "caption": "오답노트: 틀린 문제 중심의 반복 학습"
                 }
+              ]
+            },
+            {
+              "list": [
+                "**대화형 오디오 학습:** 화면을 오래 보며 눈이 피로할 때도 귀로 핵심 내용을 파악할 수 있도록 AI 대화 형식의 오디오 학습 기능을 더했습니다."
               ]
             },
             {

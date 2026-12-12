@@ -2453,8 +2453,8 @@ const english = {
     },
     "sw-festival": {
       "title": "Smart SW Contest — Top Excellence Award",
-      "summary": "Awarded for a stock-recommendation checker and for Groom, a setlist and sheet music manager",
-      "detailRole": "Planning, Design, Development, Presentation",
+      "summary": "Awarded for Groom, a setlist and sheet music manager",
+      "detailRole": "Planning, Design, Development",
       "domain": "Software convergence, Service planning",
       "links": [
         {
@@ -2464,23 +2464,8 @@ const english = {
       ],
       "sections": [
         {
-          "title": "Stock checker",
-          "heading": "① Checking YouTube stock picks: preventing stock-tip scams",
-          "blocks": [
-            {
-              "p": "A service to check whether stocks recommended on YouTube **actually rose afterwards**, aimed at preventing stock-tip chat room scams."
-            },
-            {
-              "list": [
-                "**Team:** Smart Ants (2 members)",
-                "**My role:** service planning and presentation"
-              ]
-            }
-          ]
-        },
-        {
           "title": "Groom",
-          "heading": "② Groom: scattered sheet music in one place",
+          "heading": "Groom: scattered sheet music in one place",
           "blocks": [
             {
               "p": "A **setlist and sheet music manager** for bands. In a **team of five**, I worked on planning, design and development."

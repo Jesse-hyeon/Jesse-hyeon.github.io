@@ -2943,16 +2943,16 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "A society advised by a **professor of counseling psychology**, where members learn addiction treatment practice grounded in **motivational enhancement theory**, along with basic statistics and experimental design. I joined as an **undergraduate learning research for the first time** and presented a conference poster as a co-researcher. The topic was **Instagram addiction**, and I focused on **model design and research methodology**."
+              "p": "In the Addiction Psychology Society, advised by a **professor of counseling psychology**, I learned addiction treatment practice grounded in **motivational enhancement theory**, along with basic statistics and experimental design. I joined as a co-researcher while still an undergraduate new to research, focused on **model design and research methodology**, and carried the work through to a conference poster."
             }
           ]
         },
         {
-          "title": "Study: Instagram addiction",
-          "heading": "Study: Instagram addiction",
+          "title": "Research",
+          "heading": "Research",
           "blocks": [
             {
-              "p": "Drawing on escape theory, we explained how a high tendency toward social comparison leads to Instagram addiction through **shame** and **self-control** as sequential mediators."
+              "p": "At the 2024 78th Korean Psychological Association Annual Convention, we presented a poster on **how university students' social comparison tendency affects Instagram addiction**. Drawing on escape theory, we tested a sequential mediation model in which social comparison tendency leads to Instagram addiction through shame and self-control."
             },
             {
               "figures": [
@@ -2961,7 +2961,7 @@ const english = {
                   "width": 1400,
                   "height": 1880,
                   "alt": "Abstract printed in the convention proceedings, with the research purpose, methods, results and keywords",
-                  "caption": "Abstract in the convention proceedings (some author details masked)"
+                  "caption": "Abstract, 78th Korean Psychological Association Annual Convention"
                 }
               ]
             },
@@ -2969,26 +2969,23 @@ const english = {
               "list": [
                 "**Sample:** 189 valid responses from university students who use Instagram",
                 "**Measures:** social comparison tendency, shame, self-control, Korean version of the Instagram addiction scale",
-                "**Analysis:** descriptive statistics and correlations, then sequential mediation with PROCESS Macro model 6",
-                "**Result:** the sequential mediation from social comparison tendency through shame and self-control to Instagram addiction was significant"
+                "**Analysis:** descriptive statistics and correlations in jamovi and SPSS, then sequential mediation with PROCESS Macro model 6",
+                "**Result:** confirmed a significant mediating effect of social comparison tendency on Instagram addiction through shame and self-control in sequence"
               ]
             }
           ]
         },
         {
-          "title": "Vacation study groups",
-          "heading": "Vacation study groups",
+          "title": "Study groups",
+          "heading": "Study groups",
           "blocks": [
             {
-              "p": "To build the knowledge the research needed, we ran these study groups over the vacation, and **I led the basic statistics and R groups myself.**"
+              "p": "To build the foundations the research needed, we ran study groups on statistics, methodology and analysis tools over the vacation, and **I led the basic statistics and R groups myself.**"
             },
             {
               "list": [
-                "Basics of psychological statistics",
-                "Research methods",
-                "Basic statistics (led)",
-                "SPSS",
-                "R (led)"
+                "**Led:** Basic statistics, R",
+                "**Joined:** Research methods, SPSS"
               ]
             }
           ]

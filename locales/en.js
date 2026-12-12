@@ -2820,6 +2820,27 @@ const english = {
             },
             {
               "p": "Preparing shows myself in my high school drama club helped me understand the field. Knowing the process and hassle behind putting on a show, I could quickly relate to the difficulties of company staff, and I proposed our service to them on that basis. Going out in person to meet and persuade them, I came to understand the problems they face."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/alterz/drama-club.webp",
+                  "width": 1280,
+                  "height": 720,
+                  "alt": "Drama cast posing with flowers in front of a convenience store stage set",
+                  "caption": "High school drama club performance"
+                },
+                {
+                  "src": "",
+                  "width": 3,
+                  "height": 4,
+                  "alt": "",
+                  "placeholder": "Certificate coming soon",
+                  "caption": "RPM Startup Competition Encouragement Award certificate"
+                }
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         }

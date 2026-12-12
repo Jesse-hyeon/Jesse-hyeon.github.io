@@ -347,6 +347,7 @@ html { scrollbar-color: var(--line) transparent; }
 .article-gallery .article-figure { margin: 0; }
 .article-gallery--stretch .article-figure { display: flex; flex-direction: column; }
 .article-gallery--stretch .article-figure-frame { flex: 1; display: flex; align-items: center; background: #fff; }
+.article-gallery--stretch .article-figure-slot { justify-content: center; }
 /* Charts of differing shapes share one box size, shown whole rather than cropped. */
 .article-gallery--even .article-figure img { aspect-ratio: 2 / 1; object-fit: contain; background: #fff; }
 .article-gallery > figcaption { grid-column: 1 / -1; text-align: center; font-size: 0.75rem; line-height: 1.6; color: var(--muted); word-break: keep-all; }

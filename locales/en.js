@@ -2392,18 +2392,126 @@ const english = {
       "summary": "Entered with the learning service commit",
       "detailRole": "PM, Planning, Frontend, Pitch",
       "domain": "EdTech, AI learning tool",
-      "source": {
-        "label": "Competition",
-        "title": "RPM Startup Competition",
-        "venue": "commit · Nov 2025 · Excellence Award"
-      },
       "sections": [
         {
-          "title": "Overview",
-          "heading": "Overview",
+          "title": "Problem",
+          "heading": "Problem",
           "blocks": [
             {
-              "p": "We entered **commit**, a service that helps students learn for themselves instead of outsourcing their thinking to AI, and received the **Excellence Award**. The problem, features and my role are described on the page for the G-STAR competition, entered around the same time."
+              "p": "With the arrival of AI, a flood of learning tools appeared, but using them myself showed a different reality. The time I spent studying hadn't dropped much, and what I learned no longer stayed in memory as long as it used to. The project started from the suspicion that there is a fundamental flaw in the way we study with AI today."
+            },
+            {
+              "p": "Related research revealed the same problem. In a University of Pennsylvania study, students who studied with GPT improved their assignment scores by 48% but scored 17% lower on an exam taken without AI. In Anthropic's analysis of 570,000 academic conversations, 47% were used to explore concepts and find answers, and applying Bloom's taxonomy of cognitive domains showed that higher-order thinking accounted for more than 70%."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/research.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Chart of a study where students who studied with GPT improved assignment scores by 48% but scored 17% lower on an exam without AI",
+                  "caption": "Assignment and exam scores of students who studied with GPT"
+                }
+              ]
+            },
+            {
+              "p": "The cause was passive learning: skipping the foundational stages of remembering and understanding, reading only the AI's answers and mistaking that for understanding. In the end, I concluded that what's needed now is not a smarter AI but a tool designed so that the learner is the one in charge of learning."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/bloom.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Share of student conversations by Bloom's cognitive domains: creating 39.8%, evaluating 5.5% and analyzing 30.2% (over 70% higher-order thinking), applying 10.9%, understanding 10.0%, remembering 1.8%",
+                  "caption": "Students' AI conversation patterns by Bloom's cognitive domains"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "heading": "Solution",
+          "blocks": [
+            {
+              "p": "Rather than having AI do the studying for the user, I designed the web service Commit so that users go through the foundational thinking stages of remembering, understanding and applying themselves and internalize concepts."
+            },
+            {
+              "list": [
+                "**Remember:** Tracks progress by course and changes in understanding by concept at a glance, and builds a steady study routine through a commit achievement log and review priorities."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/remember.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Commit's remember stage: understanding by concept, course management and the commit study log",
+                  "caption": "Remember: understanding by course and study log"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Understand:** When a lecture PDF is uploaded, quick notes are generated beside the original in advance, reducing the interruption of waiting for answers, and users can drag over a stuck passage to ask for an easier explanation right away."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/understand.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Commit's understand stage: quick notes beside the PDF and an easier explanation requested by dragging",
+                  "caption": "Understand: quick notes and drag-to-ask"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Apply:** Offers custom quizzes based on the understanding of the uploaded document, where users set the question type (multiple choice, short answer, OX), number of questions and difficulty."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/apply.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Commit's apply stage: quiz setup with question type, count and difficulty, and the quiz screen",
+                  "caption": "Apply: custom quiz generation"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Knowledge tree:** Goes beyond a simple summary by structuring the relationships from the basic concepts one must know to learn the material up to higher-level concepts, so users can grasp the context of knowledge."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/knowledge-tree-slide.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Knowledge tree splitting hallucinogens, stimulants and depressants by class, chemical family and mechanism",
+                  "caption": "Knowledge tree: structuring study concepts"
+                }
+              ]
+            },
+            {
+              "p": "Rather than simply growing the user base, we focused on verifying whether real learning effects occur, running a test with 100 beta users, and refined the theoretical soundness of the learning design with advice from a professor of educational technology."
+            }
+          ]
+        },
+        {
+          "title": "Award",
+          "heading": "Award",
+          "blocks": [
+            {
+              "p": "The project received the **Excellence Award** at the RPM Startup Competition."
             }
           ]
         }

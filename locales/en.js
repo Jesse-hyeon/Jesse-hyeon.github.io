@@ -292,6 +292,26 @@ const english = {
               ]
             }
           ]
+        },
+        {
+          "title": "Donation",
+          "heading": "Donation",
+          "blocks": [
+            {
+              "p": "After the festival, we visited Sunrin Orphanage in person and handed over the 750,000 won raised from running the booth to support football equipment. Carrying out an idea with like-minded friends and seeing it turn into real help for the children made it a meaningful memory."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/taco-booth/donation.webp",
+                  "width": 1800,
+                  "height": 899,
+                  "alt": "Group photo after visiting Sunrin Orphanage and delivering the 750,000 won donation",
+                  "caption": "Delivering the donation to Sunrin Orphanage"
+                }
+              ]
+            }
+          ]
         }
       ],
       "links": [

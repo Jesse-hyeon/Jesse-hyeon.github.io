@@ -2389,6 +2389,24 @@ const korean = {
           "blocks": [
             {
               "p": "스타트업 데모데이에 내가스터디 팀으로 참가해 전체 1위인 최우수상을 수상했습니다. 이후 초기 모델에서 드러난 요약 중심 학습의 한계를 보완해, 사용자가 직접 개념 구조와 사고 과정을 주도하는 Commit으로 서비스를 고도화했습니다."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/demo-day/pitch.webp",
+                  "width": 1440,
+                  "height": 1081,
+                  "alt": "스타트업 데모데이 무대에서 아인슈타인을 발표하는 모습"
+                },
+                {
+                  "src": "./assets/projects/demo-day/award.webp",
+                  "width": 1600,
+                  "height": 1090,
+                  "alt": "2025 한동 스타트업 데모데이 1위 시상 패널을 들고 찍은 사진"
+                }
+              ],
+              "caption": "스타트업 데모데이 발표와 시상",
+              "proportional": true
             }
           ]
         }

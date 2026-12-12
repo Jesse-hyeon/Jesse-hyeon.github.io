@@ -2389,6 +2389,24 @@ const english = {
           "blocks": [
             {
               "p": "We entered the startup Demo Day as team Naega Study and won the Top Excellence Award, first place overall. We then addressed the limits of summary-centered learning exposed by the early model, developing the service into Commit, where users lead the concept structure and thinking process themselves."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/demo-day/pitch.webp",
+                  "width": 1440,
+                  "height": 1081,
+                  "alt": "Pitching Einstein on the Startup Demo Day stage"
+                },
+                {
+                  "src": "./assets/projects/demo-day/award.webp",
+                  "width": 1600,
+                  "height": 1090,
+                  "alt": "Holding the first-place panel of the 2025 Handong Startup Demo Day"
+                }
+              ],
+              "caption": "Pitch and award at the Startup Demo Day",
+              "proportional": true
             }
           ]
         }

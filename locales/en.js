@@ -2496,34 +2496,35 @@ const english = {
       ],
       "sections": [
         {
-          "title": "Groom",
-          "heading": "Groom: scattered sheet music in one place",
+          "title": "Problem",
+          "heading": "Problem",
           "blocks": [
             {
-              "p": "A **setlist and sheet music manager** for bands. In a **team of five**, I worked on planning, design and development."
-            },
-            {
-              "p": "In a survey of 178 people, three in five used digital sheet music, yet more than half did not store it. Over 91% of teams shared it through **KakaoTalk**, where files soon expired and chord changes had to be redone."
+              "p": "Over ten years as a keyboard player and leader in church praise teams, I ran into the hassle of managing sheet music every week. In a **survey of 178** people who play in bands, three in five used digital sheet music, yet more than half did not keep the files, and over 91% of teams shared them through **KakaoTalk**. The core problems came down to three."
             },
             {
               "list": [
-                "**Library:** search by title, version and key, in list or gallery view",
-                "**Setlists:** group songs, track what was played when, and export to PDF",
-                "**Members:** invite to a workspace with a code"
+                "**Lost scores and repeated transcription:** KakaoTalk file downloads expire over time, so even for songs played before, we had to track down the arrangement and progression and transcribe them again.",
+                "**Tedious setlist PDF editing:** bundling several songs into a PDF that flows page by page took a long time, because the layout had to be redone for every new printout.",
+                "**Inefficient transposition:** every time a song changed key to suit the setting, the chords had to be edited and the sheet made again."
               ]
-            },
-            {
-              "p": "The first target was **church praise teams**, which meet most often and regularly. Before launch we **tested the idea for two months with the features built as a Notion page**, and all five participating teams kept using it."
-            },
-            {
-              "p": "**Still running today.** I redesigned the service after the award, now run it on my own, and **about 20 churches** have signed up and use it."
             }
           ]
         },
         {
-          "title": "Screens",
-          "heading": "Groom: from whiteboard to current version",
+          "title": "Development process",
+          "heading": "Development process",
           "blocks": [
+            {
+              "p": "With **church praise teams**, which meet most often and regularly, as the first target, I refined the service step by step from hypothesis testing to a solo relaunch."
+            },
+            {
+              "list": [
+                "**First hypothesis test:** before any web development, we built the essential features as a Notion page and tested them for two months with five praise teams in three regions. All five kept using it, confirming real demand.",
+                "**First and second MVPs:** in a team of five, I worked on planning, design and development, building two web MVPs and checking the user flow. The team was large for the scope, however, which slowed decisions and development.",
+                "**Solo third relaunch:** after the award, I kept going, redesigned and rebuilt the service on my own and relaunched it as a third version. I cut many proposed extras such as a community, song recommendations and team chat, and focused only on making the core features bands can use on the spot work well."
+              ]
+            },
             {
               "figures": [
                 {
@@ -2545,6 +2546,22 @@ const english = {
                   "caption": "MVP sheet music library"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "title": "Core features and current status",
+          "heading": "Core features and current status",
+          "blocks": [
+            {
+              "p": "The current version is built around core features that solve the three problems directly. I run it on my own, and **about 20 teams** have signed up and use it."
+            },
+            {
+              "list": [
+                "**Shared score library:** keeps the team’s sheet music, with search by title, version and chord, in list or gallery view.",
+                "**Setlist PDF editing:** groups songs in playing order, tracks what was played when and exports a print-ready PDF.",
+                "**12-key chord conversion:** converts the chords on a score to any key at once, cutting the time spent transposing."
+              ]
             },
             {
               "figures": [
@@ -2556,9 +2573,6 @@ const english = {
                   "caption": "Library in the current version"
                 }
               ]
-            },
-            {
-              "p": "The current version offers setlist PDF editing, chord transposition across 12 keys, a shared score library and member management."
             },
             {
               "figures": [

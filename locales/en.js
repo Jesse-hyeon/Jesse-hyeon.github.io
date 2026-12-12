@@ -2434,7 +2434,31 @@ const english = {
             },
             {
               "list": [
-                "**Content planning and formats:** wrote each post’s title, hashtags and caption first, chose a square feed format or a vertical story and reel format, and settled the swipe order and flow with a storyboard before designing.",
+                "**Content planning and formats:** wrote each post’s title, hashtags and caption first, chose a square feed format or a vertical story and reel format, and settled the swipe order and flow with a storyboard before designing."
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/404-edition/post-template.webp",
+                  "width": 1200,
+                  "height": 1087,
+                  "alt": "Template with the title, hashtags and caption of the Squid Game collaboration post",
+                  "caption": "Post writing template"
+                },
+                {
+                  "src": "./assets/projects/404-edition/storyboard.webp",
+                  "width": 1600,
+                  "height": 1336,
+                  "alt": "Storyboard arranging images for each numbered post",
+                  "caption": "Storyboard per post"
+                }
+              ],
+              "proportional": true,
+              "stretch": true
+            },
+            {
+              "list": [
                 "**Archiving and selection:** gathered the generated images in one place and finished only the work that met the concept and quality bar as final posts."
               ]
             }

@@ -2170,15 +2170,18 @@ const english = {
           ]
         },
         {
-          "title": "Service",
-          "heading": "Service: supporting remembering, understanding and applying",
+          "title": "Solution",
+          "heading": "Solution",
           "blocks": [
             {
+              "p": "Rather than having AI do the studying for the user, I designed the web service Commit so that users go through the foundational thinking stages of remembering, understanding and applying themselves and internalize concepts."
+            },
+            {
               "list": [
-                "**Remember:** course-level study history and concept-level understanding at a glance",
-                "**Understand:** upload a PDF to get quick notes beside it, and drag to ask about any passage",
-                "**Apply:** custom quizzes with chosen length, type and difficulty",
-                "**Knowledge tree:** structures how basic and advanced concepts connect"
+                "**Remember:** Tracks progress by course and changes in understanding by concept at a glance, and builds a steady study routine through a commit achievement log and review priorities.",
+                "**Understand:** When a lecture PDF is uploaded, quick notes are generated beside the original in advance, reducing the interruption of waiting for answers, and users can drag over a stuck passage to ask for an easier explanation right away.",
+                "**Apply:** Offers custom quizzes based on the understanding of the uploaded document, where users set the question type (multiple choice, short answer, OX), number of questions and difficulty.",
+                "**Knowledge tree:** Goes beyond a simple summary by structuring the relationships from the basic concepts one must know to learn the material up to higher-level concepts, so users can grasp the context of knowledge."
               ]
             },
             {
@@ -2202,6 +2205,9 @@ const english = {
                   "caption": "Knowledge tree: concept structure of study material"
                 }
               ]
+            },
+            {
+              "p": "Rather than simply growing the user base, we focused on verifying whether real learning effects occur, running a test with 100 beta users, and refined the theoretical soundness of the learning design with advice from a professor of educational technology."
             }
           ]
         },

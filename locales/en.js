@@ -2749,11 +2749,6 @@ const english = {
       "summary": "Alterz, an all-in-one planning solution helping small theater companies book venues and promote shows",
       "detailRole": "Practitioner interviews, Sales",
       "domain": "Show planning, Promotion",
-      "source": {
-        "label": "Competition",
-        "title": "RPM Startup Competition",
-        "venue": "Team Alterz · 8 members · Nov 2024 · Encouragement Award"
-      },
       "sections": [
         {
           "title": "Problem",

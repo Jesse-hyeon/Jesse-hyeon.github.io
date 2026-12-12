@@ -2749,11 +2749,6 @@ const korean = {
       "summary": "소규모 극단의 공연장 대관과 홍보를 돕는 공연 기획 통합 솔루션 알터즈",
       "detailRole": "종사자 인터뷰, 영업",
       "domain": "공연 기획, 홍보",
-      "source": {
-        "label": "Competition",
-        "title": "RPM 창업경진대회",
-        "venue": "팀 알터즈 · 8인 · 2024.11 · 장려상"
-      },
       "sections": [
         {
           "title": "문제 정의",

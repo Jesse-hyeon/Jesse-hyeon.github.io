@@ -247,24 +247,22 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "Not an official club: friends who enjoy playing and singing came together to **make our own shows**."
-            },
-            {
-              "p": "I played **keyboard**, and we staged **two shows** of about **120 seats**."
+              "p": "Sabong Band is a **project team that made its own concerts**, formed by people who love playing instruments and singing. About **20 people** across performance, filming, sound and lighting teams handled **every part of the show** ourselves: booking the venue, decorating the space, installing lights, designing and promoting posters, selling tickets, sound and running the event."
             }
           ]
         },
         {
-          "title": "What we did",
-          "heading": "What we did",
+          "title": "My roles",
+          "heading": "My roles",
           "blocks": [
             {
+              "p": "With a lot of hands-on work from stage setup to on-site operations, I took on **concert planning, assistant sound mixing and keyboard**."
+            },
+            {
               "list": [
-                "**Planning** the show",
-                "**Booking the venue**",
-                "**Design** and decorating the space",
-                "**Sound setup**",
-                "Rehearsals and the **performance**"
+                "**Concert planning:** I built the full setlist and running time and coordinated the members' rehearsal schedule. Before the shows, I also handled notices and contact with people who had reserved tickets.",
+                "**Assistant sound mixing:** As assistant to the main sound engineer, I worked on balancing the sound, including EQ adjustment and compressor settings.",
+                "**Keyboard:** I joined the performance team as its keyboard player and was on stage for both the first and second concerts."
               ]
             }
           ]
@@ -326,7 +324,7 @@ const english = {
           ]
         }
       ],
-      "detailRole": "Keyboard, Event planning",
+      "detailRole": "Concert planning, assistant sound mixing, keyboard",
       "links": [
         {
           "label": "Watch the performances (YouTube)",

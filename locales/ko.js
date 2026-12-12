@@ -2461,7 +2461,7 @@ const korean = {
       ]
     },
     "sw-festival-stock": {
-      "title": "스마트 SW 공모전 최우수상: 추천 종목 검증",
+      "title": "스마트 SW 공모전 최우수상: 똑똑한 개미",
       "summary": "주식 및 코인 추천 유튜버의 종목 수익률 자동 검증 서비스로 수상",
       "detailRole": "기획, 발표",
       "domain": "SW 융합, 서비스 기획",
@@ -2489,15 +2489,24 @@ const korean = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/stock-checker/analysis.webp",
                   "width": 728,
                   "height": 476,
                   "alt": "추천 영상별 업로드 날짜와 IONQ, NVDA, TSLA의 3일, 1주, 2주 수익률을 보여주는 분석 화면",
                   "caption": "분석 화면"
+                },
+                {
+                  "src": "./assets/projects/stock-checker/certificate.webp",
+                  "width": 1022,
+                  "height": 1416,
+                  "alt": "팀 똑똑한 개미의 2024 한동 SW Festival 스마트 SW 공모전 최우수상 상장",
+                  "caption": "스마트 SW 공모전 최우수상 상장"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         },
@@ -2513,24 +2522,6 @@ const korean = {
                 "**이성적인 투자 판단 지원:** 주관적인 영상 설명 대신 추천 시점 이후의 실제 수익률과 주가 변동 추이를 근거로 판단할 수 있도록 돕습니다.",
                 "**신뢰도 기반 유튜버 판별:** 누적 추천 종목의 성과를 기준으로 정직하고 퍼포먼스가 검증된 정보 제공자를 분별하고 순위를 확인할 수 있는 기준을 제시합니다.",
                 "**불법 리딩방 피해 예방:** 객관적 검증 지표를 제공해 개인 투자자가 스스로 과장된 홍보와 불법 리딩방의 유혹을 걸러낼 수 있게 합니다."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "수상",
-          "heading": "수상",
-          "blocks": [
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/stock-checker/certificate.webp",
-                  "width": 1022,
-                  "height": 1416,
-                  "alt": "팀 똑똑한 개미의 2024 한동 SW Festival 스마트 SW 공모전 최우수상 상장",
-                  "caption": "스마트 SW 공모전 최우수상 상장",
-                  "narrow": true
-                }
               ]
             }
           ]

@@ -2461,7 +2461,7 @@ const english = {
       ]
     },
     "sw-festival-stock": {
-      "title": "Smart SW Contest — Top Excellence Award: Stock Pick Checker",
+      "title": "Smart SW Contest — Top Excellence Award: Smart Ants",
       "summary": "Awarded for a service that automatically checks the returns of picks by YouTubers who recommend stocks and coins",
       "detailRole": "Planning, Presentation",
       "domain": "Software convergence, Service planning",
@@ -2489,15 +2489,24 @@ const english = {
               ]
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/stock-checker/analysis.webp",
                   "width": 728,
                   "height": 476,
                   "alt": "Analysis screen listing each video’s upload date and the 3-day, 1-week and 2-week returns of IONQ, NVDA and TSLA",
                   "caption": "Analysis screen"
+                },
+                {
+                  "src": "./assets/projects/stock-checker/certificate.webp",
+                  "width": 1022,
+                  "height": 1416,
+                  "alt": "Top Excellence Award certificate for team Smart Ants, 2024 Handong SW Festival Smart SW Contest",
+                  "caption": "Smart SW Contest Top Excellence Award certificate"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         },
@@ -2513,24 +2522,6 @@ const english = {
                 "**Support for rational investment decisions:** judge by actual returns and price movements since the pick instead of the subjective account in the video.",
                 "**Identifying reliable YouTubers:** a basis for telling apart honest sources with proven performance, and checking their ranking, from the cumulative results of their picks.",
                 "**Preventing stock-tip room damage:** objective verification indicators let investors filter out exaggerated promotion and the lure of illegal chat rooms themselves."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Award",
-          "heading": "Award",
-          "blocks": [
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/stock-checker/certificate.webp",
-                  "width": 1022,
-                  "height": 1416,
-                  "alt": "Top Excellence Award certificate for team Smart Ants, 2024 Handong SW Festival Smart SW Contest",
-                  "caption": "Smart SW Contest Top Excellence Award certificate",
-                  "narrow": true
-                }
               ]
             }
           ]

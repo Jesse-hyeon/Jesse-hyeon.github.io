@@ -343,7 +343,6 @@ html { scrollbar-color: var(--line) transparent; }
 .article-figure-slot { display: grid; place-items: center; background: repeating-linear-gradient(135deg, #f6f6f6 0 10px, #f1f1f1 10px 20px); }
 .article-figure-slot span { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; letter-spacing: 0.04em; color: var(--muted); }
 .article-quote { margin: 20px 0; padding: 4px 0 4px 18px; border-left: 2px solid var(--line); font-size: 1rem; line-height: 1.8; color: var(--ink); word-break: keep-all; }
-.article-figure--narrow { max-width: 380px; margin-inline: auto; }
 .article-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; }
 .article-gallery .article-figure { margin: 0; }
 .article-gallery--stretch .article-figure { display: flex; flex-direction: column; }

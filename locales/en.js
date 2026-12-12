@@ -264,13 +264,7 @@ const english = {
                 "**Sound mixing:** As assistant to the main sound engineer, I worked on balancing the sound, including EQ adjustment and compressor settings.",
                 "**Keyboard:** I joined the performance team as its keyboard player and was on stage for both the first and second concerts."
               ]
-            }
-          ]
-        },
-        {
-          "title": "First show",
-          "heading": "First show (2024.04)",
-          "blocks": [
+            },
             {
               "gallery": [
                 {
@@ -297,14 +291,9 @@ const english = {
                   "height": 1066,
                   "alt": "Playing the keyboard"
                 }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Second show",
-          "heading": "Second show (2024.10)",
-          "blocks": [
+              ],
+              "caption": "1st concert (2024.04)"
+            },
             {
               "gallery": [
                 {
@@ -319,7 +308,8 @@ const english = {
                   "height": 900,
                   "alt": "The band gathered around the keyboard after the second show"
                 }
-              ]
+              ],
+              "caption": "2nd concert (2024.10)"
             }
           ]
         }

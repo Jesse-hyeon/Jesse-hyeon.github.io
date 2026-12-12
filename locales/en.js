@@ -2351,7 +2351,22 @@ const english = {
             },
             {
               "list": [
-                "**PDF-based quizzes and wrong-answer notes:** Quizzes are generated from the uploaded material and missed questions are recorded in wrong-answer notes, so learners can review while separating what they know from what they don't.",
+                "**PDF-based quizzes and wrong-answer notes:** Quizzes are generated from the uploaded material and missed questions are recorded in wrong-answer notes, so learners can review while separating what they know from what they don't."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/demo-day/quiz.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Einstein's quiz screen with multiple-choice questions generated from the uploaded material and an explanation for a wrong answer",
+                  "caption": "Quiz screen: questions and explanations from the uploaded material"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Conversational audio learning:** We added an AI conversation-style audio learning feature so learners can grasp the key points by ear even when their eyes are tired from long screen time."
               ]
             },

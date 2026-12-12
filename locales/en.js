@@ -2211,7 +2211,7 @@ const english = {
           "heading": "Award",
           "blocks": [
             {
-              "p": "The project received the **Top Excellence Award (Gyeongsangbuk-do Governor's Award)** at the G-STAR Startup Competition."
+              "p": "Selected as my university's representative in a competition with 20 universities from the Gyeongbuk region, I took the stage in the finals and won the Top Excellence Award, finishing second overall."
             }
           ]
         }

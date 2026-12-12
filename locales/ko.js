@@ -2452,7 +2452,7 @@ const korean = {
       ]
     },
     "sw-festival": {
-      "title": "SW Festival 스마트 SW 공모전 최우수상",
+      "title": "스마트 SW 공모전 최우수상",
       "summary": "추천 종목 검증 서비스와 합주 콘티·악보 관리 서비스 Groom으로 각각 수상",
       "detailRole": "기획, 디자인, 개발, 발표",
       "domain": "SW 융합, 서비스 기획",

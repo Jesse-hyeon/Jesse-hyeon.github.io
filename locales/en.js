@@ -335,26 +335,22 @@ const english = {
       "sections": [
         {
           "title": "About",
-          "heading": "About: singing together across majors",
+          "heading": "About",
           "blocks": [
             {
-              "p": "The Handong Global University **college choir competition** is a tradition of more than 20 years in which each school expresses its character on stage. It aims to build **community** across majors."
+              "p": "The Handong Global University **college choir competition** is a campus tradition of more than 20 years, in which each school plans and produces its own **performance of about 12 minutes** reflecting the character and vision of its majors. Video, skits, parody lyrics, choreography and choral singing are woven into a single narrative, strengthening the sense of **community** within each school."
             }
           ]
         },
         {
-          "title": "Music work",
-          "heading": "Music work: from recording to mixing",
+          "title": "Role",
+          "heading": "Role",
           "blocks": [
             {
-              "p": "I served as music director twice: **2023 and 2024**."
+              "p": "I served twice, in **2023 and 2024**, as music director for the School of ICT and Entrepreneurship, responsible for the **entire sound** of the 12-minute performance. I did all the audio work a stage needs myself, from cut editing to recording and mixing."
             },
             {
-              "list": [
-                "Basic **audio editing** and working in a DAW (**Cubase**)",
-                "Recording **vocals, keyboard and band**",
-                "**Mixing** the recorded tracks"
-              ]
+              "p": "Throughout, I focused on **communication with the other teams**: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also put a lot of care into coordinating participants' schedules and renting and running recording spaces to see the performance through."
             }
           ]
         },

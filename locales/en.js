@@ -2163,6 +2163,17 @@ const english = {
               "p": "Related research revealed the same problem. In a University of Pennsylvania study, students who studied with GPT improved their assignment scores by 48% but scored 17% lower on an exam taken without AI. In Anthropic's analysis of 570,000 academic conversations, 47% were used to explore concepts and find answers, and applying Bloom's taxonomy of cognitive domains showed that higher-order thinking accounted for more than 70%."
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/research.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Chart of a study where students who studied with GPT improved assignment scores by 48% but scored 17% lower on an exam without AI",
+                  "caption": "Assignment and exam scores of students who studied with GPT"
+                }
+              ]
+            },
+            {
               "p": "The cause was passive learning: skipping the foundational stages of remembering and understanding, reading only the AI's answers and mistaking that for understanding. In the end, I concluded that what's needed now is not a smarter AI but a tool designed so that the learner is the one in charge of learning."
             }
           ]

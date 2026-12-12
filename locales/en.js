@@ -2535,6 +2535,13 @@ const english = {
                   "height": 1080,
                   "alt": "White school jacket with gold trim beside the core colour palette",
                   "caption": "Real Madrid youth school uniform"
+                },
+                {
+                  "src": "./assets/projects/404-edition/real-madrid-uniform.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "Model in a white school jacket in front of 404 edition lettering",
+                  "caption": "Real Madrid youth school uniform lookbook"
                 }
               ],
               "stretch": true

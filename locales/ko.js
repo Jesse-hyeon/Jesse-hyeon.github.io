@@ -2535,6 +2535,13 @@ const korean = {
                   "height": 1080,
                   "alt": "금색 장식의 흰 교복 재킷과 핵심 컬러 팔레트 카드",
                   "caption": "레알 마드리드 유스 교복"
+                },
+                {
+                  "src": "./assets/projects/404-edition/real-madrid-uniform.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "404 edition 타이포 앞에서 흰 교복 재킷을 입은 모델",
+                  "caption": "레알 마드리드 유스 교복 룩북"
                 }
               ],
               "stretch": true

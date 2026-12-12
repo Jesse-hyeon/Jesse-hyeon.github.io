@@ -2485,7 +2485,7 @@ const english = {
     },
     "sw-festival": {
       "title": "Smart SW Contest — Top Excellence Award: Groom",
-      "summary": "Awarded for Groom, a setlist and sheet music manager for bands",
+      "summary": "Awarded for a setlist and sheet music manager for bands",
       "detailRole": "Planning, Design, Development",
       "domain": "Software convergence, Service planning",
       "links": [

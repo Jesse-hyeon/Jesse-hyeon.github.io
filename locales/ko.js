@@ -2485,7 +2485,7 @@ const korean = {
     },
     "sw-festival": {
       "title": "스마트 SW 공모전 최우수상: Groom",
-      "summary": "합주팀을 위한 콘티·악보 관리 서비스 Groom으로 수상",
+      "summary": "합주팀을 위한 콘티 및 악보 관리 서비스로 수상",
       "detailRole": "기획, 디자인, 개발",
       "domain": "SW 융합, 서비스 기획",
       "links": [

@@ -2173,36 +2173,70 @@ const english = {
             },
             {
               "list": [
-                "**Remember:** Tracks progress by course and changes in understanding by concept at a glance, and builds a steady study routine through a commit achievement log and review priorities.",
-                "**Understand:** When a lecture PDF is uploaded, quick notes are generated beside the original in advance, reducing the interruption of waiting for answers, and users can drag over a stuck passage to ask for an easier explanation right away.",
-                "**Apply:** Offers custom quizzes based on the understanding of the uploaded document, where users set the question type (multiple choice, short answer, OX), number of questions and difficulty.",
+                "**Remember:** Tracks progress by course and changes in understanding by concept at a glance, and builds a steady study routine through a commit achievement log and review priorities."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/remember.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Commit's remember stage: understanding by concept, course management and the commit study log",
+                  "caption": "Remember: understanding by course and study log"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Understand:** When a lecture PDF is uploaded, quick notes are generated beside the original in advance, reducing the interruption of waiting for answers, and users can drag over a stuck passage to ask for an easier explanation right away."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/understand.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Commit's understand stage: quick notes beside the PDF and an easier explanation requested by dragging",
+                  "caption": "Understand: quick notes and drag-to-ask"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**Apply:** Offers custom quizzes based on the understanding of the uploaded document, where users set the question type (multiple choice, short answer, OX), number of questions and difficulty."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/apply.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Commit's apply stage: quiz setup with question type, count and difficulty, and the quiz screen",
+                  "caption": "Apply: custom quiz generation"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Knowledge tree:** Goes beyond a simple summary by structuring the relationships from the basic concepts one must know to learn the material up to higher-level concepts, so users can grasp the context of knowledge."
               ]
             },
             {
+              "figures": [
+                {
+                  "src": "./assets/projects/g-star/knowledge-tree-slide.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Knowledge tree splitting hallucinogens, stimulants and depressants by class, chemical family and mechanism",
+                  "caption": "Knowledge tree: structuring study concepts"
+                }
+              ]
+            },
+            {
               "p": "Rather than simply growing the user base, we focused on verifying whether real learning effects occur, running a test with 100 beta users, and refined the theoretical soundness of the learning design with advice from a professor of educational technology."
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/g-star/dashboard.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "commit's course screen showing courses, understanding by concept and a yearly study log",
-                  "caption": "Course screen: understanding and study history"
-                }
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/g-star/knowledge-tree.webp",
-                  "width": 1600,
-                  "height": 900,
-                  "alt": "Knowledge tree splitting hallucinogens, stimulants and depressants by class and mechanism",
-                  "caption": "Knowledge tree: concept structure of study material"
-                }
-              ]
             }
           ]
         },

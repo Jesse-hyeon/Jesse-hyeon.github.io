@@ -2808,6 +2808,26 @@ const english = {
             },
             {
               "p": "To work with real theater companies, we produced a company brochure, ran SNS and blog channels, and handled promotion for **6 theater festivals and 47 shows**, including the 8th Neulpureun Theater Festival and the 13th Seoul Future Theater Festival."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/alterz/app-screens.webp",
+                  "width": 1680,
+                  "height": 972,
+                  "alt": "Alterz mobile screens showing show search, the home feed and subscription choices",
+                  "caption": "Alterz app screens"
+                },
+                {
+                  "src": "./assets/projects/alterz/show-promotions.webp",
+                  "width": 1305,
+                  "height": 984,
+                  "alt": "Posters of theater festivals and shows, including the Neulpureun and Seoul Future Theater Festivals",
+                  "caption": "Festivals and shows we promoted"
+                }
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         },

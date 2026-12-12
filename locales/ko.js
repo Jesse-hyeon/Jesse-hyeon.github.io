@@ -2808,6 +2808,26 @@ const korean = {
             },
             {
               "p": "실제 극단과의 협업을 위해 기업 소개 브로슈어를 제작하고 SNS와 블로그 채널을 운영하며, 제8회 늘푸른연극제와 제13회 서울미래연극제 등 **연극제 6개와 47개 공연의 홍보 대행**을 진행했습니다."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/alterz/app-screens.webp",
+                  "width": 1680,
+                  "height": 972,
+                  "alt": "공연 검색, 공연발굴단 홈, 구독 선택이 보이는 알터즈 모바일 화면",
+                  "caption": "알터즈 앱 화면"
+                },
+                {
+                  "src": "./assets/projects/alterz/show-promotions.webp",
+                  "width": 1305,
+                  "height": 984,
+                  "alt": "늘푸른연극제와 서울미래연극제 등 연극제와 공연 포스터 모음",
+                  "caption": "홍보를 진행한 연극제와 공연"
+                }
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         },

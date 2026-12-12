@@ -2390,22 +2390,21 @@ const korean = {
             {
               "gallery": [
                 {
-                  "src": "./assets/projects/404-edition/brand-logo.webp",
-                  "width": 1080,
-                  "height": 1350,
-                  "alt": "녹색 유니폼 모델 위에 옷걸이 모양의 404 edition 로고를 얹은 카드",
-                  "caption": "404 Edition 로고"
+                  "src": "./assets/projects/404-edition/psg-anniversary.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "바게트를 든 모델과 PSG, 파리바게트 40주년 유니폼 발매 문구가 있는 카드"
                 },
                 {
                   "src": "./assets/projects/404-edition/psg-bakery.webp",
                   "width": 1200,
                   "height": 1200,
-                  "alt": "바게트를 든 모델이 남색과 금색의 PSG 콘셉트 유니폼을 입은 카드",
-                  "caption": "파리바게트 X PSG 콘셉트"
+                  "alt": "바게트를 든 모델이 남색과 금색의 PSG 콘셉트 유니폼을 입은 카드"
                 }
               ],
               "proportional": true,
-              "stretch": true
+              "stretch": true,
+              "caption": "파리바게트 X PSG 콘셉트 유니폼"
             }
           ]
         },

@@ -2390,22 +2390,21 @@ const english = {
             {
               "gallery": [
                 {
-                  "src": "./assets/projects/404-edition/brand-logo.webp",
-                  "width": 1080,
-                  "height": 1350,
-                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit",
-                  "caption": "404 Edition logo"
+                  "src": "./assets/projects/404-edition/psg-anniversary.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "Card announcing a PSG and Paris Baguette 40th anniversary kit with a model holding a baguette"
                 },
                 {
                   "src": "./assets/projects/404-edition/psg-bakery.webp",
                   "width": 1200,
                   "height": 1200,
-                  "alt": "Card with a model holding baguettes in a navy and gold PSG concept kit",
-                  "caption": "Paris Baguette X PSG concept"
+                  "alt": "Card with a model holding baguettes in a navy and gold PSG concept kit"
                 }
               ],
               "proportional": true,
-              "stretch": true
+              "stretch": true,
+              "caption": "Paris Baguette X PSG concept kit"
             }
           ]
         },

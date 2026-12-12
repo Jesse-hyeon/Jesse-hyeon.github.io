@@ -2207,22 +2207,8 @@ const english = {
           ]
         },
         {
-          "title": "My role",
-          "heading": "My role: from problem to screens",
-          "blocks": [
-            {
-              "list": [
-                "**Problem definition, research and service planning**",
-                "**Service flow and UX:** my main focus; I worked with the designer and wrote the **screen definitions and specifications**",
-                "**Frontend development** (teammates handled core features and backend)",
-                "**Pitching**"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Result",
-          "heading": "Result",
+          "title": "Award",
+          "heading": "Award",
           "blocks": [
             {
               "p": "The project received the **Top Excellence Award (Gyeongsangbuk-do Governor's Award)** at the G-STAR Startup Competition."

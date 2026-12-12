@@ -2271,6 +2271,23 @@ const english = {
           "blocks": [
             {
               "p": "Selected as my university's representative in a competition with 20 universities from the Gyeongbuk region, I took the stage in the finals and won the Top Excellence Award, finishing second overall."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/g-star/pitch.webp",
+                  "width": 1290,
+                  "height": 674,
+                  "alt": "Pitching commit on the stage of the 14th G-Star University Startup Competition finals"
+                },
+                {
+                  "src": "./assets/projects/g-star/award.webp",
+                  "width": 1290,
+                  "height": 674,
+                  "alt": "The team with the Top Excellence Award (Gyeongsangbuk-do Governor's Award) plaque after the ceremony"
+                }
+              ],
+              "caption": "Finals pitch and award at the G-STAR Startup Competition"
             }
           ]
         }

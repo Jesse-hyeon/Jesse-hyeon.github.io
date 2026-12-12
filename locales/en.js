@@ -2488,18 +2488,18 @@ const english = {
                   "caption": "Newcastle X Stüssy"
                 },
                 {
-                  "src": "./assets/projects/404-edition/squid-game.webp",
-                  "width": 1080,
-                  "height": 1350,
-                  "alt": "Card with a model running in a pink geometric kit",
-                  "caption": "Squid Game special edition"
-                },
-                {
                   "src": "./assets/projects/404-edition/squid-game-green.webp",
                   "width": 1080,
                   "height": 1350,
                   "alt": "Card with a model in a green number 45 kit",
                   "caption": "Squid Game special edition (green)"
+                },
+                {
+                  "src": "./assets/projects/404-edition/brand-logo.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit",
+                  "caption": "Closing card of the Squid Game special edition"
                 },
                 {
                   "src": "./assets/projects/404-edition/warhol-poster.webp",
@@ -2521,6 +2521,13 @@ const english = {
                   "height": 1350,
                   "alt": "Model in the pink kit beside a three-colour core palette",
                   "caption": "Squid Game edition core colours"
+                },
+                {
+                  "src": "./assets/projects/404-edition/squid-game.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Card with a model running in a pink geometric kit",
+                  "caption": "Squid Game special edition"
                 },
                 {
                   "src": "./assets/projects/404-edition/real-madrid.webp",

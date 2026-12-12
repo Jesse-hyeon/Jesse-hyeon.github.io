@@ -112,11 +112,11 @@ test("All independent routes render in both languages without accordions", () =>
   }
 });
 
-test("All 27 records and parent relationships remain available from one source", () => {
+test("All 28 records and parent relationships remain available from one source", () => {
   const page = render("/index.html");
   const records = vm.runInContext("entries", page.context);
-  assert.equal(records.length, 27);
-  assert.equal(new Set(records.map(entry => entry.id)).size, 27);
+  assert.equal(records.length, 28);
+  assert.equal(new Set(records.map(entry => entry.id)).size, 28);
   for (const record of records) {
     if (record.parentId) assert(records.some(parent => parent.id === record.parentId));
     for (const language of ["ko", "en"]) {
@@ -154,7 +154,7 @@ test("Resume PDFs open in a new tab for preview on every route", () => {
 test("Experience separates career, all seven awards and additional activities", () => {
   const page = render("/experience.html?lang=en");
   assert.equal(page.document.getElementById("career").children[1].children.length, 4);
-  assert.equal(page.document.getElementById("honors").children[1].children.length, 7);
+  assert.equal(page.document.getElementById("honors").children[1].children.length, 8);
   const activities = page.document.getElementById("activities");
   assert(activities.textContent.includes("Sabong Band"));
   assert(activities.textContent.includes("College Choir Competition"));
@@ -244,7 +244,7 @@ test("Every award opens its own detail page in both languages without arrow icon
     const page = render("/experience.html?lang=" + language);
     const honors = page.document.getElementById("honors");
     const rows = honors.children[1].children;
-    assert.equal(rows.length, 7);
+    assert.equal(rows.length, 8);
     for (const row of rows) {
       const anchor = descendants(row).find(node => node.tagName === "A");
       assert(anchor, row.id + " must be clickable");

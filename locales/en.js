@@ -2460,9 +2460,32 @@ const english = {
         }
       ]
     },
+    "sw-festival-stock": {
+      "title": "Smart SW Contest — Top Excellence Award: Stock Pick Checker",
+      "summary": "Awarded for a service that automatically checks the returns of stock and coin picks by YouTubers",
+      "detailRole": "Planning, Presentation",
+      "domain": "Software convergence, Service planning",
+      "sections": [
+        {
+          "title": "Stock pick checker",
+          "heading": "Checking YouTube stock picks: preventing stock-tip scams",
+          "blocks": [
+            {
+              "p": "A service that **automatically checks the returns** of picks made by YouTubers who recommend stocks and coins, aimed at preventing stock-tip chat room scams."
+            },
+            {
+              "list": [
+                "**Team:** Smart Ants (2 members)",
+                "**My role:** service planning and presentation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "sw-festival": {
-      "title": "Smart SW Contest — Top Excellence Award",
-      "summary": "Awarded for Groom, a setlist and sheet music manager",
+      "title": "Smart SW Contest — Top Excellence Award: Groom",
+      "summary": "Awarded for Groom, a setlist and sheet music manager for bands",
       "detailRole": "Planning, Design, Development",
       "domain": "Software convergence, Service planning",
       "links": [

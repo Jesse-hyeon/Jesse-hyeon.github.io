@@ -172,6 +172,14 @@ const entries = [
     "detail": true
   },
   {
+    "id": "sw-festival-stock",
+    "group": "2024",
+    "order": 2,
+    "category": "award",
+    "startDate": "2024-11",
+    "detail": true
+  },
+  {
     "id": "sabong-band",
     "group": "2024",
     "order": 3,

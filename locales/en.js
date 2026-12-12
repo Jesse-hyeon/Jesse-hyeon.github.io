@@ -509,7 +509,7 @@ const english = {
     },
     "causal-discovery": {
       "title": "Korean Association of Data Science (KADS) Best Paper Award",
-      "summary": "",
+      "summary": "An LPCMCI-based dynamic driver contribution framework for the practical interpretation of time-series causal discovery results",
       "projectTitle": "Causal Discovery Research",
       "projectSummary": "An LPCMCI-based dynamic driver contribution framework for interpreting copper price movements",
       "detailRole": "First author",
@@ -2404,7 +2404,7 @@ const english = {
     },
     "rpm-award-2025": {
       "title": "RPM Startup Competition — Excellence Award",
-      "summary": "Entered with the learning service commit",
+      "summary": "A service that helps students learn for themselves instead of handing their thinking over to AI, commit",
       "detailRole": "PM, Planning, Frontend, Pitch",
       "domain": "EdTech, AI learning tool",
       "sections": [

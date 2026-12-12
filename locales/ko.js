@@ -509,7 +509,7 @@ const korean = {
     },
     "causal-discovery": {
       "title": "한국데이터사이언스학회 우수논문상",
-      "summary": "",
+      "summary": "시계열 인과발견 결과의 실무적 해석을 위한 LPCMCI 기반 동적 요인 기여 프레임워크",
       "projectTitle": "인과발견 연구",
       "projectSummary": "LPCMCI 기반 동적 요인 기여 프레임워크로 구리 가격 변동 요인 해석",
       "detailRole": "제1저자",
@@ -2404,7 +2404,7 @@ const korean = {
     },
     "rpm-award-2025": {
       "title": "RPM 창업경진대회 우수상",
-      "summary": "학습 서비스 commit으로 참가",
+      "summary": "AI에게 생각을 맡기지 않고 스스로 학습하도록 돕는 서비스 commit",
       "detailRole": "PM, 기획, 프론트엔드, 피칭",
       "domain": "에듀테크, AI 학습 도구",
       "sections": [

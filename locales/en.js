@@ -2512,6 +2512,23 @@ const english = {
           "blocks": [
             {
               "p": "I entered RPM, a startup idea competition hosted by Handong Global University, went through pre-competition mentoring and screening to reach the finals stage, and won the Excellence Award, finishing third overall."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/rpm/pitch.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Pitching commit on the finals stage of the 14th Handong Startup Competition"
+                },
+                {
+                  "src": "./assets/projects/rpm/award.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Group photo with the award-winning teams at the ceremony"
+                }
+              ],
+              "caption": "Finals pitch and award at RPM"
             }
           ]
         }

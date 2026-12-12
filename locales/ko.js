@@ -2512,6 +2512,23 @@ const korean = {
           "blocks": [
             {
               "p": "한동대학교 주관 스타트업 아이디어 경진대회인 RPM에 참가해 사전 멘토링과 심사를 거쳐 본선 무대에 올랐고, 최종 3위인 우수상을 수상했습니다."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/rpm/pitch.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "제14회 한동창업경진대회 본선 무대에서 commit을 발표하는 모습"
+                },
+                {
+                  "src": "./assets/projects/rpm/award.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "시상식에서 수상팀들과 함께 찍은 단체 사진"
+                }
+              ],
+              "caption": "RPM 본선 발표와 시상"
             }
           ]
         }

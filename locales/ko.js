@@ -2532,6 +2532,12 @@ const korean = {
             }
           ]
         }
+      ],
+      "links": [
+        {
+          "label": "RPM 스케치 영상 (YouTube)",
+          "url": "https://www.youtube.com/watch?v=VSOh-GtB0NU"
+        }
       ]
     },
     "404-edition": {

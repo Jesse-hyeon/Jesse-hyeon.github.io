@@ -2532,6 +2532,12 @@ const english = {
             }
           ]
         }
+      ],
+      "links": [
+        {
+          "label": "RPM sketch video (YouTube)",
+          "url": "https://www.youtube.com/watch?v=VSOh-GtB0NU"
+        }
       ]
     },
     "404-edition": {

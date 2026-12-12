@@ -2418,7 +2418,22 @@ const english = {
             },
             {
               "list": [
-                "**Brand guidelines:** set a consistent visual tone around a hanger logo shaped from the number 404, a neon green accent colour and the slogan Unfound Vision.",
+                "**Brand guidelines:** set a consistent visual tone around a hanger logo shaped from the number 404, a neon green accent colour and the slogan Unfound Vision."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/404-edition/logo-drafts.webp",
+                  "width": 1532,
+                  "height": 548,
+                  "alt": "Fourteen logo drafts expressing 404 as hangers, tags and a shirt",
+                  "caption": "Logo drafts"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Content planning and formats:** wrote each post’s title, hashtags and caption first, chose a square feed format or a vertical story and reel format, and settled the swipe order and flow with a storyboard before designing.",
                 "**Archiving and selection:** gathered the generated images in one place and finished only the work that met the concept and quality bar as final posts."
               ]

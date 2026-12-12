@@ -2160,7 +2160,10 @@ const english = {
               "p": "With the arrival of AI, a flood of learning tools appeared, but using them myself showed a different reality. The time I spent studying hadn't dropped much, and what I learned no longer stayed in memory as long as it used to. The project started from the suspicion that there is a fundamental flaw in the way we study with AI today."
             },
             {
-              "p": "When I looked into related research, this discomfort turned out to be more than a personal impression. In a University of Pennsylvania study, students who studied with GPT improved their assignment scores by 48% but scored 17% lower on an exam taken without AI. Anthropic's analysis of 570,000 academic conversations from student accounts found that 47%, nearly half, were used to explore concepts or find answers, and when these were mapped onto Benjamin Bloom's taxonomy of cognitive domains, higher-order thinking (analyzing, evaluating and creating) accounted for more than 70%. The cause was passive learning: skipping foundational stages such as remembering and understanding, reading only the AI's answers and mistaking that for understanding. I concluded that what's needed now is not a smarter AI but a tool designed so that the learner is the one in charge of learning."
+              "p": "Related research revealed the same problem. In a University of Pennsylvania study, students who studied with GPT improved their assignment scores by 48% but scored 17% lower on an exam taken without AI. In Anthropic's analysis of 570,000 academic conversations, 47% were used to explore concepts and find answers, and applying Bloom's taxonomy of cognitive domains showed that higher-order thinking accounted for more than 70%."
+            },
+            {
+              "p": "The cause was passive learning: skipping the foundational stages of remembering and understanding, reading only the AI's answers and mistaking that for understanding. In the end, I concluded that what's needed now is not a smarter AI but a tool designed so that the learner is the one in charge of learning."
             }
           ]
         },

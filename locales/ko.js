@@ -2388,16 +2388,24 @@ const korean = {
               "p": "이미지 생성 AI가 빠르게 확산하던 시기에 미드저니와 런웨이 같은 도구를 직접 다뤄 보고 싶어 **취미로 시작한 프로젝트**입니다. 단순히 존재하지 않는다는 의미를 넘어 아직 누구도 보지 못한 새로운 영역이라는 뜻의 슬로건 **Unfound Vision**을 내걸고, 첼시와 메르세데스-벤츠의 조합이나 파리바게트 X PSG처럼 현실에는 없는 구단과 브랜드의 협업을 상상해 콘셉트로 잡았습니다."
             },
             {
-              "figures": [
+              "gallery": [
+                {
+                  "src": "./assets/projects/404-edition/brand-logo.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "녹색 유니폼 모델 위에 옷걸이 모양의 404 edition 로고를 얹은 카드",
+                  "caption": "404 Edition 로고"
+                },
                 {
                   "src": "./assets/projects/404-edition/psg-bakery.webp",
                   "width": 1200,
                   "height": 1200,
                   "alt": "바게트를 든 모델이 남색과 금색의 PSG 콘셉트 유니폼을 입은 카드",
-                  "caption": "파리바게트 X PSG 콘셉트",
-                  "narrow": true
+                  "caption": "파리바게트 X PSG 콘셉트"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         },
@@ -2413,18 +2421,6 @@ const korean = {
                 "**브랜드 가이드라인 구축:** 숫자 404를 형상화한 옷걸이 로고와 네온 그린 포인트 컬러, 슬로건 Unfound Vision을 중심으로 일관된 시각 톤을 잡았습니다.",
                 "**콘텐츠 기획과 규격 설정:** 게시물 제목, 해시태그, 본문을 먼저 작성한 뒤 피드용 정사각형과 스토리 및 릴스용 세로형 중 규격을 선택하고, 디자인을 입히기 전 스토리보드로 넘김 순서와 흐름을 맞췄습니다.",
                 "**아카이빙과 선별:** 생성한 이미지를 한곳에 모아두고 콘셉트와 완성도에 맞는 작업물만 선별해 최종 게시물로 마무리했습니다."
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/404-edition/brand-logo.webp",
-                  "width": 1080,
-                  "height": 1350,
-                  "alt": "녹색 유니폼 모델 위에 옷걸이 모양의 404 edition 로고를 얹은 카드",
-                  "caption": "404 Edition 로고",
-                  "narrow": true
-                }
               ]
             }
           ]

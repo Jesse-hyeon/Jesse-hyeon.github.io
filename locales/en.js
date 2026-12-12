@@ -2388,16 +2388,24 @@ const english = {
               "p": "I started this as a **hobby project** when image-generation AI was spreading fast, wanting to work hands-on with tools like Midjourney and Runway. Under the slogan **Unfound Vision**, which means not just something that does not exist but new territory no one has seen yet, we imagined collaborations between clubs and brands that are not real, such as Chelsea with Mercedes-Benz or Paris Baguette X PSG, and made them our concepts."
             },
             {
-              "figures": [
+              "gallery": [
+                {
+                  "src": "./assets/projects/404-edition/brand-logo.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit",
+                  "caption": "404 Edition logo"
+                },
                 {
                   "src": "./assets/projects/404-edition/psg-bakery.webp",
                   "width": 1200,
                   "height": 1200,
                   "alt": "Card with a model holding baguettes in a navy and gold PSG concept kit",
-                  "caption": "Paris Baguette X PSG concept",
-                  "narrow": true
+                  "caption": "Paris Baguette X PSG concept"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         },
@@ -2413,18 +2421,6 @@ const english = {
                 "**Brand guidelines:** set a consistent visual tone around a hanger logo shaped from the number 404, a neon green accent colour and the slogan Unfound Vision.",
                 "**Content planning and formats:** wrote each post’s title, hashtags and caption first, chose a square feed format or a vertical story and reel format, and settled the swipe order and flow with a storyboard before designing.",
                 "**Archiving and selection:** gathered the generated images in one place and finished only the work that met the concept and quality bar as final posts."
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/404-edition/brand-logo.webp",
-                  "width": 1080,
-                  "height": 1350,
-                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit",
-                  "caption": "404 Edition logo",
-                  "narrow": true
-                }
               ]
             }
           ]

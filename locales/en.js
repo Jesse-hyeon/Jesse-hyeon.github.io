@@ -2864,12 +2864,6 @@ const english = {
             }
           ]
         }
-      ],
-      "links": [
-        {
-          "label": "Example Artause show curation",
-          "url": "https://www.artause.com/blog/one-one-three"
-        }
       ]
     },
     "addiction-psychology": {

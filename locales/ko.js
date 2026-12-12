@@ -2864,12 +2864,6 @@ const korean = {
             }
           ]
         }
-      ],
-      "links": [
-        {
-          "label": "알터즈 공연 큐레이션 예시",
-          "url": "https://www.artause.com/blog/one-one-three"
-        }
       ]
     },
     "addiction-psychology": {

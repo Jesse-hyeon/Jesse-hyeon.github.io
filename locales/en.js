@@ -2545,31 +2545,46 @@ const english = {
             },
             {
               "list": [
-                "**First hypothesis test:** before any web development, we built the essential features as a Notion page and tested them for two months with five praise teams in three regions. All five kept using it, confirming real demand.",
-                "**First and second MVPs:** in a team of five, I worked on planning, design and development, building two web MVPs and checking the user flow. The team was large for the scope, however, which slowed decisions and development.",
+                "**First hypothesis test:** before any web development, we built the essential features as a Notion page and tested them for two months with five praise teams in three regions. All five kept using it, confirming real demand."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/notion.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Praise team setlist, song list and setlist management in Notion",
+                  "caption": "Early version built as a Notion page"
+                }
+              ]
+            },
+            {
+              "list": [
+                "**First and second MVPs:** in a team of five, I worked on planning, design and development, building two web MVPs and checking the user flow. The team was large for the scope, however, which slowed decisions and development."
+              ]
+            },
+            {
+              "gallery": [
+                {
+                  "src": "./assets/projects/groom/mvp-1.webp",
+                  "width": 1600,
+                  "height": 867,
+                  "alt": "First MVP with yearly folders and sheet music thumbnails",
+                  "caption": "First MVP"
+                },
+                {
+                  "src": "./assets/projects/groom/mvp-2.webp",
+                  "width": 1600,
+                  "height": 867,
+                  "alt": "Second MVP sheet music library with song search, key filter and thumbnails",
+                  "caption": "Second MVP"
+                }
+              ]
+            },
+            {
+              "list": [
                 "**Solo third relaunch:** after the award, I kept going, redesigned and rebuilt the service on my own and relaunched it as a third version. I cut many proposed extras such as a community, song recommendations and team chat, and focused only on making the core features bands can use on the spot work well."
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/groom/whiteboard.webp",
-                  "width": 1080,
-                  "height": 1440,
-                  "alt": "Hand-drawn sketches of sign-up, library and group screens on a whiteboard",
-                  "caption": "Early screen sketches"
-                }
-              ]
-            },
-            {
-              "figures": [
-                {
-                  "src": "./assets/projects/groom/mvp.webp",
-                  "width": 761,
-                  "height": 423,
-                  "alt": "Early library screen for selecting scores into a setlist",
-                  "caption": "MVP sheet music library"
-                }
               ]
             }
           ]

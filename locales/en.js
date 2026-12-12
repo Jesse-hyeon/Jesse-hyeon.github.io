@@ -278,7 +278,7 @@ const english = {
               "proportional": true
             },
             {
-              "p": "Rather than splitting up roles, we all prepared ingredients, set up the site and handled cooking and sales together over two days. More people came than expected and we ran out of ingredients and chips midway, but we rushed out to restock and finished selling happily to the end."
+              "p": "Rather than splitting up roles, we all prepared ingredients, set up the site and handled cooking and sales together over two days. The response was hotter than expected and the 300 or so bags we had ordered in advance sold out, forcing us to stop selling, but customers came back carrying chips they had bought themselves at the campus store and convenience stores. We ended up leaving behind the story of the whole school running out of Doritos, and finished selling happily."
             },
             {
               "figures": [

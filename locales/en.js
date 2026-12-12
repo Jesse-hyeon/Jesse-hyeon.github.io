@@ -2511,7 +2511,7 @@ const english = {
           "heading": "Award",
           "blocks": [
             {
-              "p": "The project received the **Excellence Award** at the RPM Startup Competition."
+              "p": "I entered RPM, a startup idea competition hosted by Handong Global University, went through pre-competition mentoring and screening to reach the finals stage, and won the Excellence Award, finishing third overall."
             }
           ]
         }

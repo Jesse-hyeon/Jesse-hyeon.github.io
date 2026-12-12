@@ -2646,9 +2646,9 @@ const english = {
             },
             {
               "list": [
-                "**Problem definition and user research:** Trained to get past surface-level discomforts to root causes with the Golden Circle, As-is and To-be scenarios, and 5 Whys. Set up proto personas and learned user research methods suited to each situation, including desk research, field research and cultural anthropology interviews (CI).",
-                "**Hypothesis testing and business model design:** Based on Lean Startup and the four steps of Customer Discovery (hypothesis, customer, interview, understanding), learned to design MVP experiments that validate demand with landing pages or no-code tools before building anything. Also structured the value proposition and revenue model with the Business Model Canvas (BMC).",
-                "**Service structure design and developer collaboration:** Based on the Double Diamond and Design Thinking processes, wrote information architecture (IA), flowcharts, wireframes and screen specifications (functional specs) in Figma, learning to convey planning intent clearly to designers and developers. Also learned a Git and GitHub-based development workflow.",
+                "**Problem definition and user research:** Trained to get past surface-level discomforts to root causes with the Golden Circle, As-is and To-be scenarios, and 5 Whys. Set up proto personas and learned user research methods suited to each situation, including desk research, field research and cultural anthropology interviews.",
+                "**Hypothesis testing and business model design:** Based on Lean Startup and Customer Discovery, went through hypothesis setting and customer interviews and learned to design MVP experiments that validate demand with landing pages or no-code tools before building anything. Also organized the value proposition and revenue model with the Business Model Canvas.",
+                "**Service structure design and developer collaboration:** Based on the Double Diamond and Design Thinking processes, wrote information architecture, flowcharts, wireframes and screen specifications in Figma, learning to convey planning intent clearly to designers and developers. Also learned a Git and GitHub-based development workflow.",
                 "**Real projects and Demo Day pitching:** At the end of each staged hackathon and project, I took the Demo Day stage to present our intent and results myself, building pitching experience."
               ]
             },

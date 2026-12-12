@@ -3305,12 +3305,6 @@ const english = {
           "blocks": [
             {
               "p": "To build the foundations the research needed, we ran study groups on statistics, methodology and analysis tools over the vacation, and **I led the basic statistics and R groups myself.**"
-            },
-            {
-              "list": [
-                "**Led:** Basic statistics, R",
-                "**Joined:** Research methods, SPSS"
-              ]
             }
           ]
         }

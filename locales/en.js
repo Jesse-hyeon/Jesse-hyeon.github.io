@@ -2642,24 +2642,26 @@ const english = {
                 "**Setlist PDF editing:** groups songs in playing order, tracks what was played when and exports a print-ready PDF.",
                 "**12-key chord conversion:** converts the chords on a score to any key at once, cutting the time spent transposing."
               ]
-            }
-          ]
-        },
-        {
-          "title": "Award",
-          "heading": "Award",
-          "blocks": [
+            },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/groom/certificate.webp",
                   "width": 1058,
                   "height": 1424,
                   "alt": "Top Excellence Award certificate for team Groom, 2024 Handong SW Festival Smart SW Contest",
-                  "caption": "Smart SW Contest Top Excellence Award certificate",
-                  "narrow": true
+                  "caption": "Smart SW Contest Top Excellence Award certificate"
+                },
+                {
+                  "src": "./assets/projects/groom/presentation.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "Presenting with a microphone, wearing a Groom name tag",
+                  "caption": "Presenting Groom"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         }

@@ -2642,24 +2642,26 @@ const korean = {
                 "**콘티 PDF 편집:** 연주할 곡을 순서대로 묶어 언제 무엇을 연주했는지 이력을 관리하고 바로 출력할 수 있는 PDF로 내보냅니다.",
                 "**12키 코드 변환:** 악보의 코드를 원하는 키로 즉시 변환해 전조에 드는 시간을 줄입니다."
               ]
-            }
-          ]
-        },
-        {
-          "title": "수상",
-          "heading": "수상",
-          "blocks": [
+            },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/groom/certificate.webp",
                   "width": 1058,
                   "height": 1424,
                   "alt": "팀 Groom의 2024 한동 SW Festival 스마트 SW 공모전 최우수상 상장",
-                  "caption": "스마트 SW 공모전 최우수상 상장",
-                  "narrow": true
+                  "caption": "스마트 SW 공모전 최우수상 상장"
+                },
+                {
+                  "src": "./assets/projects/groom/presentation.webp",
+                  "width": 1600,
+                  "height": 1067,
+                  "alt": "Groom 이름표를 걸고 마이크를 든 채 발표하는 모습",
+                  "caption": "Groom 발표"
                 }
-              ]
+              ],
+              "proportional": true,
+              "stretch": true
             }
           ]
         }

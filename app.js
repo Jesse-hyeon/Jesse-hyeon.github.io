@@ -331,6 +331,8 @@ function articleSection(block, number, numbered) {
       const gallery = element(item.caption ? "figure" : "div", item.even ? "article-gallery article-gallery--even" : "article-gallery");
       // Differently shaped images share one frame height, so their captions line up.
       if (item.stretch) gallery.className += " article-gallery--stretch";
+      // Columns follow each image's shape, so a portrait and a landscape end at the same height.
+      if (item.proportional) gallery.setAttribute("style", "grid-template-columns: " + item.gallery.map(image => "minmax(0, " + (image.width / image.height).toFixed(3) + "fr)").join(" "));
       const before = figureCount;
       for (const image of item.gallery) gallery.append(articleFigure(image));
       if (item.caption) {

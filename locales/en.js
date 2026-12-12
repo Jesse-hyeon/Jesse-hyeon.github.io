@@ -256,12 +256,12 @@ const english = {
           "heading": "My roles",
           "blocks": [
             {
-              "p": "With a lot of hands-on work from stage setup to on-site operations, I took on **concert planning, assistant sound mixing and keyboard**."
+              "p": "With a lot of hands-on work from stage setup to on-site operations, I took on **concert planning, sound mixing and keyboard**."
             },
             {
               "list": [
                 "**Concert planning:** I built the full setlist and running time and coordinated the members' rehearsal schedule. Before the shows, I also handled notices and contact with people who had reserved tickets.",
-                "**Assistant sound mixing:** As assistant to the main sound engineer, I worked on balancing the sound, including EQ adjustment and compressor settings.",
+                "**Sound mixing:** As assistant to the main sound engineer, I worked on balancing the sound, including EQ adjustment and compressor settings.",
                 "**Keyboard:** I joined the performance team as its keyboard player and was on stage for both the first and second concerts."
               ]
             }
@@ -324,7 +324,7 @@ const english = {
           ]
         }
       ],
-      "detailRole": "Concert planning, assistant sound mixing, keyboard",
+      "detailRole": "Concert planning, sound mixing, keyboard",
       "links": [
         {
           "label": "Watch the performances (YouTube)",

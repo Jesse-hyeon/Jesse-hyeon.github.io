@@ -2275,13 +2275,14 @@ const korean = {
                   "alt": "제14회 G-Star 대학생 창업경진대회 통합본선 무대에서 commit을 발표하는 모습"
                 },
                 {
-                  "src": "./assets/projects/g-star/award.webp",
-                  "width": 1290,
-                  "height": 674,
+                  "src": "./assets/projects/g-star/award.webp?v=2",
+                  "width": 2088,
+                  "height": 1336,
                   "alt": "시상 후 최우수상(경상북도지사상) 상패와 함께 팀원들과 찍은 사진"
                 }
               ],
-              "caption": "G-STAR 창업경진대회 본선 발표와 시상"
+              "caption": "G-STAR 창업경진대회 본선 발표와 시상",
+              "proportional": true
             }
           ]
         }

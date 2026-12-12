@@ -2275,13 +2275,14 @@ const english = {
                   "alt": "Pitching commit on the stage of the 14th G-Star University Startup Competition finals"
                 },
                 {
-                  "src": "./assets/projects/g-star/award.webp",
-                  "width": 1290,
-                  "height": 674,
+                  "src": "./assets/projects/g-star/award.webp?v=2",
+                  "width": 2088,
+                  "height": 1336,
                   "alt": "The team with the Top Excellence Award (Gyeongsangbuk-do Governor's Award) plaque after the ceremony"
                 }
               ],
-              "caption": "Finals pitch and award at the G-STAR Startup Competition"
+              "caption": "Finals pitch and award at the G-STAR Startup Competition",
+              "proportional": true
             }
           ]
         }

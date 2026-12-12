@@ -2300,29 +2300,29 @@ const english = {
       "sections": [
         {
           "title": "Problem",
-          "heading": "Problem: how do you actually study with AI?",
+          "heading": "Problem",
           "blocks": [
             {
-              "p": "Interviews showed that students wanted to use AI but did not know **how** to apply it to studying."
+              "p": "ChatGPT passed one million users within five days of its launch, and generative AI quickly became part of everyday life, yet it was still not being used effectively in university students' learning. In student interviews, many learners shared the same sense of helplessness: they didn't know how to study with AI or how to make summary notes."
             },
             {
-              "quote": "I don't know how I'm supposed to study with AI."
-            },
-            {
-              "p": "We traced this to rote, exam-driven education that leaves little room to build **self-directed learning** skills."
+              "p": "We found the cause in a lack of self-directed learning ability. Under teacher-led classes and an exam-centered education environment, students had not built up enough experience in planning and carrying out their own study. Even well-made existing AI tools such as NotebookLM could not tell students in what order to study on the first screen, so they failed to fill the gap in study methods that students were facing."
             }
           ]
         },
         {
-          "title": "Service",
-          "heading": "Service: one flow from upload to review",
+          "title": "Solution",
+          "heading": "Solution",
           "blocks": [
             {
+              "p": "To address this lack of a method, we planned Einstein, an AI learning support platform that ties the whole learning process, from organizing materials to review and checking, into one flow."
+            },
+            {
               "list": [
-                "Upload course material and it infers the course, creates a class and splits chapters",
-                "Chapter summaries, outlines and key-term flashcards",
-                "Quizzes generated from the uploaded material, with wrong answers saved for review",
-                "Audio learning that walks through key ideas as a conversation"
+                "**Automatic class sorting and summary notes:** When a lecture PDF is uploaded, the AI infers the course name and context, automatically builds classes and chapters, and provides an overall outline and key summary notes.",
+                "**Flashcard review of key terms:** Key terms of each chapter are organized into flashcards so learners can keep reviewing in one place without capturing the screen to ask separately.",
+                "**PDF-based quizzes and wrong-answer notes:** Quizzes are generated from the uploaded material and missed questions are recorded in wrong-answer notes, so learners can review while separating what they know from what they don't.",
+                "**Conversational audio learning:** We added an AI conversation-style audio learning feature so learners can grasp the key points by ear even when their eyes are tired from long screen time."
               ]
             },
             {
@@ -2346,32 +2346,15 @@ const english = {
                   "caption": "Wrong-answer notes for focused review"
                 }
               ]
-            },
-            {
-              "p": "An open-source LLM with a LangGraph-based **RAG** structure kept answers grounded in the uploaded material."
             }
           ]
         },
         {
-          "title": "My role",
-          "heading": "My role",
+          "title": "Award",
+          "heading": "Award",
           "blocks": [
             {
-              "list": [
-                "**User interviews and service planning**",
-                "**Screen design and frontend development**",
-                "**Pitching**",
-                "A teammate built the backend and RAG"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "After",
-          "heading": "Result and what followed",
-          "blocks": [
-            {
-              "p": "We received the **Top Excellence Award**. We then sharpened the problem from 'not knowing how to use AI' to 'handing thinking over to AI', developed the service into **commit**, and entered the G-STAR Startup Competition."
+              "p": "We entered the startup Demo Day as team Naega Study and won the Top Excellence Award, first place overall. We then addressed the limits of summary-centered learning exposed by the early model, developing the service into Commit, where users lead the concept structure and thinking process themselves."
             }
           ]
         }

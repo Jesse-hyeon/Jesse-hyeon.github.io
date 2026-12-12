@@ -241,7 +241,27 @@ const korean = {
     "donation-taco-booth": {
       "title": "기부 타코 부스 기획 및 운영",
       "summary": "기부 타코 부스를 기획하고 운영",
-      "detailRole": "기획, 운영"
+      "detailRole": "기획, 운영",
+      "sections": [
+        {
+          "title": "운영 계기",
+          "heading": "운영 계기",
+          "headingOnly": true,
+          "blocks": []
+        },
+        {
+          "title": "준비와 운영",
+          "heading": "준비와 운영",
+          "headingOnly": true,
+          "blocks": []
+        }
+      ],
+      "links": [
+        {
+          "label": "기부 타코 부스 브이로그 (YouTube)",
+          "url": "https://www.youtube.com/watch?v=pIslkYmcvCQ"
+        }
+      ]
     },
     "sabong-band": {
       "title": "사봉밴드 공연 기획 및 참여",

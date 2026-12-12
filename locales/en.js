@@ -241,7 +241,27 @@ const english = {
     "donation-taco-booth": {
       "title": "Charity Taco Booth — Planning & Operations",
       "summary": "Planned and ran a charity taco booth",
-      "detailRole": "Planning, Operations"
+      "detailRole": "Planning, Operations",
+      "sections": [
+        {
+          "title": "Why we ran it",
+          "heading": "Why we ran it",
+          "headingOnly": true,
+          "blocks": []
+        },
+        {
+          "title": "Preparation and operation",
+          "heading": "Preparation and operation",
+          "headingOnly": true,
+          "blocks": []
+        }
+      ],
+      "links": [
+        {
+          "label": "Charity taco booth vlog (YouTube)",
+          "url": "https://www.youtube.com/watch?v=pIslkYmcvCQ"
+        }
+      ]
     },
     "sabong-band": {
       "title": "Sabong Band — Performance Planning & Participation",

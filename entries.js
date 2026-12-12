@@ -184,7 +184,8 @@ const entries = [
     "group": "2025",
     "order": 10,
     "category": "activity",
-    "startDate": "2025-05"
+    "startDate": "2025-05",
+    "detail": true
   },
   {
     "id": "sabong-band",

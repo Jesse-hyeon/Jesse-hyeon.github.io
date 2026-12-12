@@ -46,7 +46,16 @@ const korean = {
     "downloadEn": "EN PDF",
     "back": "목록으로 돌아가기",
     "backShort": "Back",
-    "skipLink": "본문으로"
+    "skipLink": "본문으로",
+    "viewLabel": "보기 방식",
+    "viewList": "목록으로 보기",
+    "viewGraph": "그래프로 보기",
+    "graphTitle": "연결로 보는 경험",
+    "graphHint": "점에 올리면 이어진 경험이 강조되고, 누르면 상세 페이지로 이동합니다.",
+    "graphLabel": "경험 연결 그래프",
+    "graphPart": "소속",
+    "graphFlow": "이어진 경험",
+    "graphLinks": "연결 {count}개"
   },
   "journey": {
     "admission": "한동대학교 입학",

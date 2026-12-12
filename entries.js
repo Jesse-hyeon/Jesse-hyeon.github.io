@@ -267,6 +267,10 @@ const militaryService = [{ startDate: "2021-08-17", endDate: "2023-02-16" }];
 const portfolioViews = {
   careerLeadership: ["causal-x", "impactive-internship", "likelion-leadership", "t-lab"],
 };
+// Graph view only: connections stated in a page's body text but not listed under its linked experiences.
+const graphLinks = [
+  ["impactive-internship", "causal-x"],
+];
 const journey = [
   { year: "2020", key: "admission" },
   { year: "2024", key: "exploration" },

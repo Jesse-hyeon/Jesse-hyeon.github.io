@@ -6,6 +6,7 @@ if (!Object.hasOwn(locales, language)) {
 }
 if (!Object.hasOwn(locales, language)) language = "ko";
 
+let view = params.get("view") === "graph" ? "graph" : "list";
 const currentPage = document.body.dataset.page === "about" ? "experience" : document.body.dataset.page;
 const main = document.querySelector("#page-content");
 
@@ -34,7 +35,7 @@ function pageUrl(page) {
   return "./" + filename + ".html?lang=" + language;
 }
 function detailUrl(id) {
-  const query = new URLSearchParams({ id, lang: language, from: "experience" });
+  const query = new URLSearchParams({ id, lang: language, from: view === "graph" ? "graph" : "experience" });
   return "./detail.html?" + query;
 }
 function childrenOf(id) {
@@ -339,6 +340,7 @@ function articleSection(block, number, numbered) {
   }
   return node;
 }
+let graphCleanup = null;
 let tocCleanup = null;
 let tocLocked = false;
 function showDetail() {
@@ -346,7 +348,8 @@ function showDetail() {
   tocCleanup = null;
   figureCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
-    const back = link("back-link", "", pageUrl("experience"));
+  // Coming from the graph, Back returns to the graph.
+  const back = link("back-link", "", pageUrl("experience") + (params.get("from") === "graph" ? "&view=graph" : ""));
   const backIcon = element("span", "back-icon");
   backIcon.setAttribute("aria-hidden", "true");
   back.append(backIcon, text("ui.backShort"));
@@ -523,15 +526,23 @@ function applyTranslations() {
     });
   }
   document.querySelector(".language-switch").dataset.language = language;
+  const viewSwitch = document.querySelector(".view-switch");
+  if (viewSwitch) viewSwitch.dataset.view = view;
+  document.querySelectorAll("button[data-view]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.view === view));
+  });
   document.querySelectorAll("[data-language]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });
 }
 function renderPage() {
   applyTranslations();
+  graphCleanup?.();
+  graphCleanup = null;
   main.replaceChildren();
-  if (currentPage === "experience") showExperience();
-  else showDetail();
+  if (currentPage !== "experience") showDetail();
+  else if (view === "graph" && typeof showGraph === "function") graphCleanup = showGraph();
+  else showExperience();
 }
 rememberLanguage();
 renderPage();
@@ -546,6 +557,20 @@ document.querySelectorAll("button[data-language]").forEach(button => {
       history.replaceState(null, "", location.pathname + "?" + query + location.hash);
     }
     renderPage();
+  });
+});
+document.querySelectorAll("button[data-view]").forEach(button => {
+  button.addEventListener("click", () => {
+    if (view === button.dataset.view) return;
+    view = button.dataset.view;
+    if (location.protocol !== "file:") {
+      const query = new URLSearchParams(location.search);
+      if (view === "graph") query.set("view", "graph");
+      else query.delete("view");
+      history.replaceState(null, "", location.pathname + "?" + query);
+    }
+    renderPage();
+    window.scrollTo?.(0, 0);
   });
 });
 document.querySelectorAll(".contact-icon").forEach(icon => {

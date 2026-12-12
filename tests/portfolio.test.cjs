@@ -258,3 +258,18 @@ test("Every award opens its own detail page in both languages without arrow icon
     assert(!descendants(page.main).some(node => node.className === "link-arrow"));
   }
 });
+
+test("The header offers a list and graph view, and Back returns to the graph", () => {
+  const page = render("/index.html?lang=ko");
+  const buttons = page.document.querySelectorAll("button[data-view]");
+  assert.deepEqual(buttons.map(button => button.dataset.view), ["list", "graph"]);
+  assert.equal(buttons[0].getAttribute("aria-pressed"), "true");
+  const records = vm.runInContext("entries", page.context);
+  for (const [from, to] of vm.runInContext("graphLinks", page.context)) {
+    assert(records.some(entry => entry.id === from) && records.some(entry => entry.id === to));
+  }
+  const detail = render("/detail.html?id=causal-x&lang=ko&from=graph");
+  assert(detail.document.querySelector(".back-link").href.includes("view=graph"));
+  const plain = render("/detail.html?id=causal-x&lang=ko&from=experience");
+  assert(!plain.document.querySelector(".back-link").href.includes("view=graph"));
+});

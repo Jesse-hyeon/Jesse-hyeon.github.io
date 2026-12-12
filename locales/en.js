@@ -341,7 +341,7 @@ const english = {
               "p": "The Handong Global University **college choir competition** is a campus tradition of more than 20 years, in which each school plans and produces its own **performance of about 12 minutes** reflecting the character and vision of its majors. Video, skits, parody lyrics, choreography and choral singing are woven into a single narrative, strengthening the sense of **community** within each school."
             },
             {
-              "figures": [
+              "gallery": [
                 {
                   "src": "./assets/projects/choir/2023.webp",
                   "width": 1600,
@@ -356,7 +356,8 @@ const english = {
                   "alt": "Students of the school on stage with their cheering award board at the 2024 choir competition",
                   "caption": "2024 College Choir Competition group photo"
                 }
-              ]
+              ],
+              "proportional": true
             }
           ]
         },

@@ -279,6 +279,13 @@ const portfolioViews = {
 const graphLinks = [
   ["impactive-internship", "causal-x"],
 ];
+// Graph view only: where each connected group sits. A group takes the zone of the record it contains;
+// records with no connection at all are gathered in one tidy block.
+const graphZones = {
+  left: ["likelion-leadership"],
+  center: ["impactive-internship"],
+  right: ["sabong-band", "choir-competition"],
+};
 const journey = [
   { year: "2020", key: "admission" },
   { year: "2024", key: "exploration" },

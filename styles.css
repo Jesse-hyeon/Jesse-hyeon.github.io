@@ -363,8 +363,8 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .graph-meta { margin: 4px 0 0; color: var(--muted); font-size: 0.875rem; line-height: 1.6; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .graph-frame { margin-top: 12px; }
 .graph-canvas { display: block; width: 100%; height: 100%; overflow: visible; user-select: none; -webkit-user-select: none; }
-.graph-edge { stroke: #d4d4d4; stroke-width: 1; transition: stroke 160ms ease, opacity 160ms ease; }
-.graph-edge--flow { stroke-dasharray: 3 4; stroke: #bdbdbd; }
+.graph-edge { fill: none; stroke: #d0d0d0; stroke-width: 1; transition: stroke 160ms ease, opacity 160ms ease; }
+.graph-edge--flow { stroke-dasharray: 3 4; stroke: #b8b8b8; }
 .graph-node { cursor: pointer; text-decoration: none; touch-action: none; outline: none; transition: opacity 160ms ease; }
 .graph-hit { fill: transparent; }
 .graph-dot { stroke: var(--paper); stroke-width: 2; }
@@ -373,28 +373,48 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .graph-node--activity .graph-dot, .graph-swatch.graph-node--activity circle { fill: #a3a3a3; }
 .graph-node--award .graph-dot { fill: var(--paper); stroke: var(--accent); }
 .graph-swatch.graph-node--award circle { fill: var(--paper); stroke: var(--accent); stroke-width: 2; }
+/* The white halo keeps every label legible where an edge passes behind it. */
 .graph-label {
   fill: var(--muted); font-size: 0.6875rem; line-height: 1; letter-spacing: -0.01em;
-  paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round;
+  paint-order: stroke; stroke: var(--paper); stroke-width: 6px; stroke-linejoin: round;
   transition: fill 160ms ease;
 }
-.graph-canvas.is-focused .graph-node:not(.is-active, .is-near) { opacity: 0.22; }
-.graph-canvas.is-focused .graph-edge:not(.is-near) { opacity: 0.25; }
+.graph-node--tier-1 .graph-label { fill: var(--ink); font-size: 0.75rem; font-weight: 600; }
+.graph-node--tier-2 .graph-label { fill: var(--body); }
+/* Hover or focus keeps a node and its direct neighbours; a legend filter keeps one category. */
+.graph-canvas.is-focused .graph-node:not(.is-active, .is-near), .graph-node.is-out { opacity: 0.15; }
+.graph-canvas.is-focused .graph-edge:not(.is-near), .graph-edge.is-out { opacity: 0.15; }
 .graph-edge.is-near { stroke: var(--accent); }
 .graph-node:is(.is-active, .is-near) .graph-label { fill: var(--ink); }
 .graph-node.is-active .graph-label { font-weight: 600; }
 .graph-node:focus-visible .graph-hit { stroke: var(--accent); stroke-width: 2; }
 .graph-legend {
-  display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0; padding: 16px 0 0;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 16px 0 0; padding: 12px 0 0;
   border-top: 1px solid var(--line); list-style: none; color: var(--muted); font-size: 0.8125rem;
 }
 .graph-legend li { display: flex; align-items: center; gap: 7px; }
-.graph-swatch { width: 12px; height: 12px; }
-.graph-swatch--edge { width: 24px; }
-.graph-swatch--edge line { stroke-width: 1.5; }
-.graph-swatch.graph-edge--part line { stroke: #b0b0b0; }
-.graph-swatch.graph-edge--flow line { stroke: #9a9a9a; stroke-dasharray: 3 4; }
-@media (max-width: 560px) {
-  .graph-readout { min-height: 84px; }
-  .graph-meta { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.graph-key { margin-left: 14px; }
+.graph-filter {
+  display: flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px;
+  border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--muted);
+  font-size: inherit; cursor: pointer; transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
 }
+.graph-filter[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-text); }
+.graph-filter:focus-visible { outline-offset: 2px; }
+.graph-filter:active { background: var(--accent-pressed); color: var(--accent-text); }
+@media (hover: hover) {
+  .graph-filter:hover { border-color: var(--line); color: var(--ink); }
+  .graph-filter[aria-pressed="true"]:hover { border-color: transparent; color: var(--accent-text); }
+}
+.graph-swatch { flex: none; width: 12px; height: 12px; }
+.graph-swatch--edge { width: 24px; }
+.graph-swatch--edge path { fill: none; stroke-width: 1.5; }
+.graph-swatch.graph-edge--part path { stroke: #b0b0b0; }
+.graph-swatch.graph-edge--flow path { stroke: #9a9a9a; stroke-dasharray: 3 4; }
+@media (max-width: 560px) {
+  .graph-readout { min-height: 106px; }
+  .graph-meta { white-space: normal; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  .graph-filter { padding: 0 10px; }
+  .graph-key { margin-left: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .graph-filter { transition: none; } }

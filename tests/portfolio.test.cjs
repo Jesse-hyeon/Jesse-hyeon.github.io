@@ -88,7 +88,7 @@ function render(url, storage = new Map()) {
       removeEventListener(event, callback) { if (windowEvents[event] === callback) delete windowEvents[event]; },
     },
   });
-  for (const file of ["locales/ko.js", "locales/en.js", "entries.js", "app.js"]) {
+  for (const file of ["locales/ko.js", "locales/en.js", "entries.js", "graph.js", "app.js"]) {
     vm.runInContext(read(file), context);
   }
   return { context, document, main, location, storage, windowEvents };
@@ -272,4 +272,18 @@ test("The header offers a list and graph view, and Back returns to the graph", (
   assert(detail.document.querySelector(".back-link").href.includes("view=graph"));
   const plain = render("/detail.html?id=causal-x&lang=ko&from=experience");
   assert(!plain.document.querySelector(".back-link").href.includes("view=graph"));
+});
+
+test("Graph labels are short names that fit two lines without truncation", () => {
+  const page = render("/index.html?lang=ko");
+  const records = vm.runInContext("entries", page.context);
+  for (const language of ["ko", "en"]) {
+    const labels = vm.runInContext("locales." + language + ".graphLabels", page.context);
+    for (const record of records) {
+      assert(labels[record.id], record.id + " has a " + language + " graph label");
+      const lines = page.context.labelLines(labels[record.id]);
+      assert(lines.length <= 2, labels[record.id]);
+      assert(!lines.join("").includes("…"));
+    }
+  }
 });

@@ -2,6 +2,7 @@
 // Edges come from parentId (part of), each page's linked experiences and graphLinks (led to).
 // Helpers such as text(), element() and detailUrl() are defined in app.js and resolved at call time.
 const SVG_NS = "http://www.w3.org/2000/svg";
+const GRAPH_CATEGORIES = ["career", "project", "award", "activity"];
 function svgNode(tag, attributes = {}) {
   const node = document.createElementNS(SVG_NS, tag);
   for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
@@ -26,32 +27,56 @@ function graphData() {
     for (const item of korean.entries[entry.id]?.related || []) add(entry.id, item.id, "flow");
   }
   for (const [from, to] of graphLinks) add(from, to, "flow");
-  return { nodes, edges };
+  // Connected groups. A group sits in the zone of the record it contains.
+  const groups = [];
+  const placed = new Set();
+  for (const node of nodes) {
+    if (placed.has(node)) continue;
+    const group = [], queue = [node];
+    placed.add(node);
+    while (queue.length) {
+      const current = queue.shift();
+      group.push(current);
+      for (const id of current.links) {
+        const other = byId.get(id);
+        if (!placed.has(other)) { placed.add(other); queue.push(other); }
+      }
+    }
+    groups.push(group);
+  }
+  for (const group of groups) {
+    const zone = Object.keys(graphZones).find(name => group.some(node => graphZones[name].includes(node.id)));
+    for (const node of group) node.zone = group.length === 1 ? "alone" : zone || "right";
+  }
+  return { nodes, edges, groups };
 }
-// Up to two lines per label; Hangul counts as one unit wide, Latin as roughly half.
+// Three fixed sizes by importance, not by link count.
+function graphTier(entry) {
+  if (portfolioViews.careerLeadership.includes(entry.id)) return 1;
+  return entry.category === "project" || entry.category === "award" ? 2 : 3;
+}
+// Hangul counts as one unit wide, Latin as roughly half.
 function labelWidth(value) {
   return [...value].reduce((sum, char) => sum + (char.charCodeAt(0) > 0x2e7f ? 1 : 0.56), 0);
 }
-function labelLines(title, limit = 11) {
-  const width = labelWidth;
+// Short names wrap between words; nothing is cut.
+function labelLines(title, limit = 10) {
   const lines = [""];
   for (const word of title.split(" ")) {
     const current = lines[lines.length - 1];
     const joined = current ? current + " " + word : word;
-    if (width(joined) <= limit || !current) lines[lines.length - 1] = joined;
+    if (labelWidth(joined) <= limit || !current) lines[lines.length - 1] = joined;
     else lines.push(word);
   }
-  if (lines.length <= 2) return lines;
-  let last = lines[1] + " " + lines.slice(2).join(" ");
-  while (width(last) > limit - 1) last = last.slice(0, -1);
-  return [lines[0], last.trimEnd() + "…"];
+  return lines;
 }
 function graphPeriod(entry) {
   return [entry.startDate, entry.endDate].filter(Boolean).map(value => value.replaceAll("-", ".")).join(" – ");
 }
 function showGraph() {
-  const { nodes, edges } = graphData();
+  const { nodes, edges, groups } = graphData();
   const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  const labels = locales[language].graphLabels || {};
 
   const heading = element("h1", "graph-title", text("ui.graphTitle"));
   const meta = element("p", "graph-meta", text("ui.graphHint"));
@@ -65,34 +90,52 @@ function showGraph() {
   svg.append(edgeLayer, nodeLayer);
   frame.append(svg);
 
+  // Legend: categories are toggles that isolate one category; edge kinds are a plain key.
+  let filter = null;
   const legend = element("ul", "graph-legend");
-  for (const category of ["career", "project", "award", "activity"]) {
+  const filterButtons = [];
+  const applyFilter = () => {
+    for (const node of nodes) node.anchor.classList.toggle("is-out", Boolean(filter) && node.entry.category !== filter);
+    for (const edge of edges) {
+      edge.line.classList.toggle("is-out", Boolean(filter) && (edge.a.entry.category !== filter || edge.b.entry.category !== filter));
+    }
+    for (const button of filterButtons) button.setAttribute("aria-pressed", String(button.dataset.category === filter));
+  };
+  for (const category of GRAPH_CATEGORIES) {
     const item = element("li");
+    const button = element("button", "graph-filter");
+    button.type = "button";
+    button.dataset.category = category;
+    button.setAttribute("aria-pressed", "false");
     const swatch = svgNode("svg", { viewBox: "0 0 12 12", "aria-hidden": "true", class: "graph-swatch graph-node--" + category });
     swatch.append(svgNode("circle", { cx: 6, cy: 6, r: 4.5 }));
-    item.append(swatch, text("filters." + category));
+    button.append(swatch, text("filters." + category));
+    button.addEventListener("click", () => {
+      filter = filter === category ? null : category;
+      applyFilter();
+    });
+    filterButtons.push(button);
+    item.append(button);
     legend.append(item);
   }
   for (const kind of ["part", "flow"]) {
-    const item = element("li");
+    const item = element("li", "graph-key");
     const swatch = svgNode("svg", { viewBox: "0 0 24 12", "aria-hidden": "true", class: "graph-swatch graph-swatch--edge graph-edge--" + kind });
-    swatch.append(svgNode("line", { x1: 1, y1: 6, x2: 23, y2: 6 }));
+    swatch.append(svgNode("path", { d: "M1 8 Q12 1 23 8" }));
     item.append(swatch, text(kind === "part" ? "ui.graphPart" : "ui.graphFlow"));
     legend.append(item);
   }
   main.append(readout, frame, legend);
 
   for (const edge of edges) {
-    edge.line = svgNode("line", { class: "graph-edge graph-edge--" + edge.kind });
+    edge.line = svgNode("path", { class: "graph-edge graph-edge--" + edge.kind });
     edgeLayer.append(edge.line);
   }
-  let active = null;
   const highlight = node => {
-    active = node;
     svg.classList.toggle("is-focused", Boolean(node));
     for (const other of nodes) {
-      other.group.classList.toggle("is-active", other === node);
-      other.group.classList.toggle("is-near", Boolean(node) && node.links.has(other.id));
+      other.anchor.classList.toggle("is-active", other === node);
+      other.anchor.classList.toggle("is-near", Boolean(node) && node.links.has(other.id));
     }
     for (const edge of edges) edge.line.classList.toggle("is-near", Boolean(node) && (edge.a === node || edge.b === node));
     if (!node) {
@@ -111,23 +154,27 @@ function showGraph() {
   let width = 0, height = 0, alpha = 1, frameId = 0, dragging = null, scale = 1;
   for (const node of nodes) {
     const record = localizedEntry(node.entry);
-    node.radius = Math.min(13, 4.5 + node.degree * 1.5);
+    const tier = graphTier(node.entry);
+    node.radius = [0, 12, 8, 5][tier];
     node.x = 0; node.y = 0; node.vx = 0; node.vy = 0;
-    const anchor = svgNode("a", { class: "graph-node graph-node--" + node.entry.category, href: detailUrl(node.id), "aria-label": record.title });
+    const anchor = svgNode("a", {
+      class: "graph-node graph-node--" + node.entry.category + " graph-node--tier-" + tier,
+      href: detailUrl(node.id), "aria-label": record.title,
+    });
     anchor.append(svgNode("circle", { class: "graph-hit", r: Math.max(22, node.radius + 8) }), svgNode("circle", { class: "graph-dot", r: node.radius }));
-    const label = svgNode("text", { class: "graph-label", "text-anchor": "middle", y: node.radius + 15 });
-    const lines = labelLines(record.title);
-    // The space a node claims: its dot plus the label beneath it.
-    node.half = Math.max(node.radius, Math.max(...lines.map(labelWidth)) * 5.6) + 7;
-    node.top = node.radius + 6;
-    node.bottom = node.radius + 12 + lines.length * 14;
+    const label = svgNode("text", { class: "graph-label", "text-anchor": "middle", y: node.radius + 16 });
+    const lines = labelLines(labels[node.id] || record.title);
+    // The space a node claims: its dot plus the label beneath it, with breathing room.
+    node.half = Math.max(node.radius, Math.max(...lines.map(labelWidth)) * 5.8) + 14;
+    node.top = node.radius + 10;
+    node.bottom = node.radius + 16 + lines.length * 14;
     lines.forEach((line, index) => {
       const span = svgNode("tspan", { x: 0, dy: index ? 14 : 0 });
       span.textContent = line;
       label.append(span);
     });
     anchor.append(label);
-    node.group = anchor;
+    node.anchor = anchor;
     nodeLayer.append(anchor);
 
     let start = null, moved = false;
@@ -150,6 +197,8 @@ function showGraph() {
       const box = svg.getBoundingClientRect();
       node.x = event.clientX - box.left - width / 2;
       node.y = event.clientY - box.top - height / 2;
+      // A dropped node stays where it was put.
+      node.homeX = node.x; node.homeY = node.y; node.pull = 0.2;
       node.vx = 0; node.vy = 0;
       alpha = Math.max(alpha, 0.25);
       run();
@@ -162,48 +211,54 @@ function showGraph() {
     anchor.addEventListener("dragstart", event => event.preventDefault());
   }
 
-  // Deterministic start: the largest connected group opens at the centre and the others around it,
-  // so groups never begin tangled in each other and the layout is the same on every visit.
+  // Each group gets a weak home: LikeLion left, the Impactive / T-LAB / Causal X work in the centre,
+  // music and clubs right. Unconnected records line up in one block instead of drifting to the edges.
+  // On a narrow screen the same zones stack top to bottom.
   function seed() {
-    const groups = [];
-    const placed = new Set();
-    for (const node of nodes) {
-      if (placed.has(node)) continue;
-      const group = [], queue = [node];
-      placed.add(node);
-      while (queue.length) {
-        const current = queue.shift();
-        group.push(current);
-        for (const other of nodes) {
-          if (current.links.has(other.id) && !placed.has(other)) { placed.add(other); queue.push(other); }
-        }
+    const narrow = width < 560;
+    const side = width / 2 - 118;
+    const zones = narrow
+      ? { left: [0, -height * 0.4], center: [0, -height * 0.07], right: [0, height * 0.3], alone: [0, height * 0.44] }
+      : { left: [-side, -height * 0.16], center: [0, 0], right: [side, 0], alone: [-side, height * 0.27] };
+    const stacked = groups.filter(group => group[0].zone === "right");
+    const alone = nodes.filter(node => node.zone === "alone");
+    const columns = narrow ? Math.min(3, alone.length) : 2;
+    const rows = Math.ceil(alone.length / columns);
+    for (const group of groups) {
+      let [homeX, homeY] = zones[group[0].zone];
+      if (group[0].zone === "right" && stacked.length > 1) {
+        const offset = stacked.indexOf(group) / (stacked.length - 1) - 0.5;
+        if (narrow) homeX += offset * width * 0.5;
+        else homeY += offset * height * 0.56;
       }
-      groups.push(group);
-    }
-    groups.sort((a, b) => b.length - a.length);
-    groups.forEach((group, index) => {
-      const turn = -Math.PI / 2 + (index - 1) / (groups.length - 1 || 1) * Math.PI * 2;
-      const cx = index ? Math.cos(turn) * width * 0.36 : 0;
-      const cy = index ? Math.sin(turn) * height * 0.36 : 0;
       group.forEach((node, order) => {
-        node.x = cx + Math.cos(order * 2.399963) * order * 6;
-        node.y = cy + Math.sin(order * 2.399963) * order * 6;
+        node.pull = 0.02;
+        if (node.zone === "alone") {
+          const slot = alone.indexOf(node);
+          homeX = zones.alone[0] + (slot % columns - (columns - 1) / 2) * (narrow ? 112 : 118);
+          homeY = zones.alone[1] + (Math.floor(slot / columns) - (rows - 1) / 2) * 62;
+          node.pull = 0.2;
+        }
+        node.homeX = homeX; node.homeY = homeY;
+        node.x = homeX + Math.cos(order * 2.399963) * order * 7;
+        node.y = homeY + Math.sin(order * 2.399963) * order * 7;
+        node.vx = 0; node.vy = 0;
       });
-    });
+    }
   }
   function tick() {
     const narrow = width < 560;
     const spread = Math.sqrt(width * height / nodes.length);
-    const charge = spread * spread * 0.9;
-    // Labels are wider than tall, so horizontal distance counts for less and neighbours sit further apart sideways.
-    const squash = narrow ? 0.8 : 0.6;
+    const charge = spread * spread * 1.5;
     for (let i = 0; i < nodes.length; i += 1) {
       for (let j = i + 1; j < nodes.length; j += 1) {
         const a = nodes[i], b = nodes[j];
         let dx = b.x - a.x, dy = b.y - a.y;
         if (!dx && !dy) { dx = 0.5; dy = 0.5; }
-        const d2 = Math.max(60, dx * dx * squash * squash + dy * dy);
-        const force = charge * alpha / d2 / Math.sqrt(dx * dx + dy * dy);
+        // Labels are wider than tall, so horizontal distance counts for less and neighbours sit further apart sideways.
+        const d2 = Math.max(60, dx * dx * 0.42 + dy * dy);
+        if (d2 > 78000) continue;
+        const force = charge * alpha / d2 / Math.hypot(dx, dy);
         a.vx -= dx * force; a.vy -= dy * force;
         b.vx += dx * force; b.vy += dy * force;
       }
@@ -211,19 +266,19 @@ function showGraph() {
     for (const { a, b, kind } of edges) {
       const dx = b.x - a.x, dy = b.y - a.y;
       const distance = Math.hypot(dx, dy) || 1;
-      const rest = spread * (kind === "part" ? 0.62 : 0.86);
-      const pull = (distance - rest) / distance * 0.09 * alpha;
+      // Sub-activities stay close to the activity they belong to.
+      const leaf = kind === "part" && Math.min(a.radius, b.radius) < 8;
+      const rest = spread * (leaf ? 0.6 : kind === "part" ? 0.85 : 1.1);
+      const pull = (distance - rest) / distance * 0.08 * alpha;
       a.vx += dx * pull; a.vy += dy * pull;
       b.vx -= dx * pull; b.vy -= dy * pull;
     }
-    const gx = 0.012 * alpha * (height / width), gy = 0.012 * alpha * (width / height);
-    const padX = narrow ? 44 : 64;
+    const padX = narrow ? 44 : 56;
     for (const node of nodes) {
       if (node === dragging) continue;
-      node.vx = (node.vx - node.x * gx) * 0.62;
-      node.vy = (node.vy - node.y * gy) * 0.62;
-      node.x = Math.max(padX - width / 2, Math.min(width / 2 - padX, node.x + node.vx));
-      node.y = Math.max(24 - height / 2, Math.min(height / 2 - 50, node.y + node.vy));
+      node.vx = (node.vx - (node.x - node.homeX) * node.pull * alpha) * 0.62;
+      node.vy = (node.vy - (node.y - node.homeY) * node.pull * alpha) * 0.62;
+      node.x += node.vx; node.y += node.vy;
     }
     // Labels never sit on each other: overlapping boxes part along their shallower axis.
     for (let i = 0; i < nodes.length; i += 1) {
@@ -244,14 +299,21 @@ function showGraph() {
         }
       }
     }
+    for (const node of nodes) {
+      if (node === dragging) continue;
+      node.x = Math.max(padX - width / 2, Math.min(width / 2 - padX, node.x));
+      node.y = Math.max(24 - height / 2, Math.min(height / 2 - 50, node.y));
+    }
     alpha *= 0.985;
   }
   function draw() {
     const at = value => (value * scale).toFixed(1);
-    for (const node of nodes) node.group.setAttribute("transform", "translate(" + at(node.x) + " " + at(node.y) + ")");
+    for (const node of nodes) node.anchor.setAttribute("transform", "translate(" + at(node.x) + " " + at(node.y) + ")");
     for (const { a, b, line } of edges) {
-      line.setAttribute("x1", at(a.x)); line.setAttribute("y1", at(a.y));
-      line.setAttribute("x2", at(b.x)); line.setAttribute("y2", at(b.y));
+      // A shallow arc: the control point sits off the midpoint, at right angles to the edge.
+      const bend = 0.13;
+      const cx = (a.x + b.x) / 2 - (b.y - a.y) * bend, cy = (a.y + b.y) / 2 + (b.x - a.x) * bend;
+      line.setAttribute("d", "M" + at(a.x) + " " + at(a.y) + "Q" + at(cx) + " " + at(cy) + " " + at(b.x) + " " + at(b.y));
     }
   }
   function step() {
@@ -270,35 +332,36 @@ function showGraph() {
   // The opening is the one authored motion: the settled map unfolds from the centre.
   function unfold() {
     const began = performance.now();
-    const frame = now => {
+    const next = now => {
       const progress = Math.min(1, (now - began) / 700);
       const eased = 1 - Math.pow(2, -9 * progress);
       scale = progress === 1 ? 1 : 0.45 + 0.55 * eased;
       svg.style.opacity = progress === 1 ? "" : String(Math.min(1, progress * 2.5));
       draw();
-      frameId = progress === 1 ? 0 : requestAnimationFrame(frame);
+      frameId = progress === 1 ? 0 : requestAnimationFrame(next);
     };
     scale = 0.45;
     svg.style.opacity = "0";
     draw();
-    frameId = requestAnimationFrame(frame);
+    frameId = requestAnimationFrame(next);
   }
   function resize() {
     const nextWidth = frame.clientWidth;
     if (!nextWidth || nextWidth === width) return;
     const first = !width;
     width = nextWidth;
-    height = width < 560 ? 860 : Math.max(520, Math.min(680, window.innerHeight - 260));
+    height = width < 560 ? 980 : Math.max(560, Math.min(700, window.innerHeight - 240));
     frame.style.height = height + "px";
     svg.setAttribute("viewBox", [-width / 2, -height / 2, width, height].join(" "));
-    if (first) {
-      seed();
-      settle(600);
-      if (!reduce) unfold();
-    } else {
-      alpha = Math.max(alpha, 0.4);
-      if (reduce) settle(600); else run();
-    }
+    // A new width means new zones, so the map is laid out again from its homes.
+    if (frameId) cancelAnimationFrame(frameId);
+    frameId = 0;
+    scale = 1;
+    svg.style.opacity = "";
+    alpha = 1;
+    seed();
+    settle(600);
+    if (first && !reduce) unfold();
   }
   resize();
   window.addEventListener("resize", resize);

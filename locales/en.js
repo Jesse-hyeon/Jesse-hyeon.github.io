@@ -2625,12 +2625,14 @@ const english = {
           "heading": "Curriculum",
           "blocks": [
             {
-              "p": "Over a year-long program spanning school breaks and semesters, I went from the basics of service planning to hands-on team collaboration. In the winter break I built planning fundamentals through track sessions, field meetings and the Holiday Hackathon. Then, through an ideathon during the semester and a nationwide hackathon in the summer break, I learned how to complete a single service with teammates in other roles."
+              "p": "Over a year-long program spanning school breaks and semesters, I learned the whole process of product planning, from problem definition and hypothesis testing to service design and hands-on team collaboration. In the winter break I built planning fundamentals through track sessions, field meetings and the Holiday Hackathon. Then, through an ideathon during the semester and a nationwide hackathon in the summer break, I experienced how to complete a single service with teammates in other roles."
             },
             {
               "list": [
-                "**Track sessions:** Studied problem definition techniques such as the Golden Circle and 5 Whys, designed screens in Figma and learned to collaborate on development with Git and GitHub.",
-                "**Demo Day pitching:** At the end of each project stage, I took the Demo Day stage to present our intent and results myself, building pitching experience."
+                "**Problem definition and user research:** Trained to get past surface-level discomforts to root causes with the Golden Circle (Why, How, What), As-is and To-be scenarios, and 5 Whys. Set up proto personas and learned user research methods suited to each situation, including desk research, field research and cultural anthropology interviews (CI).",
+                "**Hypothesis testing and business model design:** Based on Lean Startup and the four steps of Customer Discovery (hypothesis, customer, interview, understanding), learned to design MVP experiments that validate demand with landing pages or no-code tools before building anything. Also structured the value proposition and revenue model with the Business Model Canvas (BMC).",
+                "**Service structure design and developer collaboration:** Based on the Double Diamond and Design Thinking processes, wrote information architecture (IA), flowcharts, wireframes and screen specifications (functional specs) in Figma, learning to convey planning intent clearly to designers and developers. Also learned a Git and GitHub-based development workflow.",
+                "**Real projects and Demo Day pitching:** At the end of each staged hackathon and project, I took the Demo Day stage to present our intent and results myself, building pitching experience."
               ]
             },
             {

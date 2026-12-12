@@ -2297,11 +2297,6 @@ const korean = {
         "RAG"
       ],
       "domain": "에듀테크, AI 학습 도구",
-      "source": {
-        "label": "Competition",
-        "title": "한동대학교 창업경진대회",
-        "venue": "팀 내가스터디 · 2인 · 2025.05 · 최우수상"
-      },
       "sections": [
         {
           "title": "문제 정의",

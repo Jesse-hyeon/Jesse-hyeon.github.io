@@ -2297,11 +2297,6 @@ const english = {
         "RAG"
       ],
       "domain": "EdTech, AI learning tool",
-      "source": {
-        "label": "Competition",
-        "title": "Handong University Startup Competition",
-        "venue": "Team of two · May 2025 · Top Excellence Award"
-      },
       "sections": [
         {
           "title": "Problem",

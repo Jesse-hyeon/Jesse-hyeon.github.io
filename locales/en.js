@@ -2485,65 +2485,85 @@ const english = {
                   "height": 1080,
                   "alt": "Newcastle third kit concept card with a black and white graffiti pattern",
                   "caption": "Newcastle X Stüssy"
-                },
+                }
+              ],
+              "stretch": true
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/squid-game-green.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "Card with a model in a green number 45 kit",
-                  "caption": "Squid Game special edition (green)"
+                  "alt": "Card with a model in a green number 45 kit"
                 },
                 {
                   "src": "./assets/projects/404-edition/brand-logo.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit",
-                  "caption": "Closing card of the Squid Game special edition"
-                },
+                  "alt": "Hanger-shaped 404 edition logo over a model in a green kit"
+                }
+              ],
+              "proportional": true,
+              "stretch": true,
+              "caption": "Squid Game special edition"
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/warhol-poster.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "Poster of models in the Real Madrid X Andy Warhol concept kit",
-                  "caption": "Real Madrid X Andy Warhol"
+                  "alt": "Poster of models in the Real Madrid X Andy Warhol concept kit"
                 },
                 {
                   "src": "./assets/projects/404-edition/warhol-detail.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "Blue and pink splatter-pattern kit with design notes",
-                  "caption": "Andy Warhol edition design detail"
-                },
+                  "alt": "Blue and pink splatter-pattern kit with design notes"
+                }
+              ],
+              "proportional": true,
+              "stretch": true,
+              "caption": "Real Madrid X Andy Warhol"
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/squid-game-color.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "Model in the pink kit beside a three-colour core palette",
-                  "caption": "Squid Game edition core colours"
+                  "alt": "Model in the pink kit beside a three-colour core palette"
                 },
                 {
                   "src": "./assets/projects/404-edition/squid-game.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "Card with a model running in a pink geometric kit",
-                  "caption": "Squid Game special edition"
-                },
+                  "alt": "Card with a model running in a pink geometric kit"
+                }
+              ],
+              "proportional": true,
+              "stretch": true,
+              "caption": "Squid Game special edition"
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/real-madrid.webp",
                   "width": 1080,
                   "height": 1080,
-                  "alt": "White school jacket with gold trim beside the core colour palette",
-                  "caption": "Real Madrid youth school uniform"
+                  "alt": "White school jacket with gold trim beside the core colour palette"
                 },
                 {
                   "src": "./assets/projects/404-edition/real-madrid-uniform.webp",
                   "width": 1080,
                   "height": 1080,
-                  "alt": "Model in a white school jacket in front of 404 edition lettering",
-                  "caption": "Real Madrid youth school uniform lookbook"
+                  "alt": "Model in a white school jacket in front of 404 edition lettering"
                 }
               ],
-              "stretch": true
+              "proportional": true,
+              "stretch": true,
+              "caption": "Real Madrid youth school uniform"
             }
           ]
         }

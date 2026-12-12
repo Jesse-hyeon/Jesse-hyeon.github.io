@@ -2485,65 +2485,85 @@ const korean = {
                   "height": 1080,
                   "alt": "흑백 그래피티 패턴의 뉴캐슬 서드 킷 콘셉트 카드",
                   "caption": "뉴캐슬 X 스투시"
-                },
+                }
+              ],
+              "stretch": true
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/squid-game-green.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "45번 녹색 유니폼을 입은 모델 카드",
-                  "caption": "오징어 게임 스페셜 에디션 (그린)"
+                  "alt": "45번 녹색 유니폼을 입은 모델 카드"
                 },
                 {
                   "src": "./assets/projects/404-edition/brand-logo.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "녹색 유니폼 모델 위에 옷걸이 모양의 404 edition 로고를 얹은 카드",
-                  "caption": "오징어 게임 스페셜 에디션 마무리 카드"
-                },
+                  "alt": "녹색 유니폼 모델 위에 옷걸이 모양의 404 edition 로고를 얹은 카드"
+                }
+              ],
+              "proportional": true,
+              "stretch": true,
+              "caption": "오징어 게임 스페셜 에디션"
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/warhol-poster.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "레알 마드리드 X 앤디 워홀 콘셉트 유니폼을 입은 모델 포스터",
-                  "caption": "레알 마드리드 X 앤디 워홀"
+                  "alt": "레알 마드리드 X 앤디 워홀 콘셉트 유니폼을 입은 모델 포스터"
                 },
                 {
                   "src": "./assets/projects/404-edition/warhol-detail.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "파랑과 분홍 스플래터 패턴 유니폼과 디자인 설명",
-                  "caption": "앤디 워홀 에디션 디자인 디테일"
-                },
+                  "alt": "파랑과 분홍 스플래터 패턴 유니폼과 디자인 설명"
+                }
+              ],
+              "proportional": true,
+              "stretch": true,
+              "caption": "레알 마드리드 X 앤디 워홀"
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/squid-game-color.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "분홍색 유니폼을 입은 모델과 세 가지 핵심 컬러 팔레트",
-                  "caption": "오징어 게임 에디션 핵심 컬러"
+                  "alt": "분홍색 유니폼을 입은 모델과 세 가지 핵심 컬러 팔레트"
                 },
                 {
                   "src": "./assets/projects/404-edition/squid-game.webp",
                   "width": 1080,
                   "height": 1350,
-                  "alt": "분홍색 기하학 패턴 유니폼을 입고 달리는 모델 카드",
-                  "caption": "오징어 게임 스페셜 에디션"
-                },
+                  "alt": "분홍색 기하학 패턴 유니폼을 입고 달리는 모델 카드"
+                }
+              ],
+              "proportional": true,
+              "stretch": true,
+              "caption": "오징어 게임 스페셜 에디션"
+            },
+            {
+              "gallery": [
                 {
                   "src": "./assets/projects/404-edition/real-madrid.webp",
                   "width": 1080,
                   "height": 1080,
-                  "alt": "금색 장식의 흰 교복 재킷과 핵심 컬러 팔레트 카드",
-                  "caption": "레알 마드리드 유스 교복"
+                  "alt": "금색 장식의 흰 교복 재킷과 핵심 컬러 팔레트 카드"
                 },
                 {
                   "src": "./assets/projects/404-edition/real-madrid-uniform.webp",
                   "width": 1080,
                   "height": 1080,
-                  "alt": "404 edition 타이포 앞에서 흰 교복 재킷을 입은 모델",
-                  "caption": "레알 마드리드 유스 교복 룩북"
+                  "alt": "404 edition 타이포 앞에서 흰 교복 재킷을 입은 모델"
                 }
               ],
-              "stretch": true
+              "proportional": true,
+              "stretch": true,
+              "caption": "레알 마드리드 유스 교복"
             }
           ]
         }

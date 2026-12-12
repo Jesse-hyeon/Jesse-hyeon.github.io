@@ -339,6 +339,24 @@ const english = {
           "blocks": [
             {
               "p": "The Handong Global University **college choir competition** is a campus tradition of more than 20 years, in which each school plans and produces its own **performance of about 12 minutes** reflecting the character and vision of its majors. Video, skits, parody lyrics, choreography and choral singing are woven into a single narrative, strengthening the sense of **community** within each school."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/choir/2023.webp",
+                  "width": 1600,
+                  "height": 868,
+                  "alt": "Students of the school posing outdoors with their 2023 choir competition banner",
+                  "caption": "2023 College Choir Competition group photo"
+                },
+                {
+                  "src": "./assets/projects/choir/2024.webp",
+                  "width": 1600,
+                  "height": 1019,
+                  "alt": "Students of the school on stage with their cheering award board at the 2024 choir competition",
+                  "caption": "2024 College Choir Competition group photo"
+                }
+              ]
             }
           ]
         },
@@ -2689,14 +2707,14 @@ const english = {
                 {
                   "src": "./assets/projects/groom/mvp-1.webp",
                   "width": 1600,
-                  "height": 867,
+                  "height": 868,
                   "alt": "First MVP with yearly folders and sheet music thumbnails",
                   "caption": "First MVP"
                 },
                 {
                   "src": "./assets/projects/groom/mvp-2.webp",
                   "width": 1600,
-                  "height": 867,
+                  "height": 868,
                   "alt": "Second MVP sheet music library with song search, key filter and thumbnails",
                   "caption": "Second MVP"
                 }
@@ -2712,7 +2730,7 @@ const english = {
                 {
                   "src": "./assets/projects/groom/relaunch.webp",
                   "width": 1600,
-                  "height": 867,
+                  "height": 868,
                   "alt": "Home screen of the third version with search, sorting, key and team filters and score thumbnails",
                   "caption": "Third relaunch"
                 }

@@ -339,6 +339,24 @@ const korean = {
           "blocks": [
             {
               "p": "한동대학교 **학부합창대회**는 20년 넘게 이어져 온 교내 전통으로, 각 학부가 전공의 특성과 비전을 담아 **약 12분 분량의 공연**을 직접 기획하고 제작하는 무대입니다. 영상과 상황극, 개사곡, 안무, 합창을 하나의 서사로 엮어 선보이며 학부 구성원 간의 **공동체성**을 다지는 행사입니다."
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/choir/2023.webp",
+                  "width": 1600,
+                  "height": 868,
+                  "alt": "2023 학부합창대회 현수막을 들고 야외에 모인 ICT창업학부 참가자들",
+                  "caption": "2023 학부합창대회 단체사진"
+                },
+                {
+                  "src": "./assets/projects/choir/2024.webp",
+                  "width": 1600,
+                  "height": 1019,
+                  "alt": "2024 학부합창대회 무대에서 응원상 팻말을 들고 모인 ICT창업학부 참가자들",
+                  "caption": "2024 학부합창대회 단체사진"
+                }
+              ]
             }
           ]
         },
@@ -2689,14 +2707,14 @@ const korean = {
                 {
                   "src": "./assets/projects/groom/mvp-1.webp",
                   "width": 1600,
-                  "height": 867,
+                  "height": 868,
                   "alt": "연도별 폴더와 악보 썸네일이 있는 1차 MVP 화면",
                   "caption": "1차 MVP 화면"
                 },
                 {
                   "src": "./assets/projects/groom/mvp-2.webp",
                   "width": 1600,
-                  "height": 867,
+                  "height": 868,
                   "alt": "곡 검색, Key 필터, 악보 썸네일이 있는 2차 MVP 악보 보관함 화면",
                   "caption": "2차 MVP 화면"
                 }
@@ -2712,7 +2730,7 @@ const korean = {
                 {
                   "src": "./assets/projects/groom/relaunch.webp",
                   "width": 1600,
-                  "height": 867,
+                  "height": 868,
                   "alt": "곡 검색, 정렬, Key·팀 필터와 악보 썸네일이 있는 3차 재출시 버전의 홈 화면",
                   "caption": "3차 재출시 화면"
                 }

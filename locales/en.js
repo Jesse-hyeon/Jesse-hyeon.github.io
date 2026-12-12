@@ -2584,7 +2584,18 @@ const english = {
             },
             {
               "list": [
-                "**Solo third relaunch:** after the award, I kept going, redesigned and rebuilt the service on my own and relaunched it as a third version. I cut many proposed extras such as a community, song recommendations and team chat, and focused only on making the core features bands can use on the spot work well."
+                "**Third relaunch:** after the award, I kept going, redesigned and rebuilt the service on my own and relaunched it as a third version. I cut many proposed extras such as a community, song recommendations and team chat, and focused only on making the core features bands can use on the spot work well."
+              ]
+            },
+            {
+              "figures": [
+                {
+                  "src": "./assets/projects/groom/relaunch.webp",
+                  "width": 1600,
+                  "height": 867,
+                  "alt": "Home screen of the third version with search, sorting, key and team filters and score thumbnails",
+                  "caption": "Third relaunch"
+                }
               ]
             }
           ]

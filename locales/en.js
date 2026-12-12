@@ -240,7 +240,7 @@ const english = {
     },
     "donation-taco-booth": {
       "title": "Charity Taco Booth — Planning & Operations",
-      "summary": "Planned and ran a charity taco booth",
+      "summary": "Sold at a university festival and delivered the proceeds to support football equipment for Sunrin Orphanage",
       "detailRole": "Planning, Operations",
       "sections": [
         {

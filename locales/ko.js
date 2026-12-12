@@ -240,7 +240,7 @@ const korean = {
     },
     "donation-taco-booth": {
       "title": "기부 타코 부스 기획 및 운영",
-      "summary": "기부 타코 부스를 기획하고 운영",
+      "summary": "선린애육원 축구 용품 지원을 위한 대학 축제 판매 및 기부금 전달",
       "detailRole": "기획, 운영",
       "sections": [
         {

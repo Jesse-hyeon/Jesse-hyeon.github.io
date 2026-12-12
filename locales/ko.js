@@ -2934,11 +2934,6 @@ const korean = {
     "addiction-psychology": {
       "title": "중독심리학회",
       "summary": "한국심리학회 포스터 논문 발표 및 통계 스터디 진행",
-      "source": {
-        "label": "Poster",
-        "title": "대학생의 사회비교경향성이 인스타그램 중독에 미치는 영향: 수치심과 자기통제의 이중매개효과",
-        "venue": "2024 제78차 한국심리학회 연차학술대회 · 학부생 포스터(중독심리) · 공동 저자"
-      },
       "detailRole": "공동 연구자, 통계 스터디 진행",
       "skills": ["SPSS", "R", "jamovi"],
       "domain": "중독심리, 연구방법론",

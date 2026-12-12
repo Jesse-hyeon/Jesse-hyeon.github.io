@@ -2934,11 +2934,6 @@ const english = {
     "addiction-psychology": {
       "title": "Addiction Psychology Society",
       "summary": "Presented a research poster at the Korean Psychological Association and conducted statistics study sessions",
-      "source": {
-        "label": "Poster",
-        "title": "The Effect of Social Comparison Tendency on Instagram Addiction Tendency: A Double Mediating Effect of Shame and Self-control",
-        "venue": "2024 78th Korean Psychological Association Annual Convention · Undergraduate poster (Addiction Psychology) · Co-author"
-      },
       "detailRole": "Co-researcher, Statistics study leader",
       "skills": ["SPSS", "R", "jamovi"],
       "domain": "Addiction psychology, Research methods",

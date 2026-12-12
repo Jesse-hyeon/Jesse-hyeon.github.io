@@ -109,6 +109,7 @@ const korean = {
     "sw-festival": "SW 공모전 최우수상 Groom",
     "sw-festival-stock": "SW 공모전 최우수상 똑똑한 개미",
     "sabong-band": "사봉밴드",
+    "donation-taco-booth": "기부 타코 부스",
     "choir-competition": "학부합창대회 디렉터",
     "likelion-planning-track": "멋사 기획 트랙",
     "rpm-award-2024": "RPM 장려상",
@@ -236,6 +237,11 @@ const korean = {
       "skills": ["Causal Discovery", "Demand Forecasting"],
       "domain": "반도체, 배터리, 가전",
       "sections": []
+    },
+    "donation-taco-booth": {
+      "title": "기부 타코 부스 기획 및 운영",
+      "summary": "기부 타코 부스를 기획하고 운영",
+      "detailRole": "기획, 운영"
     },
     "sabong-band": {
       "title": "사봉밴드 공연 기획 및 참여",

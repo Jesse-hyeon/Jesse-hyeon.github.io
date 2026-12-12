@@ -112,11 +112,11 @@ test("All independent routes render in both languages without accordions", () =>
   }
 });
 
-test("All 26 records and parent relationships remain available from one source", () => {
+test("All 27 records and parent relationships remain available from one source", () => {
   const page = render("/index.html");
   const records = vm.runInContext("entries", page.context);
-  assert.equal(records.length, 26);
-  assert.equal(new Set(records.map(entry => entry.id)).size, 26);
+  assert.equal(records.length, 27);
+  assert.equal(new Set(records.map(entry => entry.id)).size, 27);
   for (const record of records) {
     if (record.parentId) assert(records.some(parent => parent.id === record.parentId));
     for (const language of ["ko", "en"]) {

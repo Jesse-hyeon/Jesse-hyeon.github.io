@@ -180,6 +180,13 @@ const entries = [
     "detail": true
   },
   {
+    "id": "donation-taco-booth",
+    "group": "2025",
+    "order": 10,
+    "category": "activity",
+    "startDate": "2025-05"
+  },
+  {
     "id": "sabong-band",
     "group": "2024",
     "order": 3,

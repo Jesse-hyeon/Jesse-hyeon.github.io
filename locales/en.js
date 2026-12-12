@@ -109,6 +109,7 @@ const english = {
     "sw-festival": "Smart SW Contest: Groom",
     "sw-festival-stock": "Smart SW Contest: Smart Ants",
     "sabong-band": "Sabong Band",
+    "donation-taco-booth": "Taco Booth",
     "choir-competition": "Choir Music Director",
     "likelion-planning-track": "LikeLion Planning Track",
     "rpm-award-2024": "RPM Encouragement Award",
@@ -236,6 +237,11 @@ const english = {
       "skills": ["Causal Discovery", "Demand Forecasting"],
       "domain": "Semiconductors, Batteries, Home appliances",
       "sections": []
+    },
+    "donation-taco-booth": {
+      "title": "Charity Taco Booth — Planning & Operations",
+      "summary": "Planned and ran a charity taco booth",
+      "detailRole": "Planning, Operations"
     },
     "sabong-band": {
       "title": "Sabong Band — Performance Planning & Participation",

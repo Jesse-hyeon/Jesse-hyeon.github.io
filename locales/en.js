@@ -2390,10 +2390,12 @@ const english = {
             {
               "figures": [
                 {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/psg-bakery.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "Card with a model holding baguettes in a navy and gold PSG concept kit",
+                  "caption": "Paris Baguette X PSG concept",
+                  "narrow": true
                 }
               ]
             }
@@ -2425,34 +2427,39 @@ const english = {
             {
               "gallery": [
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/atletico.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "Card with a model in a red and white striped training kit",
+                  "caption": "Atlético Madrid training kit"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/newcastle.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "Newcastle third kit concept card with a black and white graffiti pattern",
+                  "caption": "Newcastle X Stüssy"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/squid-game.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Card with a model running in a pink geometric kit",
+                  "caption": "Squid Game special edition"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/squid-game-color.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "Model in the pink kit beside a three-colour core palette",
+                  "caption": "Squid Game edition core colours"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/real-madrid.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "White school jacket with gold trim beside the core colour palette",
+                  "caption": "Real Madrid youth school uniform"
                 },
                 {
                   "src": "",
@@ -2460,7 +2467,8 @@ const english = {
                   "height": 1,
                   "alt": ""
                 }
-              ]
+              ],
+              "stretch": true
             }
           ]
         }

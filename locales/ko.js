@@ -2390,10 +2390,12 @@ const korean = {
             {
               "figures": [
                 {
-                  "src": "",
-                  "width": 16,
-                  "height": 9,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/psg-bakery.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "바게트를 든 모델이 남색과 금색의 PSG 콘셉트 유니폼을 입은 카드",
+                  "caption": "파리바게트 X PSG 콘셉트",
+                  "narrow": true
                 }
               ]
             }
@@ -2425,34 +2427,39 @@ const korean = {
             {
               "gallery": [
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/atletico.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "빨간색과 흰색 줄무늬 트레이닝 킷을 입은 모델 카드",
+                  "caption": "아틀레티코 마드리드 트레이닝 킷"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/newcastle.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "흑백 그래피티 패턴의 뉴캐슬 서드 킷 콘셉트 카드",
+                  "caption": "뉴캐슬 X 스투시"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/squid-game.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "분홍색 기하학 패턴 유니폼을 입고 달리는 모델 카드",
+                  "caption": "오징어 게임 스페셜 에디션"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/squid-game-color.webp",
+                  "width": 1080,
+                  "height": 1350,
+                  "alt": "분홍색 유니폼을 입은 모델과 세 가지 핵심 컬러 팔레트",
+                  "caption": "오징어 게임 에디션 핵심 컬러"
                 },
                 {
-                  "src": "",
-                  "width": 1,
-                  "height": 1,
-                  "alt": ""
+                  "src": "./assets/projects/404-edition/real-madrid.webp",
+                  "width": 1080,
+                  "height": 1080,
+                  "alt": "금색 장식의 흰 교복 재킷과 핵심 컬러 팔레트 카드",
+                  "caption": "레알 마드리드 유스 교복"
                 },
                 {
                   "src": "",
@@ -2460,7 +2467,8 @@ const korean = {
                   "height": 1,
                   "alt": ""
                 }
-              ]
+              ],
+              "stretch": true
             }
           ]
         }

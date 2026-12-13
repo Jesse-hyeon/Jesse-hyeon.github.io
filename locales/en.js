@@ -516,10 +516,10 @@ const english = {
             },
             {
               "list": [
-                "**Tying in internal operating conditions** (KPX Chemical): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so price outlooks and internal conditions need to be combined into an executable plan",
-                "**Segmenting by contract and hedging structure** (LS MnM): benchmark, premium, processing fees and FX set the actual price, and exposure varies with contracts and hedging, so clear customer selection criteria are needed",
-                "**Linking market lags to SCM data** (SCM practitioner): the key is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data",
-                "**Demand for solution partnership** (CEO, PLYN): a meeting with a company building AI automation for manufacturers' purchasing teams led to a proposal to integrate Causal X's causal analysis module"
+                "**Tying in internal operating conditions** (KPX Chemical): buying is constrained at once by the market outlook, production and sales plans, inventory, contract terms and lead times, so price outlooks and internal conditions need to be combined into an executable plan.",
+                "**Segmenting by contract and hedging structure** (LS MnM): benchmark, premium, processing fees and FX set the actual price, and exposure varies with contracts and hedging, so clear customer selection criteria are needed.",
+                "**Linking market lags to SCM data** (SCM practitioner): the key is how much a market signal moves prices within the decision lead time, connected to inventory and open-order data.",
+                "**Demand for solution partnership** (CEO, PLYN): a meeting with a company building AI automation for manufacturers' purchasing teams led to a proposal to integrate Causal X's causal analysis module."
               ]
             },
             {
@@ -541,8 +541,8 @@ const english = {
             },
             {
               "list": [
-                "**Different room to respond:** how far each company can respond to market changes depends on its purchasing and contract structures and price exposure",
-                "**No basis for combining external and internal conditions:** nothing quantifies the strength and lag of market signals and combines them with internal purchasing conditions"
+                "**Different room to respond:** how far each company can respond to market changes depends on its purchasing and contract structures and price exposure.",
+                "**No basis for combining external and internal conditions:** nothing quantifies the strength and lag of market signals and combines them with ."
               ]
             }
           ]
@@ -555,9 +555,9 @@ const english = {
             },
             {
               "list": [
-                "**Data integration:** over 8,000 market indicators across price, demand, supply, inventory, FX and macro, plus 250+ news sources, collected and served by commodity",
-                "**Drivers and lags:** time-series causal discovery to find candidate causes, influence paths and lags, and to quantify each driver's direction and contribution",
-                "**Simulation and regime matching:** simulating how a change in one driver would move prices with point-in-time causal structures, and comparing with similar past regimes to surface risks"
+                "**Data integration:** over 8,000 market indicators across price, demand, supply, inventory, FX and macro, plus 250+ news sources, collected and served by commodity.",
+                "**Drivers and lags:** time-series causal discovery to find candidate causes, influence paths and lags, and to quantify each driver's direction and contribution.",
+                "**Simulation and regime matching:** simulating how a change in one driver would move prices with point-in-time causal structures, and comparing with similar past regimes to surface risks."
               ]
             },
             {
@@ -576,12 +576,8 @@ const english = {
         {
           "title": "Progress",
           "blocks": [
-            {
-              "list": [
-                "Developed a driver analysis framework based on time-series causal discovery, and built the commodity and market data pipeline and web dashboard",
-                "Filed a patent with a provisional specification, won the KADS Best Paper Award, and pursuing a technology partnership with a procurement AI solution company for manufacturers"
-              ]
-            }
+            { "p": "Developed a driver analysis framework based on time-series causal discovery, and built the commodity and market data pipeline and web dashboard." },
+            { "p": "Filed a patent based on a provisional specification, won the KADS Best Paper Award, and am pursuing a technology partnership with an AI procurement solution company for manufacturers." }
           ]
         }
       ],

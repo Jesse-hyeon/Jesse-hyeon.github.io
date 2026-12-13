@@ -439,6 +439,6 @@ body.has-panel .page-layout { width: calc(50vw - 48px); margin-inline: 24px auto
 /* A page shown inside that panel: no site header or back link, less room on top. */
 body.is-embed :is(.site-header, .back-link, .resume-float) { display: none; }
 body.is-embed .page-layout { padding-top: 32px; }
-/* Fill the panel evenly: equal side padding, the text column centred when the panel is wider than the column. */
+/* Fill the panel: equal side padding, no column cap. */
 body.is-embed .shell { width: calc(100% - 64px); }
-body.is-embed .article-body { max-width: 760px; margin-inline: auto; }
+body.is-embed .article-body, body.is-embed .detail-copy, body.is-embed .detail-summary { max-width: none; }

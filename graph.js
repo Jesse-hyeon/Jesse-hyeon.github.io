@@ -75,17 +75,19 @@ function showGraph() {
   const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   const labels = locales[language].graphLabels || {};
 
-  const heading = element("h1", "graph-title", text("ui.graphTitle"));
-  const meta = element("p", "graph-meta", text("ui.graphHint"));
-  const readout = element("div", "graph-readout");
-  readout.append(heading, meta);
+  const heading = element("h1", "visually-hidden", text("ui.graphLabel"));
+  const tip = element("div", "graph-tip");
+  tip.hidden = true;
+  const tipTitle = element("p", "graph-tip-title");
+  const tipMeta = element("p", "graph-tip-meta");
+  tip.append(tipTitle, tipMeta);
 
   const frame = element("div", "graph-frame");
   const svg = svgNode("svg", { class: "graph-canvas", role: "group", "aria-label": text("ui.graphLabel") });
   const edgeLayer = svgNode("g", { class: "graph-edges", "aria-hidden": "true" });
   const nodeLayer = svgNode("g", { class: "graph-nodes" });
   svg.append(edgeLayer, nodeLayer);
-  frame.append(svg);
+  frame.append(svg, tip);
 
   // Legend: categories are toggles that isolate one category; edge kinds are a plain key.
   let filter = null;
@@ -122,7 +124,7 @@ function showGraph() {
     item.append(swatch, text(kind === "part" ? "ui.graphPart" : "ui.graphFlow"));
     legend.append(item);
   }
-  main.append(readout, frame, legend);
+  main.append(heading, frame, legend);
 
   for (const edge of edges) {
     edge.line = svgNode("path", { class: "graph-edge graph-edge--" + edge.kind });
@@ -135,14 +137,17 @@ function showGraph() {
       other.anchor.classList.toggle("is-near", Boolean(node) && node.links.has(other.id));
     }
     for (const edge of edges) edge.line.classList.toggle("is-near", Boolean(node) && (edge.a === node || edge.b === node));
-    if (!node) {
-      heading.textContent = text("ui.graphTitle");
-      meta.textContent = text("ui.graphHint");
-      return;
-    }
+    if (!node) { tip.hidden = true; return; }
     const record = localizedEntry(node.entry);
-    heading.textContent = record.title;
-    meta.textContent = record.summary || "";
+    tipTitle.textContent = record.title;
+    tipMeta.textContent = record.summary || "";
+    tip.hidden = false;
+    // Sit under the node's label; flip above it when that would run off the bottom.
+    const x = node.x + width / 2, y = node.y + height / 2;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    const below = y + node.bottom + 6;
+    tip.style.left = Math.max(0, Math.min(width - w, x - w / 2)) + "px";
+    tip.style.top = (below + h > height ? Math.max(0, y - node.top - h - 6) : below) + "px";
   };
 
   let width = 0, height = 0, alpha = 1, frameId = 0, dragging = null, scale = 1;
@@ -344,7 +349,7 @@ function showGraph() {
     if (!nextWidth || nextWidth === width) return;
     const first = !width;
     width = nextWidth;
-    height = width < 560 ? 980 : Math.max(560, Math.min(700, window.innerHeight - 240));
+    height = width < 560 ? 980 : Math.max(520, Math.min(760, window.innerHeight - 286));
     frame.style.height = height + "px";
     svg.setAttribute("viewBox", [-width / 2, -height / 2, width, height].join(" "));
     // A new width means new zones, so the map is laid out again from its homes.

@@ -359,10 +359,11 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .article-copy.article-copy--justify { text-align: justify; word-break: normal; hyphens: auto; }
 
 /* Graph view. The readout keeps two lines of height so hovering never moves the canvas. */
-.graph-readout { min-height: 54px; }
-.graph-title { margin: -4px 0 0; font-size: 1.125rem; font-weight: 600; line-height: 1.5; letter-spacing: -0.015em; }
-.graph-meta { margin: 4px 0 0; color: var(--muted); font-size: 0.875rem; line-height: 1.6; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.graph-frame { margin-top: 0; }
+.graph-frame { position: relative; margin-top: 0; }
+.graph-tip { position: absolute; z-index: 2; max-width: min(360px, 100%); padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); box-shadow: 0 6px 18px rgb(0 0 0 / 0.08); pointer-events: none; }
+.graph-tip[hidden] { display: none; }
+.graph-tip-title { margin: 0; color: var(--ink); font-size: 0.875rem; font-weight: 600; line-height: 1.45; }
+.graph-tip-meta { margin: 2px 0 0; color: var(--muted); font-size: 0.8125rem; line-height: 1.5; }
 .graph-canvas { display: block; width: 100%; height: 100%; overflow: visible; user-select: none; -webkit-user-select: none; }
 .graph-edge { fill: none; stroke: #d0d0d0; stroke-width: 1; transition: stroke 160ms ease, opacity 160ms ease; }
 .graph-edge--flow { stroke-dasharray: 3 4; stroke: #b8b8b8; }
@@ -413,8 +414,6 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .graph-swatch.graph-edge--part path { stroke: #b0b0b0; }
 .graph-swatch.graph-edge--flow path { stroke: #9a9a9a; stroke-dasharray: 3 4; }
 @media (max-width: 560px) {
-  .graph-readout { min-height: 106px; }
-  .graph-meta { white-space: normal; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
   .graph-filter { padding: 0 10px; }
   .graph-key { margin-left: 10px; }
 }

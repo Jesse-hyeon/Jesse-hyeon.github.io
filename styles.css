@@ -425,14 +425,20 @@ body.is-graph :is(.profile, .resume-float) { display: none; }
 body.is-graph .page-layout { grid-template-columns: minmax(0, 1fr); }
 /* Graph side panel: the picked record's page takes the right half, the graph keeps the left. */
 .graph-panel { position: fixed; z-index: 9; top: 72px; right: 0; bottom: 0; display: flex; flex-direction: column; width: 50vw; border-left: 1px solid var(--line); background: var(--paper); }
+.graph-panel { opacity: 0; transform: translateX(28px); transition: opacity 200ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1); }
+.graph-panel.is-open { opacity: 1; transform: none; }
 .graph-panel[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .graph-panel { transition: none; transform: none; } }
 .graph-panel-bar { display: flex; align-items: center; gap: 4px; min-height: 48px; padding: 0 12px; border-bottom: 1px solid var(--line); }
-.graph-panel-button { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--muted); cursor: pointer; }
+.graph-panel-button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--muted); cursor: pointer; }
 .graph-panel-button:hover { background: var(--hover); color: var(--ink); }
-.graph-panel-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.graph-panel-icon { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .graph-panel-frame { flex: 1; width: 100%; border: 0; }
 body.has-panel .page-layout { width: calc(50vw - 48px); margin-inline: 24px auto; }
 .graph-node.is-selected .graph-label { fill: var(--accent-text); font-weight: 650; }
 /* A page shown inside that panel: no site header or back link, less room on top. */
 body.is-embed :is(.site-header, .back-link, .resume-float) { display: none; }
 body.is-embed .page-layout { padding-top: 32px; }
+/* Fill the panel evenly: equal side padding, the text column centred when the panel is wider than the column. */
+body.is-embed .shell { width: calc(100% - 64px); }
+body.is-embed .article-body { max-width: 760px; margin-inline: auto; }

@@ -153,7 +153,7 @@ function showGraph() {
   panelBar.append(panelClose, panelOpen);
   panel.append(panelBar, panelFrame);
   document.body.append(panel);
-  let selected = null;
+  let selected = null, hideTimer = 0;
   const openPanel = node => {
     selected?.anchor.classList.remove("is-selected");
     selected = node;
@@ -163,6 +163,9 @@ function showGraph() {
     panelFrame.title = localizedEntry(node.entry).title;
     panelFrame.src = url + "&embed=1";
     panel.hidden = false;
+    clearTimeout(hideTimer);
+    void panel.offsetWidth;
+    panel.classList.add("is-open");
     document.body.classList.add("has-panel");
     resize();
   };
@@ -170,10 +173,11 @@ function showGraph() {
     if (!selected) return;
     selected.anchor.classList.remove("is-selected");
     selected = null;
-    panel.hidden = true;
-    panelFrame.removeAttribute("src");
+    panel.classList.remove("is-open");
     document.body.classList.remove("has-panel");
     resize();
+    // Let the slide-out finish before the panel is taken away.
+    hideTimer = setTimeout(() => { panel.hidden = true; panelFrame.removeAttribute("src"); }, reduce ? 0 : 200);
   };
   panelClose.addEventListener("click", closePanel);
   const onKey = event => { if (event.key === "Escape") closePanel(); };
@@ -434,6 +438,7 @@ function showGraph() {
   return () => {
     window.removeEventListener("resize", resize);
     document.removeEventListener("keydown", onKey);
+    clearTimeout(hideTimer);
     document.body.classList.remove("has-panel");
     panel.remove();
     if (frameId) cancelAnimationFrame(frameId);

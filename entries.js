@@ -277,7 +277,7 @@ const graphLinks = [
   ["impactive-ai", "causal-x"],
 ];
 // Graph view only: records drawn and filtered as "career and leadership" besides the career-category ones.
-const graphCareer = ["likelion-leadership", "t-lab"];
+const graphCareer = ["likelion-leadership", "t-lab", "causal-x"];
 // Graph view only: pairs listed as linked on a page but not drawn. G-STAR and RPM are parallel
 // results of the same service (Commit); each connects to Demo Day (Einstein), which it grew out of.
 const graphSkip = [

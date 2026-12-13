@@ -2176,7 +2176,7 @@ const english = {
                   "src": "./assets/projects/eoulrim/ai-screening.webp",
                   "width": 1600,
                   "height": 832,
-                  "alt": "First-round result screen showing that team 모범택시 ranked in about the top 4% of 247 teams",
+                  "alt": "First-round result screen showing that team Mobeom Taxi ranked in about the top 4% of 247 teams",
                   "caption": "Round 1 AI screening result (in Korean)"
                 }
               ]

@@ -274,7 +274,6 @@ html { scrollbar-color: var(--line) transparent; }
   .data-table { font-size: 0.75rem; }
   .data-table th, .data-table td { padding-right: 8px; }
   .chart-label { width: 7.5rem; }
-  .chart-detail { display: none; }
   .article-figure-frame { padding: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { .detail-action, .toc-list a { transition: none; } }
@@ -305,7 +304,8 @@ html { scrollbar-color: var(--line) transparent; }
   .resume-float { padding: 6px 6px 6px 12px; }
 }
 
-.page-layout { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+/* Room for the floating resume card; not needed where the card is hidden or sits in the profile. */
+body:not(.is-graph, .is-embed, .resume-inline) .page-layout { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
 @media (max-width: 900px) {
   .resume-float { left: max(16px, env(safe-area-inset-left)); bottom: max(16px, env(safe-area-inset-bottom)); }
 }
@@ -372,7 +372,7 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .graph-dot { stroke: var(--paper); stroke-width: 2; }
 .graph-node--career .graph-dot, .graph-swatch.graph-node--career circle { fill: var(--accent); }
 .graph-node--project .graph-dot, .graph-swatch.graph-node--project circle { fill: var(--ink); }
-.graph-node--activity .graph-dot, .graph-swatch.graph-node--activity circle { fill: #a3a3a3; }
+.graph-node--activity .graph-dot, .graph-swatch.graph-node--activity circle { fill: #8c8c8c; }
 .graph-node--award .graph-dot { fill: var(--paper); stroke: var(--accent); }
 .graph-swatch.graph-node--award circle { fill: var(--paper); stroke: var(--accent); stroke-width: 2; }
 /* The white halo keeps every label legible where an edge passes behind it. */
@@ -447,3 +447,14 @@ body[data-page="experience"] .header-inner { justify-content: flex-start; }
 body[data-page="experience"] .site-header .shell { width: auto; margin-left: 24px; }
 body.has-panel .site-header { right: auto; width: 50vw; }
 @media (max-width: 560px) { body[data-page="experience"] .site-header .shell { margin-left: 16px; } }
+/* Narrow or short screens: the resume card sits in the profile column instead of floating over the text. */
+.profile .resume-float { position: static; grid-column: 1 / -1; max-width: 100%; margin-top: 4px; box-shadow: none; }
+/* Phones: a chart's detail column drops under its row instead of disappearing. */
+@media (max-width: 560px) {
+  .chart-row { display: flex; flex-wrap: wrap; align-items: center; }
+  .chart-row > .chart-label { flex: none; }
+  .chart-row > .chart-cell { flex: 1; min-width: 0; }
+  .chart-row > .chart-detail { flex-basis: 100%; width: auto; padding: 0 0 6px !important; text-align: right; }
+  /* The career timeline's dots keep clear of the screen edge. */
+  #career .cv-list { padding-left: 12px; }
+}

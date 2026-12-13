@@ -2,6 +2,10 @@
 // Edges come from parentId (part of), each page's linked experiences and graphLinks (led to); graphSkip leaves a pair out.
 // Helpers such as text(), element() and detailUrl() are defined in app.js and resolved at call time.
 const SVG_NS = "http://www.w3.org/2000/svg";
+// The side panel halves the canvas; below this window width the half is too narrow for the wide layout.
+const GRAPH_PANEL_MIN = 1216;
+// The record the side panel shows, kept across a language switch. Starts from ?open=.
+let graphPanelId;
 const GRAPH_CATEGORIES = ["career", "project", "award", "activity"];
 function svgNode(tag, attributes = {}) {
   const node = document.createElementNS(SVG_NS, tag);
@@ -76,6 +80,8 @@ function labelLines(title, limit = 10) {
 function showGraph() {
   const { nodes, edges, groups } = graphData();
   const byNode = id => nodes.find(node => node.id === id);
+  // A record without a page of its own (the two choir rounds) leads to the page it belongs to.
+  for (const node of nodes) node.target = node.entry.detail || !node.entry.parentId ? node.id : node.entry.parentId;
   const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   const labels = locales[language].graphLabels || {};
 
@@ -158,13 +164,16 @@ function showGraph() {
   const mark = node => {
     selected?.anchor.classList.remove("is-selected");
     selected = node;
+    graphPanelId = node.id;
     node.anchor.classList.add("is-selected");
     panelOpen.href = detailUrl(node.id);
     panelFrame.title = localizedEntry(node.entry).title;
+    panel.setAttribute("aria-label", localizedEntry(node.entry).title);
   };
   // A link followed inside the panel moves the mark to the record now showing there.
   const onMessage = event => {
     if (event.source !== panelFrame.contentWindow || !selected) return;
+    if (event.data?.portfolioPanelClose) { closePanel(); return; }
     const node = byNode(event.data?.portfolioPanel);
     if (node && node !== selected) mark(node);
   };
@@ -183,6 +192,7 @@ function showGraph() {
     if (!selected) return;
     selected.anchor.classList.remove("is-selected");
     selected = null;
+    graphPanelId = null;
     panel.classList.remove("is-open");
     document.body.classList.remove("has-panel");
     resize();
@@ -208,6 +218,7 @@ function showGraph() {
     const record = localizedEntry(node.entry);
     tipTitle.textContent = record.title;
     tipMeta.textContent = record.summary || "";
+    tipMeta.hidden = !record.summary;
     tip.hidden = false;
     // Sit under the node's label; flip above it when that would run off the bottom.
     const x = node.x + width / 2, y = node.y + height / 2;
@@ -225,7 +236,7 @@ function showGraph() {
     node.x = 0; node.y = 0; node.vx = 0; node.vy = 0;
     const anchor = svgNode("a", {
       class: "graph-node graph-node--" + node.category + " graph-node--tier-" + tier,
-      href: detailUrl(node.id), "aria-label": record.title,
+      href: detailUrl(node.target), "aria-label": record.title,
     });
     anchor.append(svgNode("circle", { class: "graph-hit", r: Math.max(22, node.radius + 8) }), svgNode("circle", { class: "graph-dot", r: node.radius }));
     const label = svgNode("text", { class: "graph-label", "text-anchor": "middle", y: node.radius + 16 });
@@ -261,24 +272,31 @@ function showGraph() {
       dragging = node;
       highlight(node);
       const box = svg.getBoundingClientRect();
-      node.x = event.clientX - box.left - width / 2;
-      node.y = event.clientY - box.top - height / 2;
+      // A dragged node stays on the canvas, so it can never be dropped out of reach.
+      node.x = Math.max(24 - width / 2, Math.min(width / 2 - 24, event.clientX - box.left - width / 2));
+      node.y = Math.max(24 - height / 2, Math.min(height / 2 - 50, event.clientY - box.top - height / 2));
       // A dropped node stays where it was put.
       node.homeX = node.x; node.homeY = node.y; node.pull = 0.2;
       node.vx = 0; node.vy = 0;
       alpha = Math.max(alpha, 0.25);
       run();
     });
-    const release = () => { start = null; if (dragging === node) dragging = null; };
+    const release = event => {
+      start = null;
+      if (dragging === node) dragging = null;
+      // Touch has no pointerleave to clear the highlight after a drag.
+      if (moved && event.pointerType !== "mouse") highlight(null);
+    };
     anchor.addEventListener("pointerup", release);
     anchor.addEventListener("pointercancel", release);
     // A drag ends on the node it started on; that release is not a visit.
     anchor.addEventListener("click", event => {
       if (moved) { event.preventDefault(); moved = false; return; }
       // Modified clicks and narrow screens keep the plain link.
-      if (event.metaKey || event.ctrlKey || event.shiftKey || window.innerWidth < 1024) return;
+      if (event.metaKey || event.ctrlKey || event.shiftKey || window.innerWidth < GRAPH_PANEL_MIN) return;
       event.preventDefault();
-      openPanel(node);
+      openPanel(byNode(node.target));
+      panelClose.focus({ preventScroll: true });
     });
     anchor.addEventListener("dragstart", event => event.preventDefault());
   }
@@ -424,6 +442,8 @@ function showGraph() {
     frameId = requestAnimationFrame(next);
   }
   function resize() {
+    // A window narrowed past the panel's minimum gives the graph its full width back.
+    if (selected && window.innerWidth < GRAPH_PANEL_MIN) { closePanel(); return; }
     const nextWidth = frame.clientWidth;
     if (!nextWidth || nextWidth === width) return;
     const first = !width;
@@ -443,8 +463,10 @@ function showGraph() {
   }
   resize();
   window.addEventListener("resize", resize);
-  const opened = byNode(params.get("open"));
-  if (opened && window.innerWidth >= 1024) openPanel(opened);
+  if (graphPanelId === undefined) graphPanelId = params.get("open");
+  const opened = byNode(byNode(graphPanelId)?.target);
+  if (opened && window.innerWidth >= GRAPH_PANEL_MIN) openPanel(opened);
+  else graphPanelId = null;
   return () => {
     window.removeEventListener("resize", resize);
     document.removeEventListener("keydown", onKey);

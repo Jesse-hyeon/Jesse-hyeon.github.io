@@ -38,7 +38,9 @@ function pageUrl(page) {
   return "./" + filename + ".html?lang=" + language;
 }
 function detailUrl(id) {
-  const query = new URLSearchParams({ id, lang: language, from: view === "graph" ? "graph" : "experience" });
+  // A page reached from the graph keeps that origin through further links, so Back returns to the graph.
+  const fromGraph = view === "graph" || (currentPage === "detail" && params.get("from") === "graph");
+  const query = new URLSearchParams({ id, lang: language, from: fromGraph ? "graph" : "experience" });
   // Inside the graph's side panel every further page stays in the panel's bare layout.
   if (embedded) query.set("embed", "1");
   return "./detail.html?" + query;
@@ -272,8 +274,8 @@ function articleFigure(item, className = "article-figure") {
     slot.setAttribute("style", "aspect-ratio: " + (item.width || 16) + " / " + (item.height || 9));
     slot.append(element("span", "", item.placeholder || text("ui.figurePending")));
     figure.append(slot);
-    figureCount += 1;
     if (item.caption) {
+      figureCount += 1;
       const caption = element("figcaption");
       caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
       figure.append(caption);
@@ -541,9 +543,30 @@ function applyTranslations() {
   document.querySelectorAll("button[data-view]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.view === view));
   });
-  document.querySelectorAll("[data-language]").forEach(button => {
+  document.querySelectorAll("button[data-language]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });
+}
+// "?a=b", or nothing when there is no parameter left.
+function queryString(query) {
+  const value = String(query);
+  return value ? "?" + value : "";
+}
+// The resume card floats at the bottom left on a roomy screen. On a narrow or short one it would cover the text
+// or the social links, so it moves into the profile column instead.
+function placeResume() {
+  const card = document.querySelector(".resume-float");
+  const profile = document.querySelector(".profile");
+  const query = window.matchMedia?.("(max-width: 900px), (max-height: 700px)");
+  if (!card || !profile || !query || !card.parentNode?.insertBefore) return;
+  const home = card.parentNode, next = card.nextSibling;
+  const place = () => {
+    if (query.matches) profile.append(card);
+    else home.insertBefore(card, next);
+    document.body.classList.toggle("resume-inline", query.matches);
+  };
+  place();
+  query.addEventListener?.("change", place);
 }
 function renderPage() {
   applyTranslations();
@@ -558,6 +581,13 @@ function renderPage() {
 }
 rememberLanguage();
 renderPage();
+placeResume();
+// Inside the graph's side panel, Escape closes the panel even while focus is in this page.
+if (embedded && window.parent !== window) {
+  document.addEventListener?.("keydown", event => {
+    if (event.key === "Escape") window.parent.postMessage({ portfolioPanelClose: true }, "*");
+  });
+}
 document.querySelectorAll("button[data-language]").forEach(button => {
   button.addEventListener("click", () => {
     if (language === button.dataset.language) return;
@@ -566,7 +596,7 @@ document.querySelectorAll("button[data-language]").forEach(button => {
     if (location.protocol !== "file:") {
       const query = new URLSearchParams(location.search);
       query.set("lang", language);
-      history.replaceState(null, "", location.pathname + "?" + query + location.hash);
+      history.replaceState(null, "", location.pathname + queryString(query) + location.hash);
     }
     renderPage();
   });
@@ -579,8 +609,10 @@ document.querySelectorAll("button[data-view]").forEach(button => {
       const query = new URLSearchParams(location.search);
       if (view === "graph") query.set("view", "graph");
       else query.delete("view");
-      history.replaceState(null, "", location.pathname + "?" + query);
+      history.replaceState(null, "", location.pathname + queryString(query));
     }
+    // Leaving the graph forgets which record its side panel was showing.
+    if (typeof graphPanelId !== "undefined") graphPanelId = null;
     renderPage();
     window.scrollTo?.(0, 0);
   });

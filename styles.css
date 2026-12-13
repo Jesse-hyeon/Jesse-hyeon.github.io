@@ -424,7 +424,7 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 body.is-graph :is(.profile, .resume-float) { display: none; }
 body.is-graph .page-layout { grid-template-columns: minmax(0, 1fr); }
 /* Graph side panel: the picked record's page takes the right half, the graph keeps the left. */
-.graph-panel { position: fixed; z-index: 9; top: 72px; right: 0; bottom: 0; display: flex; flex-direction: column; width: 50vw; border-left: 1px solid var(--line); background: var(--paper); }
+.graph-panel { position: fixed; z-index: 11; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; width: 50vw; border-left: 1px solid var(--line); background: var(--paper); }
 .graph-panel { opacity: 0; transform: translateX(28px); transition: opacity 200ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1); }
 .graph-panel.is-open { opacity: 1; transform: none; }
 .graph-panel[hidden] { display: none; }
@@ -442,3 +442,7 @@ body.is-embed .page-layout { padding-top: 32px; }
 /* Fill the panel: equal side padding, no column cap. */
 body.is-embed .shell { width: calc(100% - 64px); }
 body.is-embed .article-body, body.is-embed .detail-copy, body.is-embed .detail-summary { max-width: none; }
+/* Graph view: the view and language switches sit at the top left, so the side panel can run to the top edge. */
+body.is-graph .header-inner { justify-content: flex-start; }
+body.has-panel .site-header { right: auto; width: 50vw; }
+body.has-panel .site-header .shell { width: calc(50vw - 48px); margin-left: 24px; }

@@ -133,12 +133,24 @@ function showGraph() {
   const panel = element("aside", "graph-panel");
   panel.hidden = true;
   const panelBar = element("div", "graph-panel-bar");
-  const panelOpen = element("a", "graph-panel-open", text("ui.graphOpenPage"));
-  const panelClose = element("button", "graph-panel-close", text("ui.graphClosePanel"));
+  const icon = paths => {
+    const svg = svgNode("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", class: "graph-panel-icon" });
+    for (const d of paths) svg.append(svgNode("path", { d }));
+    return svg;
+  };
+  // Double chevron: slide the panel away. Diagonal arrows: open the page full size.
+  const panelClose = element("button", "graph-panel-button");
   panelClose.type = "button";
+  panelClose.append(icon(["M6 6l6 6-6 6", "M13 6l6 6-6 6"]));
+  panelClose.setAttribute("aria-label", text("ui.graphClosePanel"));
+  panelClose.title = text("ui.graphClosePanel");
+  const panelOpen = element("a", "graph-panel-button");
+  panelOpen.append(icon(["M14 4h6v6", "M20 4l-7 7", "M10 20H4v-6", "M4 20l7-7"]));
+  panelOpen.setAttribute("aria-label", text("ui.graphOpenPage"));
+  panelOpen.title = text("ui.graphOpenPage");
   const panelFrame = document.createElement("iframe");
   panelFrame.className = "graph-panel-frame";
-  panelBar.append(panelOpen, panelClose);
+  panelBar.append(panelClose, panelOpen);
   panel.append(panelBar, panelFrame);
   document.body.append(panel);
   let selected = null;

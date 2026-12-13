@@ -426,11 +426,10 @@ body.is-graph .page-layout { grid-template-columns: minmax(0, 1fr); }
 /* Graph side panel: the picked record's page takes the right half, the graph keeps the left. */
 .graph-panel { position: fixed; z-index: 9; top: 72px; right: 0; bottom: 0; display: flex; flex-direction: column; width: 50vw; border-left: 1px solid var(--line); background: var(--paper); }
 .graph-panel[hidden] { display: none; }
-.graph-panel-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 0 12px 0 24px; border-bottom: 1px solid var(--line); font-size: 0.8125rem; }
-.graph-panel-open { color: var(--muted); text-decoration: none; }
-.graph-panel-open:hover { color: var(--ink); text-decoration: underline; }
-.graph-panel-close { min-height: 36px; padding: 0 12px; border: 1px solid transparent; border-radius: 4px; background: none; color: var(--muted); cursor: pointer; }
-.graph-panel-close:hover { border-color: var(--line); color: var(--ink); }
+.graph-panel-bar { display: flex; align-items: center; gap: 4px; min-height: 48px; padding: 0 12px; border-bottom: 1px solid var(--line); }
+.graph-panel-button { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--muted); cursor: pointer; }
+.graph-panel-button:hover { background: var(--hover); color: var(--ink); }
+.graph-panel-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .graph-panel-frame { flex: 1; width: 100%; border: 0; }
 body.has-panel .page-layout { width: calc(50vw - 48px); margin-inline: 24px auto; }
 .graph-node.is-selected .graph-label { fill: var(--ink); font-weight: 600; }

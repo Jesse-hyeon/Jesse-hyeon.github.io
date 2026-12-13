@@ -55,6 +55,8 @@ const korean = {
     "graphLabel": "경험 연결 그래프",
     "graphPart": "소속",
     "graphFlow": "이어진 경험",
+    "graphOpenPage": "전체 페이지로 열기",
+    "graphClosePanel": "닫기",
     "graphLinks": "연결 {count}개"
   },
   "journey": {

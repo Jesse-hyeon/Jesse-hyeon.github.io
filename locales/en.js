@@ -55,6 +55,8 @@ const english = {
     graphLabel: "Graph of connected experiences",
     graphPart: "Part of",
     graphFlow: "Led to",
+    graphOpenPage: "Open full page",
+    graphClosePanel: "Close",
     graphLinks: "{count} links",
   },
   journey: {

@@ -7,6 +7,9 @@ if (!Object.hasOwn(locales, language)) {
 if (!Object.hasOwn(locales, language)) language = "ko";
 
 let view = params.get("view") === "graph" ? "graph" : "list";
+// embed=1: the page is shown inside the graph view's side panel, without the site header or back link.
+const embedded = params.get("embed") === "1";
+if (embedded) document.body?.classList?.add("is-embed");
 const currentPage = document.body.dataset.page === "about" ? "experience" : document.body.dataset.page;
 const main = document.querySelector("#page-content");
 
@@ -36,6 +39,8 @@ function pageUrl(page) {
 }
 function detailUrl(id) {
   const query = new URLSearchParams({ id, lang: language, from: view === "graph" ? "graph" : "experience" });
+  // Inside the graph's side panel every further page stays in the panel's bare layout.
+  if (embedded) query.set("embed", "1");
   return "./detail.html?" + query;
 }
 function childrenOf(id) {
@@ -544,7 +549,7 @@ function renderPage() {
   graphCleanup = null;
   main.replaceChildren();
   // The graph takes the whole width: the profile column and resume card are hidden while it shows.
-  document.body.classList.toggle("is-graph", currentPage === "experience" && view === "graph" && typeof showGraph === "function");
+  document.body?.classList?.toggle("is-graph", currentPage === "experience" && view === "graph" && typeof showGraph === "function");
   if (currentPage !== "experience") showDetail();
   else if (view === "graph" && typeof showGraph === "function") graphCleanup = showGraph();
   else showExperience();

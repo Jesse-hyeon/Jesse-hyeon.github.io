@@ -74,6 +74,7 @@ function labelLines(title, limit = 10) {
 }
 function showGraph() {
   const { nodes, edges, groups } = graphData();
+  const byNode = id => nodes.find(node => node.id === id);
   const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   const labels = locales[language].graphLabels || {};
 
@@ -127,6 +128,44 @@ function showGraph() {
     legend.append(item);
   }
   main.append(heading, frame, legend);
+
+  // Side panel: on a wide screen a click opens the record's page beside the graph instead of leaving it.
+  const panel = element("aside", "graph-panel");
+  panel.hidden = true;
+  const panelBar = element("div", "graph-panel-bar");
+  const panelOpen = element("a", "graph-panel-open", text("ui.graphOpenPage"));
+  const panelClose = element("button", "graph-panel-close", text("ui.graphClosePanel"));
+  panelClose.type = "button";
+  const panelFrame = document.createElement("iframe");
+  panelFrame.className = "graph-panel-frame";
+  panelBar.append(panelOpen, panelClose);
+  panel.append(panelBar, panelFrame);
+  document.body.append(panel);
+  let selected = null;
+  const openPanel = node => {
+    selected?.anchor.classList.remove("is-selected");
+    selected = node;
+    node.anchor.classList.add("is-selected");
+    const url = detailUrl(node.id);
+    panelOpen.href = url;
+    panelFrame.title = localizedEntry(node.entry).title;
+    panelFrame.src = url + "&embed=1";
+    panel.hidden = false;
+    document.body.classList.add("has-panel");
+    resize();
+  };
+  const closePanel = () => {
+    if (!selected) return;
+    selected.anchor.classList.remove("is-selected");
+    selected = null;
+    panel.hidden = true;
+    panelFrame.removeAttribute("src");
+    document.body.classList.remove("has-panel");
+    resize();
+  };
+  panelClose.addEventListener("click", closePanel);
+  const onKey = event => { if (event.key === "Escape") closePanel(); };
+  document.addEventListener("keydown", onKey);
 
   for (const edge of edges) {
     edge.line = svgNode("path", { class: "graph-edge graph-edge--" + edge.kind });
@@ -208,7 +247,13 @@ function showGraph() {
     anchor.addEventListener("pointerup", release);
     anchor.addEventListener("pointercancel", release);
     // A drag ends on the node it started on; that release is not a visit.
-    anchor.addEventListener("click", event => { if (moved) { event.preventDefault(); moved = false; } });
+    anchor.addEventListener("click", event => {
+      if (moved) { event.preventDefault(); moved = false; return; }
+      // Modified clicks and narrow screens keep the plain link.
+      if (event.metaKey || event.ctrlKey || event.shiftKey || window.innerWidth < 1024) return;
+      event.preventDefault();
+      openPanel(node);
+    });
     anchor.addEventListener("dragstart", event => event.preventDefault());
   }
 
@@ -372,8 +417,13 @@ function showGraph() {
   }
   resize();
   window.addEventListener("resize", resize);
+  const opened = byNode(params.get("open"));
+  if (opened && window.innerWidth >= 1024) openPanel(opened);
   return () => {
     window.removeEventListener("resize", resize);
+    document.removeEventListener("keydown", onKey);
+    document.body.classList.remove("has-panel");
+    panel.remove();
     if (frameId) cancelAnimationFrame(frameId);
   };
 }

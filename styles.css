@@ -420,3 +420,6 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 @media (prefers-reduced-motion: reduce) { .graph-filter { transition: none; } }
 /* Korean wraps at word boundaries, so a line can stop several characters short; "pretty" only keeps a lone word off the last line. */
 .article-copy, .article-list li, .article-quote, .detail-copy { text-wrap: pretty; }
+/* Graph view: no profile column, the canvas spans the page. */
+body.is-graph :is(.profile, .resume-float) { display: none; }
+body.is-graph .page-layout { grid-template-columns: minmax(0, 1fr); }

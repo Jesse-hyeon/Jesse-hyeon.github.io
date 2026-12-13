@@ -357,7 +357,7 @@ function showGraph() {
     if (!nextWidth || nextWidth === width) return;
     const first = !width;
     width = nextWidth;
-    height = width < 560 ? 980 : Math.max(520, Math.min(760, window.innerHeight - 286));
+    height = width < 560 ? 980 : Math.max(520, Math.min(820, window.innerHeight - 282));
     frame.style.height = height + "px";
     svg.setAttribute("viewBox", [-width / 2, -height / 2, width, height].join(" "));
     // A new width means new zones, so the map is laid out again from its homes.

@@ -442,7 +442,8 @@ body.is-embed .page-layout { padding-top: 32px; }
 /* Fill the panel: equal side padding, no column cap. */
 body.is-embed .shell { width: calc(100% - 64px); }
 body.is-embed .article-body, body.is-embed .detail-copy, body.is-embed .detail-summary { max-width: none; }
-/* Graph view: the view and language switches sit at the top left, so the side panel can run to the top edge. */
-body.is-graph .header-inner { justify-content: flex-start; }
+/* Experience pages (list and graph): the view and language switches stay at the top left, the same spot in both views and with the side panel open. */
+body[data-page="experience"] .header-inner { justify-content: flex-start; }
+body[data-page="experience"] .site-header .shell { width: auto; margin-left: 24px; }
 body.has-panel .site-header { right: auto; width: 50vw; }
-body.has-panel .site-header .shell { width: calc(50vw - 48px); margin-left: 24px; }
+@media (max-width: 560px) { body[data-page="experience"] .site-header .shell { margin-left: 16px; } }

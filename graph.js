@@ -163,6 +163,7 @@ function showGraph() {
     panelOpen.href = detailUrl(node.id);
     panelFrame.title = localizedEntry(node.entry).title;
     panel.setAttribute("aria-label", localizedEntry(node.entry).title);
+    highlight(null);
   };
   // A link followed inside the panel moves the mark to the record now showing there.
   const onMessage = event => {
@@ -187,6 +188,7 @@ function showGraph() {
     selected.anchor.classList.remove("is-selected");
     selected = null;
     graphPanelId = null;
+    highlight(null);
     panel.classList.remove("is-open");
     document.body.classList.remove("has-panel");
     resize();
@@ -202,12 +204,14 @@ function showGraph() {
     edgeLayer.append(edge.line);
   }
   const highlight = node => {
-    svg.classList.toggle("is-focused", Boolean(node));
+    // With nothing hovered, the record open in the side panel keeps its connections lit.
+    const focus = node || selected;
+    svg.classList.toggle("is-focused", Boolean(focus));
     for (const other of nodes) {
-      other.anchor.classList.toggle("is-active", other === node);
-      other.anchor.classList.toggle("is-near", Boolean(node) && node.links.has(other.id));
+      other.anchor.classList.toggle("is-active", other === focus);
+      other.anchor.classList.toggle("is-near", Boolean(focus) && focus.links.has(other.id));
     }
-    for (const edge of edges) edge.line.classList.toggle("is-near", Boolean(node) && (edge.a === node || edge.b === node));
+    for (const edge of edges) edge.line.classList.toggle("is-near", Boolean(focus) && (edge.a === focus || edge.b === focus));
     if (!node) { tip.hidden = true; return; }
     const record = localizedEntry(node.entry);
     tipTitle.textContent = record.title;

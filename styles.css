@@ -391,21 +391,21 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .graph-node.is-active .graph-label { font-weight: 600; }
 .graph-node:focus-visible .graph-hit { stroke: var(--accent); stroke-width: 2; }
 .graph-legend {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 16px 0 0; padding: 12px 0 0;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 16px 0 0; padding: 16px 0 0;
   border-top: 1px solid var(--line); list-style: none; color: var(--muted); font-size: 0.8125rem;
 }
 .graph-legend li { display: flex; align-items: center; gap: 7px; }
 .graph-key { margin-left: 14px; }
 .graph-filter {
-  display: flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px;
-  border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--muted);
+  display: flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 16px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--body);
   font-size: inherit; cursor: pointer; transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
 }
-.graph-filter[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-text); }
+.graph-filter[aria-pressed="true"] { border-color: transparent; background: var(--accent-soft); color: var(--accent-text); }
 .graph-filter:focus-visible { outline-offset: 2px; }
 .graph-filter:active { background: var(--accent-pressed); color: var(--accent-text); }
 @media (hover: hover) {
-  .graph-filter:hover { border-color: var(--line); color: var(--ink); }
+  .graph-filter:hover { border-color: #bdbdbd; background: var(--hover); color: var(--ink); }
   .graph-filter[aria-pressed="true"]:hover { border-color: transparent; color: var(--accent-text); }
 }
 .graph-swatch { flex: none; width: 12px; height: 12px; }

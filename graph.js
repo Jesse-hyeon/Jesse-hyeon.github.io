@@ -25,7 +25,8 @@ function graphData() {
     seen.add(key);
     a.degree += 1; b.degree += 1;
     a.links.add(b.id); b.links.add(a.id);
-    edges.push({ a, b, kind });
+    // Every connection is drawn the same way; "part of" and "led to" are no longer told apart.
+    edges.push({ a, b, kind: "flow" });
   };
   for (const pair of graphSkip) seen.add([...pair].sort().join("|"));
   // graphFlow: the record is listed under its parent but grew into it (planning track -> 13th lead), so it is drawn as "led to".
@@ -99,7 +100,7 @@ function showGraph() {
   svg.append(edgeLayer, nodeLayer);
   frame.append(svg, tip);
 
-  // Legend: categories are toggles that isolate one category; edge kinds are a plain key.
+  // Legend: categories are toggles that isolate one category.
   let filter = null;
   const legend = element("ul", "graph-legend");
   const filterButtons = [];
@@ -125,13 +126,6 @@ function showGraph() {
     });
     filterButtons.push(button);
     item.append(button);
-    legend.append(item);
-  }
-  for (const kind of ["part", "flow"]) {
-    const item = element("li", "graph-key");
-    const swatch = svgNode("svg", { viewBox: "0 0 24 12", "aria-hidden": "true", class: "graph-swatch graph-swatch--edge graph-edge--" + kind });
-    swatch.append(svgNode("path", { d: "M1 8 Q12 1 23 8" }));
-    item.append(swatch, text(kind === "part" ? "ui.graphPart" : "ui.graphFlow"));
     legend.append(item);
   }
   main.append(heading, frame, legend);

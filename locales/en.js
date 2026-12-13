@@ -493,7 +493,7 @@ const english = {
           "title": "Problem definition",
           "blocks": [
             {
-              "p": "During an eight-month internship at a demand forecasting company, I worked on commodity analysis projects for a major Korean semiconductor manufacturer. Along the way I saw that practitioners cared far more about evidence linking the key drivers, their timing, and what to do about them than about the forecast figure alone. I started Causal X to close the gap that forecasting models left open: the causal structure and time lags between variables."
+              "p": "During an ten-month internship at a demand forecasting company, I worked on commodity analysis projects for a major Korean semiconductor manufacturer. Along the way I saw that practitioners cared far more about evidence linking the key drivers, their timing, and what to do about them than about the forecast figure alone. I started Causal X to close the gap that forecasting models left open: the causal structure and time lags between variables."
             },
             {
               "figures": [
@@ -1046,7 +1046,7 @@ const english = {
           "heading": "Visualization",
           "blocks": [
             {
-              "p": "I planned how the causal analysis chart on the service's detailed analysis screen is visualized and how the screen is structured. Rather than exposing the complex causal graph as it is, I compared four visualization drafts to settle on a final form that lets practitioners read each month's price movement and its causes at a glance."
+              "p": "I planned how the causal analysis chart on the service's detailed analysis screen is visualized and how the screen is structured. Rather than exposing the complex causal graph as it is, I compared three visualization drafts to settle on a final form that lets practitioners read each month's price movement and its causes at a glance."
             },
             {
               "even": true,

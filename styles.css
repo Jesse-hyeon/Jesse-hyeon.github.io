@@ -359,10 +359,10 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .article-copy.article-copy--justify { text-align: justify; word-break: normal; hyphens: auto; }
 
 /* Graph view. The readout keeps two lines of height so hovering never moves the canvas. */
-.graph-readout { min-height: 62px; }
+.graph-readout { min-height: 54px; }
 .graph-title { margin: -4px 0 0; font-size: 1.125rem; font-weight: 600; line-height: 1.5; letter-spacing: -0.015em; }
 .graph-meta { margin: 4px 0 0; color: var(--muted); font-size: 0.875rem; line-height: 1.6; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.graph-frame { margin-top: 12px; }
+.graph-frame { margin-top: 0; }
 .graph-canvas { display: block; width: 100%; height: 100%; overflow: visible; user-select: none; -webkit-user-select: none; }
 .graph-edge { fill: none; stroke: #d0d0d0; stroke-width: 1; transition: stroke 160ms ease, opacity 160ms ease; }
 .graph-edge--flow { stroke-dasharray: 3 4; stroke: #b8b8b8; }

@@ -429,10 +429,10 @@ body.is-graph .page-layout { grid-template-columns: minmax(0, 1fr); }
 .graph-panel.is-open { opacity: 1; transform: none; }
 .graph-panel[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .graph-panel { transition: none; transform: none; } }
-.graph-panel-bar { display: flex; align-items: center; gap: 4px; min-height: 48px; padding: 0 12px; border-bottom: 1px solid var(--line); }
-.graph-panel-button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--muted); cursor: pointer; }
+.graph-panel-bar { display: flex; align-items: center; gap: 2px; min-height: 48px; padding: 0 12px; }
+.graph-panel-button { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 4px; background: none; color: #8a8a87; cursor: pointer; }
 .graph-panel-button:hover { background: var(--hover); color: var(--ink); }
-.graph-panel-icon { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.graph-panel-icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
 .graph-panel-frame { flex: 1; width: 100%; border: 0; }
 body.has-panel .page-layout { width: calc(50vw - 48px); margin-inline: 24px auto; }
 .graph-node.is-selected .graph-label { fill: var(--accent-text); font-weight: 650; }

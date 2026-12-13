@@ -139,14 +139,14 @@ function showGraph() {
     for (const d of paths) svg.append(svgNode("path", { d }));
     return svg;
   };
-  // Double chevron: slide the panel away. Diagonal arrows: open the page full size.
+  // Double chevron: slide the panel away. Corner arrows pointing outward: open the page full size.
   const panelClose = element("button", "graph-panel-button");
   panelClose.type = "button";
   panelClose.append(icon(["M6 6l6 6-6 6", "M13 6l6 6-6 6"]));
   panelClose.setAttribute("aria-label", text("ui.graphClosePanel"));
   panelClose.title = text("ui.graphClosePanel");
   const panelOpen = element("a", "graph-panel-button");
-  panelOpen.append(icon(["M14 4h6v6", "M20 4l-7 7", "M10 20H4v-6", "M4 20l7-7"]));
+  panelOpen.append(icon(["M4 9V4h5", "M4 4l6.5 6.5", "M20 15v5h-5", "M20 20l-6.5-6.5"]));
   panelOpen.setAttribute("aria-label", text("ui.graphOpenPage"));
   panelOpen.title = text("ui.graphOpenPage");
   const panelFrame = document.createElement("iframe");

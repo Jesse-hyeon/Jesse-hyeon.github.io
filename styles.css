@@ -391,7 +391,7 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
 .graph-node.is-active .graph-label { font-weight: 600; }
 .graph-node:focus-visible .graph-hit { stroke: var(--accent); stroke-width: 2; }
 .graph-legend {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 16px 0 0; padding: 16px 0 0;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0 0; padding: 16px 0 0;
   border-top: 1px solid var(--line); list-style: none; color: var(--muted); font-size: 0.8125rem;
 }
 .graph-legend li { display: flex; align-items: center; gap: 7px; }

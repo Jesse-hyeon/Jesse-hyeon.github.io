@@ -418,3 +418,5 @@ p, li, .article-body { word-break: keep-all; overflow-wrap: break-word; }
   .graph-key { margin-left: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .graph-filter { transition: none; } }
+/* Korean wraps at word boundaries, so a line can stop several characters short; let the browser even out the rag. */
+.article-copy, .article-list li, .article-quote, .detail-copy { text-wrap: balance; }

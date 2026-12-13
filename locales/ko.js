@@ -1118,7 +1118,7 @@ const korean = {
     "milan-football": {
       "title": "H-밀란 축구팀 소속",
       "summary": "한동대학교 교내 축구동아리 활동",
-      "detailRole": "수비수 (왼쪽 풀백)",
+      "detailRole": "수비수",
       "domain": "스포츠, 동아리",
       "sections": [
         {
@@ -3243,7 +3243,7 @@ const korean = {
     "addiction-psychology": {
       "title": "중독심리학회",
       "summary": "한국심리학회 포스터 논문 발표 및 통계 스터디 진행",
-      "detailRole": "공동 연구자, 통계 스터디 진행",
+      "detailRole": "학회원",
       "skills": ["SPSS", "R", "jamovi"],
       "domain": "중독심리, 연구방법론",
       "sections": [

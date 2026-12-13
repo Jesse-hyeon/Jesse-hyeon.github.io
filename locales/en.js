@@ -1118,7 +1118,7 @@ const english = {
     "milan-football": {
       "title": "Member of H-Milan Football Team",
       "summary": "Participated in Handong Global University's campus football club",
-      "detailRole": "Defender (left back)",
+      "detailRole": "Defender",
       "domain": "Sports, Clubs",
       "sections": [
         {
@@ -3243,7 +3243,7 @@ const english = {
     "addiction-psychology": {
       "title": "Addiction Psychology Society",
       "summary": "Presented a research poster at the Korean Psychological Association and conducted statistics study sessions",
-      "detailRole": "Co-researcher, Statistics study leader",
+      "detailRole": "Society member",
       "skills": ["SPSS", "R", "jamovi"],
       "domain": "Addiction psychology, Research methods",
       "sections": [

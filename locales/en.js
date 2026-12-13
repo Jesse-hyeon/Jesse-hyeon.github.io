@@ -331,7 +331,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "Sabong Band is a **project team that made its own concerts**, formed by people who love playing instruments and singing. About **20 people** across performance, filming, sound and lighting teams handled **every part of the show** ourselves: booking the venue, decorating the space, installing lights, designing and promoting posters, selling tickets, sound and running the event."
+              "p": "Sabong Band is a project team that made its own concerts, formed by people who love playing instruments and singing. About 20 people across performance, filming, sound and lighting teams handled every part of the show ourselves: booking the venue, decorating the space, installing lights, designing and promoting posters, selling tickets, sound and running the event."
             }
           ]
         },
@@ -340,7 +340,7 @@ const english = {
           "heading": "My roles",
           "blocks": [
             {
-              "p": "With a lot of hands-on work from stage setup to on-site operations, I took on **concert planning, sound mixing and keyboard**."
+              "p": "With a lot of hands-on work from stage setup to on-site operations, I took on concert planning, sound mixing and keyboard."
             },
             {
               "list": [
@@ -422,7 +422,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "The Handong Global University **college choir competition** is a campus tradition of more than 20 years, in which each school plans and produces its own **performance of about 12 minutes** reflecting the character and vision of its majors. Video, skits, parody lyrics, choreography and choral singing are woven into a single narrative, strengthening the sense of **community** within each school."
+              "p": "The Handong Global University college choir competition is a campus tradition of more than 20 years, in which each school plans and produces its own performance of about 12 minutes reflecting the character and vision of its majors. Video, skits, parody lyrics, choreography and choral singing are woven into a single narrative, strengthening the sense of community within each school."
             },
             {
               "gallery": [
@@ -450,10 +450,10 @@ const english = {
           "heading": "Role",
           "blocks": [
             {
-              "p": "I served twice, in **2023 and 2024**, as music director for the School of ICT and Entrepreneurship, responsible for the **entire sound** of the 12-minute performance. I did all the audio work a stage needs myself, from cut editing to recording and mixing."
+              "p": "I served twice, in 2023 and 2024, as music director for the School of ICT and Entrepreneurship, responsible for the entire sound of the 12-minute performance. I did all the audio work a stage needs myself, from cut editing to recording and mixing."
             },
             {
-              "p": "Throughout, I focused on **communication with the other teams**: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also put a lot of care into coordinating participants' schedules and renting and running recording spaces to see the performance through."
+              "p": "Throughout, I focused on communication with the other teams: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also put a lot of care into coordinating participants' schedules and renting and running recording spaces to see the performance through."
             },
             {
               "figures": [
@@ -607,7 +607,7 @@ const english = {
               "p": "`val`, the conditional independence test statistic produced by PCMCI-family causal discovery algorithms, only measures how clear the relationship between two variables is; it does not reflect which way, or by how much, the causal variable actually moved at a given time. Add unobserved common factors such as geopolitical shocks and a market structure that changes from phase to phase, and existing methods alone struggle to explain real price movements."
             },
             {
-              "p": "As a result, even after finding a causal graph, it was hard to directly answer the question practitioners ask most, **“Why did the copper price rise this month?”**, or to explain the drivers of change at a specific point in time."
+              "p": "As a result, even after finding a causal graph, it was hard to directly answer the question practitioners ask most, “Why did the copper price rise this month?”, or to explain the drivers of change at a specific point in time."
             }
           ]
         },
@@ -620,7 +620,7 @@ const english = {
             },
             {
               "list": [
-                "Applied **LPCMCI**, which accounts for latent confounding, repeatedly over a 36-month sliding window moving one month at a time, to estimate a dynamic causal structure that differs by period.",
+                "Applied LPCMCI, which accounts for latent confounding, repeatedly over a 36-month sliding window moving one month at a time, to estimate a dynamic causal structure that differs by period.",
                 "Multiplied the `val` of each selected lagged edge by the within-window standardized value of the causal variable at that lag to get the dynamic driver contribution score. Reflecting how far the variable moved relative to its usual level, not just the raw change, made the score easier to interpret.",
                 "Aggregated the scores into four driver groups, demand, supply, inventory and macro, to break down the key drivers of each month's price rise or fall."
               ]
@@ -1126,7 +1126,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "H-Milan is a **football club at Handong University**. Playing **left back** in the defensive line, I regularly took part in team training, intra-school matches and a regional intercollegiate tournament."
+              "p": "H-Milan is a football club at Handong University. Playing left back in the defensive line, I regularly took part in team training, intra-school matches and a regional intercollegiate tournament."
             },
             {
               "gallery": [
@@ -2680,7 +2680,7 @@ const english = {
               "quote": "\"If 404 means not found, let’s make uniforms that don’t exist.\""
             },
             {
-              "p": "I started this as a **hobby project** when image-generation AI was spreading fast, wanting to work hands-on with tools like Midjourney and Runway. Under the slogan **Unfound Vision**, which means not just something that does not exist but new territory no one has seen yet, we imagined collaborations between clubs and brands that are not real, such as Chelsea with Mercedes-Benz or Paris Baguette X PSG, and made them our concepts."
+              "p": "I started this as a hobby project when image-generation AI was spreading fast, wanting to work hands-on with tools like Midjourney and Runway. Under the slogan Unfound Vision, which means not just something that does not exist but new territory no one has seen yet, we imagined collaborations between clubs and brands that are not real, such as Chelsea with Mercedes-Benz or Paris Baguette X PSG, and made them our concepts."
             },
             {
               "gallery": [
@@ -2708,7 +2708,7 @@ const english = {
           "heading": "Production and branding",
           "blocks": [
             {
-              "p": "To work faster, we first set **brand guidelines and a production template**, then collaborated on that basis."
+              "p": "To work faster, we first set brand guidelines and a production template, then collaborated on that basis."
             },
             {
               "list": [
@@ -2763,7 +2763,7 @@ const english = {
           "heading": "Work",
           "blocks": [
             {
-              "p": "Starting from each club’s colours and identity, we planned fictional editions in **three directions**: imagined sponsor collaborations pairing unexpected names, such as Dortmund with Kakao, Tottenham with Puradak and Newcastle with Stüssy; special editions drawing on Squid Game and Andy Warhol; and lookbooks reaching into life off the pitch, such as a Real Madrid youth school uniform and Liverpool streetwear. Every piece used the same card format, with numbering on the left and the key colour palette, to keep the series consistent."
+              "p": "Starting from each club’s colours and identity, we planned fictional editions in three directions: imagined sponsor collaborations pairing unexpected names, such as Dortmund with Kakao, Tottenham with Puradak and Newcastle with Stüssy; special editions drawing on Squid Game and Andy Warhol; and lookbooks reaching into life off the pitch, such as a Real Madrid youth school uniform and Liverpool streetwear. Every piece used the same card format, with numbering on the left and the key colour palette, to keep the series consistent."
             },
             {
               "gallery": [
@@ -2875,7 +2875,7 @@ const english = {
           "heading": "Problem",
           "blocks": [
             {
-              "p": "While studying stocks and coins, I saw that many stock-pick videos ended up promoting **illegal stock-tip chat rooms**, and saw this as a problem. According to a 2023 survey by the Korea Finance Consumer Federation, **34.2%** of respondents had lost money through stock-tip rooms, while only 11% had made a profit from illegal ones. Beyond after-the-fact responses such as legal sanctions or channel suspensions, we built a service that helps individual investors judge for themselves with objective indicators."
+              "p": "While studying stocks and coins, I saw that many stock-pick videos ended up promoting illegal stock-tip chat rooms, and saw this as a problem. According to a 2023 survey by the Korea Finance Consumer Federation, 34.2% of respondents had lost money through stock-tip rooms, while only 11% had made a profit from illegal ones. Beyond after-the-fact responses such as legal sanctions or channel suspensions, we built a service that helps individual investors judge for themselves with objective indicators."
             }
           ]
         },
@@ -2884,7 +2884,7 @@ const english = {
           "heading": "Core features",
           "blocks": [
             {
-              "p": "When you enter a video link from a YouTuber who recommends coins or US stocks, it **automatically analyzes the actual performance** of the picks mentioned in videos from the past month."
+              "p": "When you enter a video link from a YouTuber who recommends coins or US stocks, it automatically analyzes the actual performance of the picks mentioned in videos from the past month."
             },
             {
               "list": [
@@ -2949,7 +2949,7 @@ const english = {
           "heading": "Problem",
           "blocks": [
             {
-              "p": "Over ten years as a keyboard player and leader in church praise teams, I ran into the hassle of managing sheet music every week. In a **survey of 178** people who play in bands, three in five used digital sheet music, yet more than half did not keep the files, and over 91% of teams shared them through **KakaoTalk**. The core problems came down to three."
+              "p": "Over ten years as a keyboard player and leader in church praise teams, I ran into the hassle of managing sheet music every week. In a survey of 178 people who play in bands, three in five used digital sheet music, yet more than half did not keep the files, and over 91% of teams shared them through KakaoTalk. The core problems came down to three."
             },
             {
               "list": [
@@ -2965,7 +2965,7 @@ const english = {
           "heading": "Development process",
           "blocks": [
             {
-              "p": "With **church praise teams**, which meet most often and regularly, as the first target, I refined the service step by step from hypothesis testing to a solo relaunch."
+              "p": "With church praise teams, which meet most often and regularly, as the first target, I refined the service step by step from hypothesis testing to a solo relaunch."
             },
             {
               "list": [
@@ -3038,7 +3038,7 @@ const english = {
           "heading": "Core features and current status",
           "blocks": [
             {
-              "p": "The current version is built around core features that solve the three problems directly. I run it on my own, and **about 20 teams** have signed up and use it."
+              "p": "The current version is built around core features that solve the three problems directly. I run it on my own, and about 20 teams have signed up and use it."
             },
             {
               "list": [
@@ -3122,7 +3122,7 @@ const english = {
           "heading": "Key output",
           "blocks": [
             {
-              "p": "The planning track led my teammates and me to start **Groom**, a sheet music manager. It has since grown into a service with more than 20 teams signed up, and we still run it today."
+              "p": "The planning track led my teammates and me to start Groom, a sheet music manager. It has since grown into a service with more than 20 teams signed up, and we still run it today."
             },
             {
               "figures": [
@@ -3159,7 +3159,7 @@ const english = {
           "heading": "Problem",
           "blocks": [
             {
-              "p": "As of 2023, Korea had 4,294 performing arts organizations and the number kept growing, yet small theater companies can rarely afford dedicated planning staff, so actors often take on planning and operations themselves. In a **survey of 40** people in the field, promotion and marketing, administration and venue booking were the hardest tasks, in that order."
+              "p": "As of 2023, Korea had 4,294 performing arts organizations and the number kept growing, yet small theater companies can rarely afford dedicated planning staff, so actors often take on planning and operations themselves. In a survey of 40 people in the field, promotion and marketing, administration and venue booking were the hardest tasks, in that order."
             },
             {
               "p": "The market structure also weighed on theater companies. With an average ticket price of 41,131 won, the barrier to attending was high and show information was scattered, so about 20% of all seats were left empty or filled by non-paying guests. Booking agency fees averaging 10% and reaching 25% were also hard for small companies to bear."
@@ -3171,7 +3171,7 @@ const english = {
           "heading": "Service planning",
           "blocks": [
             {
-              "p": "We planned **Alterz**, a performing arts platform that lowers the operating burden on new theater companies and small project groups. To solve the venue, audience and promotion cost problems confirmed in the field, we built core services connecting companies with audiences."
+              "p": "We planned Alterz, a performing arts platform that lowers the operating burden on new theater companies and small project groups. To solve the venue, audience and promotion cost problems confirmed in the field, we built core services connecting companies with audiences."
             },
             {
               "list": [
@@ -3181,7 +3181,7 @@ const english = {
               ]
             },
             {
-              "p": "To work with real theater companies, we produced a company brochure, ran SNS and blog channels, and handled promotion for **6 theater festivals and 47 shows**, including the 8th Neulpureun Theater Festival and the 13th Seoul Future Theater Festival."
+              "p": "To work with real theater companies, we produced a company brochure, ran SNS and blog channels, and handled promotion for 6 theater festivals and 47 shows, including the 8th Neulpureun Theater Festival and the 13th Seoul Future Theater Festival."
             },
             {
               "gallery": [
@@ -3210,7 +3210,7 @@ const english = {
           "heading": "My role and lessons",
           "blocks": [
             {
-              "p": "In this project I focused on **interviewing performing arts practitioners and selling to theater companies**."
+              "p": "In this project I focused on interviewing performing arts practitioners and selling to theater companies."
             },
             {
               "p": "Preparing shows myself in my high school drama club helped me understand the field. Knowing the process and hassle behind putting on a show, I could quickly relate to the difficulties of company staff, and I proposed our service on that basis. Going out in person to meet and persuade people in the field, I learned to hear customers’ problems up close and work them out."
@@ -3252,7 +3252,7 @@ const english = {
           "heading": "About",
           "blocks": [
             {
-              "p": "In the Addiction Psychology Society, advised by a **professor of counseling psychology**, I learned addiction treatment practice grounded in **motivational enhancement theory**, along with basic statistics and experimental design. I joined as a co-researcher while still an undergraduate new to research, focused on **model design and research methodology**, and carried the work through to a conference poster."
+              "p": "In the Addiction Psychology Society, advised by a professor of counseling psychology, I learned addiction treatment practice grounded in motivational enhancement theory, along with basic statistics and experimental design. I joined as a co-researcher while still an undergraduate new to research, focused on model design and research methodology, and carried the work through to a conference poster."
             },
             {
               "figures": [
@@ -3272,7 +3272,7 @@ const english = {
           "heading": "Research",
           "blocks": [
             {
-              "p": "At the 2024 78th Korean Psychological Association Annual Convention, we presented a poster on **how university students' social comparison tendency affects Instagram addiction**. Drawing on escape theory, we tested a sequential mediation model in which social comparison tendency leads to Instagram addiction through shame and self-control."
+              "p": "At the 2024 78th Korean Psychological Association Annual Convention, we presented a poster on how university students' social comparison tendency affects Instagram addiction. Drawing on escape theory, we tested a sequential mediation model in which social comparison tendency leads to Instagram addiction through shame and self-control."
             },
             {
               "figures": [
@@ -3300,7 +3300,7 @@ const english = {
           "heading": "Study groups",
           "blocks": [
             {
-              "p": "To build the foundations the research needed, we ran study groups on statistics, methodology and analysis tools over the vacation, and **I led the basic statistics and R groups myself.**"
+              "p": "To build the foundations the research needed, we ran study groups on statistics, methodology and analysis tools over the vacation, and I led the basic statistics and R groups myself."
             }
           ]
         }

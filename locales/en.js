@@ -71,7 +71,7 @@ const english = {
     project: "Projects",
     award: "Awards",
     activity: "Other Activities",
-    career: "Career / Internships",
+    career: "Career",
   },
   labels: {
     language: "Language",

@@ -71,7 +71,7 @@ const korean = {
     "project": "프로젝트",
     "award": "수상",
     "activity": "기타 활동",
-    "career": "경력/인턴십"
+    "career": "경력"
   },
   "labels": {
     "language": "언어 선택",

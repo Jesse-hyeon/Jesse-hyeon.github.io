@@ -210,6 +210,7 @@ const entries = [
     "order": 4,
     "category": "activity",
     "parentId": "likelion-leadership",
+    "graphFlow": true,
     "startDate": "2024-01",
     "endDate": "2024-12",
     "detail": true,
@@ -270,7 +271,15 @@ const portfolioViews = {
 };
 // Graph view only: connections stated in a page's body text but not listed under its linked experiences.
 const graphLinks = [
-  ["impactive-internship", "causal-x"],
+  // T-LAB and Impactive AI overlap: the society's research was applied in the company's projects.
+  ["t-lab", "impactive-internship"],
+  // SK hynix phase 1 -> phase 2 -> the causal analysis solution -> Causal X.
+  ["impactive-ai", "causal-x"],
+];
+// Graph view only: pairs listed as linked on a page but not drawn. G-STAR and RPM are parallel
+// results of the same service (Commit); each connects to Demo Day (Einstein), which it grew out of.
+const graphSkip = [
+  ["g-star-award", "rpm-award-2025"],
 ];
 // Graph view only: where each connected group sits. A group takes the zone of the record it contains;
 // records with no connection at all are gathered in one tidy block.

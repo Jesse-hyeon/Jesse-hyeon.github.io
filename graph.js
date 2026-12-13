@@ -1,5 +1,5 @@
 // Graph view: the records of the list, drawn as a node-link map.
-// Edges come from parentId (part of), each page's linked experiences and graphLinks (led to).
+// Edges come from parentId (part of), each page's linked experiences and graphLinks (led to); graphSkip leaves a pair out.
 // Helpers such as text(), element() and detailUrl() are defined in app.js and resolved at call time.
 const SVG_NS = "http://www.w3.org/2000/svg";
 const GRAPH_CATEGORIES = ["career", "project", "award", "activity"];
@@ -22,7 +22,9 @@ function graphData() {
     a.links.add(b.id); b.links.add(a.id);
     edges.push({ a, b, kind });
   };
-  for (const entry of entries) if (entry.parentId) add(entry.parentId, entry.id, "part");
+  for (const pair of graphSkip) seen.add([...pair].sort().join("|"));
+  // graphFlow: the record is listed under its parent but grew into it (planning track -> 13th lead), so it is drawn as "led to".
+  for (const entry of entries) if (entry.parentId) add(entry.parentId, entry.id, entry.graphFlow ? "flow" : "part");
   for (const entry of entries) {
     for (const item of korean.entries[entry.id]?.related || []) add(entry.id, item.id, "flow");
   }
@@ -218,10 +220,10 @@ function showGraph() {
     const side = width / 2 - 118;
     const zones = narrow
       ? { left: [0, -height * 0.4], center: [0, -height * 0.07], right: [0, height * 0.3], alone: [0, height * 0.44] }
-      : { left: [-side, -height * 0.16], center: [0, 0], right: [side, 0], alone: [-side, height * 0.27] };
+      : { left: [-side + 30, -height * 0.2], center: [0, 0], right: [side, 0], alone: [-side + 70, height * 0.37] };
     const stacked = groups.filter(group => group[0].zone === "right");
     const alone = nodes.filter(node => node.zone === "alone");
-    const columns = narrow ? Math.min(3, alone.length) : 2;
+    const columns = Math.min(3, alone.length);
     const rows = Math.ceil(alone.length / columns);
     for (const group of groups) {
       let [homeX, homeY] = zones[group[0].zone];

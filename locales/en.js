@@ -453,7 +453,7 @@ const english = {
               "p": "I served twice, in 2023 and 2024, as music director for the School of ICT and Entrepreneurship, responsible for the entire sound of the 12-minute performance. I did all the audio work a stage needs myself, from cut editing to recording and mixing."
             },
             {
-              "p": "Throughout, I focused on communication with the other teams: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also put a lot of care into coordinating participants' schedules and renting and running recording spaces to see the performance through."
+              "p": "Throughout, I focused on communication with the other teams: turning the moods the directing team described in abstract terms into concrete sound, and placing audio effects to match the choreography cues. I also coordinated participants' schedules and rented and ran recording spaces to see the performance through."
             },
             {
               "figures": [
@@ -1182,7 +1182,7 @@ const english = {
           "heading": "The task",
           "blocks": [
             {
-              "p": "To forecast quarterly DRAM ASP, SK hynix asked for a search for the best ML and DL model and for point-in-time variable selection based on causal discovery. With quarterly data, even ten years gave only about 40 samples, and the existing model averaged around 15% error and performed far worse when prices fell sharply. The goal was therefore a next-quarter forecast error within 10%, and the key was a variable selection logic that practitioners would agree with."
+              "p": "To forecast quarterly DRAM ASP, SK hynix asked for a search for the best ML and DL model and for point-in-time variable selection based on causal discovery. With quarterly data, even ten years gave only about 40 samples, and the existing model averaged around 15% error and performed far worse when prices fell sharply. Aiming for a next-quarter forecast error within 10%, the key was a variable selection logic that practitioners would agree with."
             },
             {
               "p": "I took the causal analysis part of the project, designing the method and visualizing the results so practitioners could read them directly. The overall framework had three groups of variables."
@@ -1409,7 +1409,13 @@ const english = {
           "heading": "The task",
           "blocks": [
             {
-              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find leading factors that move before demand does among 1,565 variables, including semiconductor shipments and sales, economic and industry indicators, customer wafer input and company financials. The aim was not just forecast accuracy but a set of variables that could detect signs of a sharp change in demand in advance and explain them. It was a study-style PoC that explained to the client the causal discovery method refined in the SK hynix PoC and validated it on real data, and the client considered applying it to their own data. Analyzing missing values across the 1,565 monthly, quarterly and annual variables showed that the pool across four categories became large enough from 2015. I therefore designed the analysis around the 1,256 variables available from 2015 and 123 monthly samples."
+              "p": "To forecast SK siltron's monthly wafer demand one to three months ahead, the task was to find leading factors that move before demand does among 1,565 variables, including semiconductor shipments and sales, economic and industry indicators, customer wafer input and company financials. The aim was not just forecast accuracy but a set of variables that could detect signs of a sharp change in demand in advance and explain them."
+            },
+            {
+              "p": "It was a study-style PoC that explained to the client the causal discovery method refined in the SK hynix PoC and validated it on real data, and the client considered applying it to their own data."
+            },
+            {
+              "p": "Analyzing missing values across the 1,565 monthly, quarterly and annual variables showed that the pool across four categories became large enough from 2015. I therefore designed the analysis around the 1,256 variables available from 2015 and 123 monthly samples."
             }
           ]
         },
@@ -2130,7 +2136,7 @@ const english = {
           "title": "How we collaborated",
           "blocks": [
             {
-              "p": "With AI tools advancing quickly, I judged that building a working screen first, testing it and revising fast would be far more effective than writing long planning documents and handing them off stage by stage. As the team's PM, I led the work from field research through planning, prototyping, CNN model development and the final presentation, and applied a new way of collaborating that suits the times directly to the hackathon."
+              "p": "With AI tools advancing quickly, I judged that building a working screen first, testing it and revising fast would be far more effective than writing long planning documents and handing them off stage by stage. As the team's PM, I led the work from field research through planning, prototyping, CNN model development and the final presentation, and applied a working-screen-first way of collaborating directly to the hackathon."
             },
             {
               "figures": [

@@ -26,7 +26,7 @@ function graphData() {
     a.degree += 1; b.degree += 1;
     a.links.add(b.id); b.links.add(a.id);
     // Every connection is drawn the same way; "part of" and "led to" are no longer told apart.
-    edges.push({ a, b, kind: "flow" });
+    edges.push({ a, b, kind: "part" });
   };
   for (const pair of graphSkip) seen.add([...pair].sort().join("|"));
   // graphFlow: the record is listed under its parent but grew into it (planning track -> 13th lead), so it is drawn as "led to".

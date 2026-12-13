@@ -243,6 +243,12 @@ function showGraph() {
         node.homeX = homeX; node.homeY = homeY;
         node.x = homeX + Math.cos(order * 2.399963) * order * 7;
         node.y = homeY + Math.sin(order * 2.399963) * order * 7;
+        // A hand-set default spot wins on wide screens and holds like a dropped node.
+        const spot = !narrow && graphLayout[node.id];
+        if (spot) {
+          node.homeX = node.x = spot[0] * width; node.homeY = node.y = spot[1] * height;
+          node.pull = 0.35;
+        }
         node.vx = 0; node.vy = 0;
       });
     }

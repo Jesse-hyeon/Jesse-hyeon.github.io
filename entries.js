@@ -288,6 +288,37 @@ const graphZones = {
   center: ["impactive-internship"],
   right: ["sabong-band", "choir-competition"],
 };
+// Graph view only, wide screens: each record's default spot as a fraction of the canvas (0,0 = centre, ±0.5 = edge).
+// Set by hand so the clusters read left to right: LikeLion, T-LAB and Impactive AI, Causal X; awards and clubs below.
+const graphLayout = {
+  "sw-festival-stock": [-0.433, -0.403],
+  "likelion-planning-track": [-0.279, -0.436],
+  "sw-festival": [-0.433, -0.264],
+  "likelion-leadership": [-0.287, -0.190],
+  "likelion-hackathon-award": [-0.433, -0.088],
+  "sk-siltron": [-0.075, -0.406],
+  "sk-on": [0.217, -0.398],
+  "t-lab": [0.001, -0.287],
+  "impactive-internship": [0.145, -0.253],
+  "causal-discovery": [0.433, -0.276],
+  "impactive-ai": [0.281, -0.173],
+  "sk-hynix-phase-1": [-0.015, -0.102],
+  "commax-demand-forecasting": [0.188, -0.078],
+  "causal-x": [0.423, -0.021],
+  "g-star-award": [-0.069, 0.017],
+  "sk-hynix-phase-2": [0.109, 0.017],
+  "rpm-award-2024": [-0.223, 0.035],
+  "milan-football": [-0.367, 0.104],
+  "sabong-band": [-0.433, 0.239],
+  "404-edition": [-0.267, 0.283],
+  "addiction-psychology": [-0.351, 0.379],
+  "donation-taco-booth": [-0.164, 0.379],
+  "demo-day-award": [0.023, 0.225],
+  "rpm-award-2025": [0.141, 0.379],
+  "choir-competition": [0.312, 0.136],
+  "choir-director-2024": [0.431, 0.270],
+  "choir-director-2023": [0.307, 0.314],
+};
 const journey = [
   { year: "2020", key: "admission" },
   { year: "2024", key: "exploration" },

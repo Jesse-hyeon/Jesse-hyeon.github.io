@@ -356,6 +356,8 @@ function showDetail() {
   tocCleanup = null;
   figureCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
+  // In the graph's side panel, tell the graph which record is showing so it can mark that node.
+  if (embedded && source && window.parent !== window) window.parent.postMessage({ portfolioPanel: source.id }, "*");
   // Coming from the graph, Back returns to the graph.
   const back = link("back-link", "", pageUrl("experience") + (params.get("from") === "graph" ? "&view=graph" : ""));
   const backIcon = element("span", "back-icon");

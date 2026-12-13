@@ -155,14 +155,23 @@ function showGraph() {
   panel.append(panelBar, panelFrame);
   document.body.append(panel);
   let selected = null, hideTimer = 0;
-  const openPanel = node => {
+  const mark = node => {
     selected?.anchor.classList.remove("is-selected");
     selected = node;
     node.anchor.classList.add("is-selected");
-    const url = detailUrl(node.id);
-    panelOpen.href = url;
+    panelOpen.href = detailUrl(node.id);
     panelFrame.title = localizedEntry(node.entry).title;
-    panelFrame.src = url + "&embed=1";
+  };
+  // A link followed inside the panel moves the mark to the record now showing there.
+  const onMessage = event => {
+    if (event.source !== panelFrame.contentWindow || !selected) return;
+    const node = byNode(event.data?.portfolioPanel);
+    if (node && node !== selected) mark(node);
+  };
+  window.addEventListener("message", onMessage);
+  const openPanel = node => {
+    mark(node);
+    panelFrame.src = detailUrl(node.id) + "&embed=1";
     panel.hidden = false;
     clearTimeout(hideTimer);
     void panel.offsetWidth;
@@ -439,6 +448,7 @@ function showGraph() {
   return () => {
     window.removeEventListener("resize", resize);
     document.removeEventListener("keydown", onKey);
+    window.removeEventListener("message", onMessage);
     clearTimeout(hideTimer);
     document.body.classList.remove("has-panel");
     panel.remove();

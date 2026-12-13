@@ -51,7 +51,7 @@ const english = {
     viewList: "View as list",
     viewGraph: "View as graph",
     graphTitle: "Experience, by connection",
-    graphHint: "Hover a dot to highlight what it led to, or select it to open its page. Pick a category below to isolate it.",
+    graphHint: "",
     graphLabel: "Graph of connected experiences",
     graphPart: "Part of",
     graphFlow: "Led to",

@@ -51,7 +51,7 @@ const korean = {
     "viewList": "목록으로 보기",
     "viewGraph": "그래프로 보기",
     "graphTitle": "연결로 보는 경험",
-    "graphHint": "점에 올리면 이어진 경험이 강조되고, 누르면 상세 페이지로 이동합니다. 아래 분류를 누르면 해당 분류만 남습니다.",
+    "graphHint": "",
     "graphLabel": "경험 연결 그래프",
     "graphPart": "소속",
     "graphFlow": "이어진 경험",

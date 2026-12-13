@@ -9,7 +9,8 @@ function svgNode(tag, attributes = {}) {
   return node;
 }
 function graphData() {
-  const nodes = entries.map((entry, index) => ({ id: entry.id, entry, index, degree: 0, links: new Set() }));
+  // The legend's "career and leadership" group also takes the 13th-cohort lead and T-LAB, which the list files under activities.
+  const nodes = entries.map((entry, index) => ({ id: entry.id, entry, index, degree: 0, links: new Set(), category: graphCareer.includes(entry.id) ? "career" : entry.category }));
   const byId = new Map(nodes.map(node => [node.id, node]));
   const seen = new Set();
   const edges = [];
@@ -97,9 +98,9 @@ function showGraph() {
   const legend = element("ul", "graph-legend");
   const filterButtons = [];
   const applyFilter = () => {
-    for (const node of nodes) node.anchor.classList.toggle("is-out", Boolean(filter) && node.entry.category !== filter);
+    for (const node of nodes) node.anchor.classList.toggle("is-out", Boolean(filter) && node.category !== filter);
     for (const edge of edges) {
-      edge.line.classList.toggle("is-out", Boolean(filter) && (edge.a.entry.category !== filter || edge.b.entry.category !== filter));
+      edge.line.classList.toggle("is-out", Boolean(filter) && (edge.a.category !== filter || edge.b.category !== filter));
     }
     for (const button of filterButtons) button.setAttribute("aria-pressed", String(button.dataset.category === filter));
   };
@@ -214,7 +215,7 @@ function showGraph() {
     node.radius = [0, 12, 8, 5][tier];
     node.x = 0; node.y = 0; node.vx = 0; node.vy = 0;
     const anchor = svgNode("a", {
-      class: "graph-node graph-node--" + node.entry.category + " graph-node--tier-" + tier,
+      class: "graph-node graph-node--" + node.category + " graph-node--tier-" + tier,
       href: detailUrl(node.id), "aria-label": record.title,
     });
     anchor.append(svgNode("circle", { class: "graph-hit", r: Math.max(22, node.radius + 8) }), svgNode("circle", { class: "graph-dot", r: node.radius }));

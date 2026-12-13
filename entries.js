@@ -276,6 +276,8 @@ const graphLinks = [
   // SK hynix phase 1 -> phase 2 -> the causal analysis solution -> Causal X.
   ["impactive-ai", "causal-x"],
 ];
+// Graph view only: records drawn and filtered as "career and leadership" besides the career-category ones.
+const graphCareer = ["likelion-leadership", "t-lab"];
 // Graph view only: pairs listed as linked on a page but not drawn. G-STAR and RPM are parallel
 // results of the same service (Commit); each connects to Demo Day (Einstein), which it grew out of.
 const graphSkip = [

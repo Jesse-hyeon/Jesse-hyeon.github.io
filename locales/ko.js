@@ -50,7 +50,7 @@ const korean = {
     "viewLabel": "보기 방식",
     "viewList": "목록으로 보기",
     "viewGraph": "그래프로 보기",
-    "graphTitle": "연결로 보는 경험",
+    "graphTitle": "",
     "graphHint": "",
     "graphLabel": "경험 연결 그래프",
     "graphPart": "소속",

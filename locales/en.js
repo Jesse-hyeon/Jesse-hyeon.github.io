@@ -50,7 +50,7 @@ const english = {
     viewLabel: "View",
     viewList: "View as list",
     viewGraph: "View as graph",
-    graphTitle: "Experience, by connection",
+    graphTitle: "",
     graphHint: "",
     graphLabel: "Graph of connected experiences",
     graphPart: "Part of",

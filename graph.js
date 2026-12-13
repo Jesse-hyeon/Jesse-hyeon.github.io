@@ -70,9 +70,6 @@ function labelLines(title, limit = 10) {
   }
   return lines;
 }
-function graphPeriod(entry) {
-  return [entry.startDate, entry.endDate].filter(Boolean).map(value => value.replaceAll("-", ".")).join(" – ");
-}
 function showGraph() {
   const { nodes, edges, groups } = graphData();
   const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -145,10 +142,7 @@ function showGraph() {
     }
     const record = localizedEntry(node.entry);
     heading.textContent = record.title;
-    meta.textContent = [
-      text("filters." + node.entry.category), graphPeriod(node.entry),
-      text("ui.graphLinks").replace("{count}", node.degree), record.summary,
-    ].filter(Boolean).join(" · ");
+    meta.textContent = record.summary || "";
   };
 
   let width = 0, height = 0, alpha = 1, frameId = 0, dragging = null, scale = 1;

@@ -213,7 +213,7 @@ function showGraph() {
       class: "graph-node graph-node--" + node.entry.category + " graph-node--tier-" + tier,
       href: detailUrl(node.id), "aria-label": record.title,
     });
-    anchor.append(svgNode("circle", { class: "graph-halo", r: node.radius + 9 }), svgNode("circle", { class: "graph-hit", r: Math.max(22, node.radius + 8) }), svgNode("circle", { class: "graph-dot", r: node.radius }));
+    anchor.append(svgNode("circle", { class: "graph-hit", r: Math.max(22, node.radius + 8) }), svgNode("circle", { class: "graph-dot", r: node.radius }));
     const label = svgNode("text", { class: "graph-label", "text-anchor": "middle", y: node.radius + 16 });
     const lines = labelLines(labels[node.id] || record.title);
     // The space a node claims: its dot plus the label beneath it, with breathing room.

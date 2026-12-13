@@ -432,8 +432,6 @@ body.is-graph .page-layout { grid-template-columns: minmax(0, 1fr); }
 .graph-panel-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .graph-panel-frame { flex: 1; width: 100%; border: 0; }
 body.has-panel .page-layout { width: calc(50vw - 48px); margin-inline: 24px auto; }
-.graph-halo { fill: var(--accent-soft); opacity: 0; transition: opacity 160ms ease; pointer-events: none; }
-.graph-node.is-selected .graph-halo { opacity: 1; }
 .graph-node.is-selected .graph-label { fill: var(--accent-text); font-weight: 650; }
 /* A page shown inside that panel: no site header or back link, less room on top. */
 body.is-embed :is(.site-header, .back-link, .resume-float) { display: none; }

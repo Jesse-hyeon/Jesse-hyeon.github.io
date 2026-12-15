@@ -210,7 +210,6 @@ const entries = [
     "order": 4,
     "category": "activity",
     "parentId": "likelion-leadership",
-    "graphFlow": true,
     "startDate": "2024-01",
     "endDate": "2024-12",
     "detail": true,

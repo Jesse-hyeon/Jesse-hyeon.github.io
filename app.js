@@ -11,7 +11,7 @@ let view = params.get("view") === "list" ? "list" : "graph";
 // embed=1: the page is shown inside the graph view's side panel, without the site header or back link.
 const embedded = params.get("embed") === "1";
 if (embedded) document.body?.classList?.add("is-embed");
-const currentPage = document.body.dataset.page === "about" ? "experience" : document.body.dataset.page;
+const currentPage = document.body.dataset.page;
 const main = document.querySelector("#page-content");
 
 function text(key) {
@@ -34,10 +34,6 @@ function link(className, value, href) {
   node.href = href;
   return node;
 }
-function pageUrl(page) {
-  const filename = page === "about" ? "index" : page;
-  return "./" + filename + ".html?lang=" + language;
-}
 function detailUrl(id) {
   // A page reached from the graph keeps that origin through further links, so Back returns to the graph.
   const fromGraph = view === "graph" || (currentPage === "detail" && params.get("from") === "graph");
@@ -45,6 +41,10 @@ function detailUrl(id) {
   // Inside the graph's side panel every further page stays in the panel's bare layout.
   if (embedded) query.set("embed", "1");
   return "./detail.html?" + query;
+}
+// Pointing at or focusing a link is a sign its page is next.
+function warmOnIntent(node, id) {
+  for (const type of ["pointerenter", "focus"]) node.addEventListener?.(type, () => warmEntry(id), { once: true });
 }
 function childrenOf(id) {
   return entries.filter(entry => entry.parentId === id).sort(byStartDate);
@@ -71,6 +71,7 @@ function entryRow(source, { project = false, compact = false } = {}) {
   const row = element("li", compact ? "cv-row compact-row" : "cv-row");
   const href = entryHref(source);
   const content = link("entry-content entry-link", "", href);
+  warmOnIntent(content, source.id);
   const title = project && entry.projectTitle ? entry.projectTitle : entry.title;
   content.append(element("h3", "", title));
   if (entry.role) content.append(element("p", "entry-role", entry.role));
@@ -95,6 +96,7 @@ function linkedList(data, notes = {}) {
     if (note) parts.push(": " + note);
     // The whole line is the link; the arrow after the last word says so.
     const row = link("note-link", "", entryHref(source));
+    warmOnIntent(row, source.id);
     const arrow = element("span", "note-arrow", "\u2197\uFE0E");
     arrow.setAttribute("aria-hidden", "true");
     row.append(...parts, "\u00a0", arrow);
@@ -268,39 +270,68 @@ function dataTable(data) {
   return card;
 }
 let figureCount = 0;
-function articleFigure(item, className = "article-figure") {
-  const figure = element("figure", className);
-  if (!item.src) {
-    const slot = element("div", "article-figure-frame article-figure-slot");
-    slot.setAttribute("style", "aspect-ratio: " + (item.width || 16) + " / " + (item.height || 9));
-    slot.append(element("span", "", item.placeholder || text("ui.figurePending")));
-    figure.append(slot);
-    if (item.caption) {
-      figureCount += 1;
-      const caption = element("figcaption");
-      caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
-      figure.append(caption);
-    }
-    return figure;
-  }
+let imageCount = 0;
+// Only captioned figures take a number, so the visible numbering has no gaps.
+function figureCaption(figure, value) {
+  if (!value) return;
+  figureCount += 1;
+  const caption = element("figcaption");
+  caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), value);
+  figure.append(caption);
+}
+function articleFigure(item) {
+  const figure = element("figure", "article-figure");
   const frame = element("div", "article-figure-frame");
-  const image = element("img");
-  image.src = item.src;
-  image.alt = item.alt || "";
-  image.decoding = "async";
-  if (className === "article-figure") image.loading = "lazy";
-  if (item.width) image.setAttribute("width", String(item.width));
-  if (item.height) image.setAttribute("height", String(item.height));
-  frame.append(image);
-  figure.append(frame);
-  // Only captioned images take a number, so the visible numbering has no gaps.
-  if (item.caption) {
-    figureCount += 1;
-    const caption = element("figcaption");
-    caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
-    figure.append(caption);
+  if (item.src) {
+    const image = element("img");
+    image.alt = item.alt || "";
+    image.decoding = "async";
+    // The first two images are usually on screen at once; the rest load as the reader nears them.
+    imageCount += 1;
+    if (imageCount > 2) image.loading = "lazy";
+    else if (imageCount === 1) image.setAttribute("fetchpriority", "high");
+    if (item.width) image.setAttribute("width", String(item.width));
+    if (item.height) image.setAttribute("height", String(item.height));
+    image.src = item.src;
+    frame.append(image);
+  } else {
+    // A picture still to come keeps its place and shape.
+    frame.className += " article-figure-slot";
+    frame.setAttribute("style", "aspect-ratio: " + (item.width || 16) + " / " + (item.height || 9));
+    frame.append(element("span", "", item.placeholder || text("ui.figurePending")));
   }
+  figure.append(frame);
+  figureCaption(figure, item.caption);
   return figure;
+}
+// Every image a record's page shows, in reading order.
+function entryImages(entry) {
+  const found = [];
+  for (const block of (entry.sections || []).flatMap(sectionBlocks)) {
+    for (const image of block.figures || block.gallery || []) if (image.src) found.push(image.src);
+  }
+  return found;
+}
+// Fetch images ahead of need so they come from the browser cache when shown. Skipped on a data-saving connection.
+const warmed = new Set();
+function warmImages(sources) {
+  if (typeof Image !== "function" || globalThis.navigator?.connection?.saveData) return;
+  const queue = sources.filter(src => !warmed.has(src));
+  for (const src of queue) warmed.add(src);
+  // One at a time, so warming never competes with what the reader is looking at.
+  const next = () => {
+    const src = queue.shift();
+    if (!src) return;
+    const image = new Image();
+    image.onload = image.onerror = next;
+    image.src = src;
+  };
+  next();
+}
+// Pointing at or focusing a record's link fetches the first images of its page.
+function warmEntry(id) {
+  const source = entries.find(entry => entry.id === id);
+  if (source) warmImages(entryImages(localizedEntry(source)).slice(0, 3));
 }
 function sectionBlocks(block) {
   if (block.blocks) return block.blocks;
@@ -339,12 +370,8 @@ function articleSection(block, number, numbered) {
       if (item.proportional) gallery.setAttribute("style", "grid-template-columns: " + item.gallery.map(image => "minmax(0, " + (image.width / image.height).toFixed(3) + "fr)").join(" "));
       const before = figureCount;
       for (const image of item.gallery) gallery.append(articleFigure(image));
-      if (item.caption) {
-        figureCount = before + 1;
-        const caption = element("figcaption");
-        caption.append(element("span", "figure-number", "Figure " + figureCount + ". "), item.caption);
-        gallery.append(caption);
-      }
+      if (item.caption) figureCount = before;
+      figureCaption(gallery, item.caption);
       node.append(gallery);
     }
     else if (item.quote) node.append(richText(element("blockquote", "article-quote"), item.quote));
@@ -358,11 +385,12 @@ function showDetail() {
   tocCleanup?.();
   tocCleanup = null;
   figureCount = 0;
+  imageCount = 0;
   const source = entries.find(entry => entry.id === params.get("id"));
   // In the graph's side panel, tell the graph which record is showing so it can mark that node.
   if (embedded && source && window.parent !== window) window.parent.postMessage({ portfolioPanel: source.id }, "*");
   // Coming from the graph, Back returns to the graph.
-  const back = link("back-link", "", pageUrl("experience") + (params.get("from") === "graph" ? "" : "&view=list"));
+  const back = link("back-link", "", "./experience.html?lang=" + language + (params.get("from") === "graph" ? "" : "&view=list"));
   const backIcon = element("span", "back-icon");
   backIcon.setAttribute("aria-hidden", "true");
   back.append(backIcon, text("ui.backShort"));
@@ -399,7 +427,6 @@ function showDetail() {
     paper.append(body);
     article.append(paper);
   }
-  if (entry.hero) article.append(articleFigure(entry.hero, "article-figure article-hero"));
 
   const tocItems = [{ id: "overview", label: entry.overviewTitle || text("ui.overview") }];
   const sections = entry.sections || [];
@@ -411,25 +438,6 @@ function showDetail() {
     article.append(node);
     tocItems.push({ id: node.id, label: (numbered ? sectionNumber(index + 1) : "") + block.title });
   });
-  if (entry.qa?.length) {
-    const node = section(text("ui.projectDetails"));
-    const list = element("dl", "detail-qa");
-    for (const item of entry.qa) {
-      if (item.question && item.answer) list.append(element("dt", "", item.question), element("dd", "", item.answer));
-    }
-    if (list.childElementCount) { node.append(list); article.append(node); }
-  }
-  for (const media of entry.media || []) {
-    if (!media.src || !["image", "video"].includes(media.type)) continue;
-    const figure = element("figure", "detail-media");
-    const asset = element(media.type === "video" ? "video" : "img");
-    asset.src = media.src;
-    if (media.type === "image") { asset.alt = media.alt || entry.title; asset.loading = "lazy"; }
-    else { asset.controls = true; asset.preload = "metadata"; }
-    figure.append(asset);
-    if (media.caption) figure.append(element("figcaption", "", media.caption));
-    article.append(figure);
-  }
   const actions = (entry.links || []).filter(item => item.url);
   // Children, related entries and the parent share one section, numbered after the body.
   const linked = new Map([
@@ -450,6 +458,12 @@ function showDetail() {
   toc.append(element("p", "toc-label", text("ui.contents")));
   const list = element("ol", "toc-list");
   const tocLinks = new Map();
+  const setCurrent = current => {
+    for (const [id, anchor] of tocLinks) {
+      if (id === current) anchor.setAttribute("aria-current", "true");
+      else anchor.removeAttribute("aria-current");
+    }
+  };
   for (const item of tocItems) {
     const row = element("li");
     const anchor = link("", item.label, "#" + item.id);
@@ -464,43 +478,37 @@ function showDetail() {
       setTimeout(unlock, 1200);
       target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
       history.replaceState(null, "", location.pathname + location.search + "#" + item.id);
-      for (const [id, other] of tocLinks) {
-        if (id === item.id) other.setAttribute("aria-current", "true");
-        else other.removeAttribute("aria-current");
-      }
+      setCurrent(item.id);
     });
     tocLinks.set(item.id, anchor);
     row.append(anchor);
     list.append(row);
   }
-  tocLinks.get("overview").setAttribute("aria-current", "true");
+  setCurrent("overview");
   toc.append(list);
   if (actions.length) {
-    const docs = element("ul", "toc-docs");
-    for (const item of actions) {
-      const row = element("li");
-      const anchor = link("toc-doc", item.label || item.url, item.url);
-      if (/\.pdf$/i.test(item.url) || /^https?:/.test(item.url)) {
+    // Papers and outside pages: listed under the index, and again at the end of the article. Each opens in a new tab.
+    const documentLinks = (listClass, linkClass) => {
+      const list = element("ul", listClass);
+      for (const item of actions) {
+        const row = element("li");
+        const anchor = link(linkClass, item.label || item.url, item.url);
         anchor.target = "_blank";
         anchor.rel = "noopener noreferrer";
+        row.append(anchor);
+        list.append(row);
       }
-      row.append(anchor);
-      docs.append(row);
-    }
-    toc.append(docs);
-    const endLinks = element("ul", "detail-actions");
-    for (const item of actions) {
-      const row = element("li");
-      const anchor = link("detail-action", item.label || item.url, item.url);
-      anchor.target = "_blank";
-      anchor.rel = "noopener noreferrer";
-      row.append(anchor);
-      endLinks.append(row);
-    }
-    article.append(endLinks);
+      return list;
+    };
+    toc.append(documentLinks("toc-docs", "toc-doc"));
+    article.append(documentLinks("detail-actions", "detail-action"));
   }
   layout.append(toc, article);
   main.append(back, layout);
+  // Once the page has settled, the images further down are fetched ahead of the reader.
+  const later = () => warmImages(entryImages(entry).slice(2));
+  if (document.readyState === "complete") later();
+  else window.addEventListener("load", later, { once: true });
 
   if (tocItems.length > 1) {
     const update = () => {
@@ -514,11 +522,7 @@ function showDetail() {
       // A short last section never reaches the line, so the end of the page selects it.
       const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
       if (atEnd) current = tocItems[tocItems.length - 1];
-      if (!current) return;
-      for (const [id, anchor] of tocLinks) {
-        if (id === current.id) anchor.setAttribute("aria-current", "true");
-        else anchor.removeAttribute("aria-current");
-      }
+      if (current) setCurrent(current.id);
     };
     window.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
@@ -627,10 +631,9 @@ document.querySelectorAll(".contact-icon").forEach(icon => {
 function scrollToFragment() {
   const id = location.hash.slice(1);
   if (!id) return;
-  const target = document.getElementById(id);
-  const group = target?.closest?.("details");
-  if (group) group.open = true;
-  target?.scrollIntoView();
+  document.getElementById(id)?.scrollIntoView();
 }
 requestAnimationFrame(scrollToFragment);
 window.addEventListener("hashchange", scrollToFragment);
+// Repeat visits read images, scripts and styles from a local cache (see sw.js).
+if (location.protocol === "https:" && !embedded) globalThis.navigator?.serviceWorker?.register("./sw.js").catch(() => {});

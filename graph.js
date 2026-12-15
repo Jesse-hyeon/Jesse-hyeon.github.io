@@ -1,9 +1,11 @@
 // Graph view: the records of the list, drawn as a node-link map.
-// Edges come from parentId (part of), each page's linked experiences and graphLinks (led to); graphSkip leaves a pair out.
+// Edges come from parentId, each page's linked experiences and graphLinks; graphSkip leaves a pair out.
 // Helpers such as text(), element() and detailUrl() are defined in app.js and resolved at call time.
 const SVG_NS = "http://www.w3.org/2000/svg";
 // The side panel halves the canvas; below this window width the half is too narrow for the wide layout.
 const GRAPH_PANEL_MIN = 1216;
+// Below this canvas width the zones stack top to bottom and the hand-set layout is not used.
+const GRAPH_NARROW = 560;
 // The record the side panel shows, kept across a language switch. Starts from ?open=.
 let graphPanelId;
 const GRAPH_CATEGORIES = ["career", "project", "award", "activity"];
@@ -18,23 +20,21 @@ function graphData() {
   const byId = new Map(nodes.map(node => [node.id, node]));
   const seen = new Set();
   const edges = [];
-  const add = (from, to, kind) => {
+  const add = (from, to) => {
     const a = byId.get(from), b = byId.get(to);
     const key = [from, to].sort().join("|");
     if (!a || !b || a === b || seen.has(key)) return;
     seen.add(key);
     a.degree += 1; b.degree += 1;
     a.links.add(b.id); b.links.add(a.id);
-    // Every connection is drawn the same way; "part of" and "led to" are no longer told apart.
-    edges.push({ a, b, kind: "part" });
+    edges.push({ a, b });
   };
   for (const pair of graphSkip) seen.add([...pair].sort().join("|"));
-  // graphFlow: the record is listed under its parent but grew into it (planning track -> 13th lead), so it is drawn as "led to".
-  for (const entry of entries) if (entry.parentId) add(entry.parentId, entry.id, entry.graphFlow ? "flow" : "part");
+  for (const entry of entries) if (entry.parentId) add(entry.parentId, entry.id);
   for (const entry of entries) {
-    for (const item of korean.entries[entry.id]?.related || []) add(entry.id, item.id, "flow");
+    for (const item of korean.entries[entry.id]?.related || []) add(entry.id, item.id);
   }
-  for (const [from, to] of graphLinks) add(from, to, "flow");
+  for (const [from, to] of graphLinks) add(from, to);
   // Connected groups. A group sits in the zone of the record it contains.
   const groups = [];
   const placed = new Set();
@@ -134,21 +134,19 @@ function showGraph() {
   const panel = element("aside", "graph-panel");
   panel.hidden = true;
   const panelBar = element("div", "graph-panel-bar");
-  const icon = paths => {
-    const svg = svgNode("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", class: "graph-panel-icon" });
-    for (const d of paths) svg.append(svgNode("path", { d }));
-    return svg;
+  const iconButton = (tag, label, paths) => {
+    const button = element(tag, "graph-panel-button");
+    const icon = svgNode("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", class: "graph-panel-icon" });
+    for (const d of paths) icon.append(svgNode("path", { d }));
+    button.append(icon);
+    button.setAttribute("aria-label", label);
+    button.title = label;
+    return button;
   };
   // Double chevron: slide the panel away. Corner arrows pointing outward: open the page full size.
-  const panelClose = element("button", "graph-panel-button");
+  const panelClose = iconButton("button", text("ui.graphClosePanel"), ["M6 6l6 6-6 6", "M13 6l6 6-6 6"]);
   panelClose.type = "button";
-  panelClose.append(icon(["M6 6l6 6-6 6", "M13 6l6 6-6 6"]));
-  panelClose.setAttribute("aria-label", text("ui.graphClosePanel"));
-  panelClose.title = text("ui.graphClosePanel");
-  const panelOpen = element("a", "graph-panel-button");
-  panelOpen.append(icon(["M4 9V4h5", "M4 4l6.5 6.5", "M20 15v5h-5", "M20 20l-6.5-6.5"]));
-  panelOpen.setAttribute("aria-label", text("ui.graphOpenPage"));
-  panelOpen.title = text("ui.graphOpenPage");
+  const panelOpen = iconButton("a", text("ui.graphOpenPage"), ["M4 9V4h5", "M4 4l6.5 6.5", "M20 15v5h-5", "M20 20l-6.5-6.5"]);
   const panelFrame = document.createElement("iframe");
   panelFrame.className = "graph-panel-frame";
   panelBar.append(panelClose, panelOpen);
@@ -161,8 +159,9 @@ function showGraph() {
     graphPanelId = node.id;
     node.anchor.classList.add("is-selected");
     panelOpen.href = detailUrl(node.id);
-    panelFrame.title = localizedEntry(node.entry).title;
-    panel.setAttribute("aria-label", localizedEntry(node.entry).title);
+    const title = localizedEntry(node.entry).title;
+    panelFrame.title = title;
+    panel.setAttribute("aria-label", title);
     highlight(null);
   };
   // A link followed inside the panel moves the mark to the record now showing there.
@@ -200,7 +199,7 @@ function showGraph() {
   document.addEventListener("keydown", onKey);
 
   for (const edge of edges) {
-    edge.line = svgNode("path", { class: "graph-edge graph-edge--" + edge.kind });
+    edge.line = svgNode("path", { class: "graph-edge" });
     edgeLayer.append(edge.line);
   }
   const highlight = node => {
@@ -257,9 +256,10 @@ function showGraph() {
     nodeLayer.append(anchor);
 
     let start = null, moved = false;
-    anchor.addEventListener("pointerenter", () => { if (!dragging) highlight(node); });
+    // Pointing at a node also fetches the first images of its page, so the panel opens with them ready.
+    anchor.addEventListener("pointerenter", () => { if (!dragging) { highlight(node); warmEntry(node.target); } });
     anchor.addEventListener("pointerleave", () => { if (!dragging) highlight(null); });
-    anchor.addEventListener("focus", () => highlight(node));
+    anchor.addEventListener("focus", () => { highlight(node); warmEntry(node.target); });
     anchor.addEventListener("blur", () => highlight(null));
     anchor.addEventListener("pointerdown", event => {
       if (event.button) return;
@@ -307,7 +307,7 @@ function showGraph() {
   // music and clubs right. Unconnected records line up in one block instead of drifting to the edges.
   // On a narrow screen the same zones stack top to bottom.
   function seed() {
-    const narrow = width < 560;
+    const narrow = width < GRAPH_NARROW;
     const side = width / 2 - 118;
     const zones = narrow
       ? { left: [0, -height * 0.4], center: [0, -height * 0.07], right: [0, height * 0.3], alone: [0, height * 0.44] }
@@ -345,7 +345,7 @@ function showGraph() {
     }
   }
   function tick() {
-    const narrow = width < 560;
+    const narrow = width < GRAPH_NARROW;
     const spread = Math.sqrt(width * height / nodes.length);
     const charge = spread * spread * 1.5;
     for (let i = 0; i < nodes.length; i += 1) {
@@ -361,12 +361,12 @@ function showGraph() {
         b.vx += dx * force; b.vy += dy * force;
       }
     }
-    for (const { a, b, kind } of edges) {
+    for (const { a, b } of edges) {
       const dx = b.x - a.x, dy = b.y - a.y;
       const distance = Math.hypot(dx, dy) || 1;
       // Sub-activities stay close to the activity they belong to.
-      const leaf = kind === "part" && Math.min(a.radius, b.radius) < 8;
-      const rest = spread * (leaf ? 0.6 : kind === "part" ? 0.85 : 1.1);
+      const leaf = Math.min(a.radius, b.radius) < 8;
+      const rest = spread * (leaf ? 0.6 : 0.85);
       const pull = (distance - rest) / distance * 0.08 * alpha;
       a.vx += dx * pull; a.vy += dy * pull;
       b.vx -= dx * pull; b.vy -= dy * pull;
@@ -450,7 +450,7 @@ function showGraph() {
     if (!nextWidth || nextWidth === width) return;
     const first = !width;
     width = nextWidth;
-    height = width < 560 ? 980 : Math.max(520, Math.min(820, window.innerHeight - 282));
+    height = width < GRAPH_NARROW ? 980 : Math.max(520, Math.min(820, window.innerHeight - 282));
     frame.style.height = height + "px";
     svg.setAttribute("viewBox", [-width / 2, -height / 2, width, height].join(" "));
     // A new width means new zones, so the map is laid out again from its homes.

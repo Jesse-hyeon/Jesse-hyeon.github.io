@@ -1,7 +1,7 @@
 // 한국어 원문. 활동의 날짜와 순서는 entries.js에서 관리합니다.
 const korean = {
   "pageTitle": "김현우 — 포트폴리오",
-  "description": "김현우의 연구, 프로젝트, 수상 및 활동 포트폴리오",
+  "description": "AI 제품 기획, 인과분석 연구 및 기술창업 포트폴리오",
   "profile": {
     "name": "김현우",
     "bio": "AI Convergence & Entrepreneurship 및 심리학을 전공했으며, 인과추론과\n인과발견에 관심이 있습니다.",
@@ -13,17 +13,12 @@ const korean = {
     "socialsLabel": "소셜 링크"
   },
   "headings": {
-    "portfolio": "김현우 포트폴리오",
-    "experience": "활동 및 성과",
     "education": "학력",
     "military": "병역"
   },
   "ui": {
-    "about": "소개",
     "experience": "경력",
-    "journey": "Journey",
     "resume": "Resume",
-    "resumeDescription": "경력과 주요 프로젝트를 한 페이지로 정리했습니다.",
     "careerLeadership": "경력 및 리더십",
     "honorsAwards": "수상 및 성과",
     "additionalActivities": "기타 활동",
@@ -32,42 +27,20 @@ const korean = {
     "contents": "Contents",
     "metaPeriod": "Period",
     "metaRole": "Role",
-    "metaMethods": "Methods",
-    "metaDomain": "Domain",
     "metaPaper": "Paper",
     "figurePending": "이미지 준비 중",
-    "period": "진행 기간",
-    "skills": "핵심 기술",
-    "domain": "도메인",
-    "category": "분류",
-    "role": "역할",
-    "projectDetails": "프로젝트 상세",
     "downloadKo": "KO PDF",
     "downloadEn": "EN PDF",
-    "back": "목록으로 돌아가기",
     "backShort": "Back",
     "skipLink": "본문으로",
     "viewLabel": "보기 방식",
     "viewList": "목록으로 보기",
     "viewGraph": "그래프로 보기",
-    "graphTitle": "",
-    "graphHint": "",
     "graphLabel": "경험 연결 그래프",
-    "graphPart": "소속",
-    "graphFlow": "이어진 경험",
     "graphOpenPage": "전체 페이지로 열기",
-    "graphClosePanel": "닫기",
-    "graphLinks": "연결 {count}개"
-  },
-  "journey": {
-    "admission": "한동대학교 입학",
-    "exploration": "AI 프로젝트 및 창업경진대회 활동",
-    "industry": "Impactive AI 인턴십, 멋쟁이사자처럼 13기 대표",
-    "startup": "Causal X 창업, 한국데이터사이언스학회 우수논문상"
+    "graphClosePanel": "닫기"
   },
   "filters": {
-    "all": "전체",
-    "research": "연구",
     "project": "프로젝트",
     "award": "수상",
     "activity": "기타 활동",
@@ -77,19 +50,11 @@ const korean = {
     "language": "언어 선택",
     "ko": "한국어",
     "en": "영어",
-    "filters": "활동 및 성과 필터",
-    "back": "활동 및 성과로 돌아가기",
-    "empty": "등록된 경험이 없습니다.",
     "missing": "경험을 찾을 수 없습니다.",
-    "pending": "상세 내용은 추후 추가할 예정입니다.",
     "present": "현재",
     "expectedGraduation": "졸업 예정",
     "dischargeUnverified": "전역일 2.16 입대일 8.17",
-    "related": "연결된 경험",
-    "jsRequired": "내용을 보려면 브라우저에서 자바스크립트를 켜 주세요.",
-    "count": "{category} · {count}개",
-    "children": "{count}개 항목",
-    "parentDetail": "상위 활동 상세 보기"
+    "related": "연결된 경험"
   },
   "graphLabels": {
     "impactive-internship": "Impactive AI 인턴십",

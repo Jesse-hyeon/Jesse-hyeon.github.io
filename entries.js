@@ -276,6 +276,11 @@ const graphLinks = [
   // SK hynix phase 1 -> phase 2 -> the causal analysis solution -> Causal X.
   ["impactive-ai", "causal-x"],
 ];
+// Graph view only: records whose highlight reaches past direct connections. Selecting T-LAB lights the
+// whole G-STAR -> Demo Day -> RPM line its Commit work grew into; the others stay at direct links.
+const graphReach = {
+  "t-lab": ["g-star-award", "demo-day-award", "rpm-award-2025"],
+};
 // Graph view only: records drawn and filtered as "career and leadership" besides the career-category ones.
 const graphCareer = ["likelion-leadership", "t-lab", "causal-x"];
 // Graph view only: pairs listed as linked on a page but not drawn. G-STAR and RPM are parallel

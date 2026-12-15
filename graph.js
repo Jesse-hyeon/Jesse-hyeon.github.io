@@ -207,11 +207,15 @@ function showGraph() {
     // With nothing hovered, the record open in the side panel keeps its connections lit.
     const focus = node || selected;
     svg.classList.toggle("is-focused", Boolean(focus));
+    const reach = new Set(focus ? graphReach[focus.id] || [] : []);
     for (const other of nodes) {
       other.anchor.classList.toggle("is-active", other === focus);
-      other.anchor.classList.toggle("is-near", Boolean(focus) && focus.links.has(other.id));
+      other.anchor.classList.toggle("is-near", Boolean(focus) && (focus.links.has(other.id) || reach.has(other.id)));
     }
-    for (const edge of edges) edge.line.classList.toggle("is-near", Boolean(focus) && (edge.a === focus || edge.b === focus));
+    for (const edge of edges) {
+      const lit = Boolean(focus) && (edge.a === focus || edge.b === focus || (reach.has(edge.a.id) && reach.has(edge.b.id)));
+      edge.line.classList.toggle("is-near", lit);
+    }
     if (!node) { tip.hidden = true; return; }
     const record = localizedEntry(node.entry);
     tipTitle.textContent = record.title;

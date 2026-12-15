@@ -6,7 +6,8 @@ if (!Object.hasOwn(locales, language)) {
 }
 if (!Object.hasOwn(locales, language)) language = "ko";
 
-let view = params.get("view") === "graph" ? "graph" : "list";
+// The graph is the landing view; the list is reached with ?view=list.
+let view = params.get("view") === "list" ? "list" : "graph";
 // embed=1: the page is shown inside the graph view's side panel, without the site header or back link.
 const embedded = params.get("embed") === "1";
 if (embedded) document.body?.classList?.add("is-embed");
@@ -361,7 +362,7 @@ function showDetail() {
   // In the graph's side panel, tell the graph which record is showing so it can mark that node.
   if (embedded && source && window.parent !== window) window.parent.postMessage({ portfolioPanel: source.id }, "*");
   // Coming from the graph, Back returns to the graph.
-  const back = link("back-link", "", pageUrl("experience") + (params.get("from") === "graph" ? "&view=graph" : ""));
+  const back = link("back-link", "", pageUrl("experience") + (params.get("from") === "graph" ? "" : "&view=list"));
   const backIcon = element("span", "back-icon");
   backIcon.setAttribute("aria-hidden", "true");
   back.append(backIcon, text("ui.backShort"));
@@ -607,7 +608,7 @@ document.querySelectorAll("button[data-view]").forEach(button => {
     view = button.dataset.view;
     if (location.protocol !== "file:") {
       const query = new URLSearchParams(location.search);
-      if (view === "graph") query.set("view", "graph");
+      if (view === "list") query.set("view", "list");
       else query.delete("view");
       history.replaceState(null, "", location.pathname + queryString(query));
     }

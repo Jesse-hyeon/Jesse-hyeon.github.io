@@ -54,6 +54,11 @@ function matches(node, selector) {
 }
 
 function render(url, storage = new Map()) {
+  // The page opens on the graph, which the mock DOM cannot draw; tests read the list unless they ask otherwise.
+  if (!/[?&]view=/.test(url)) {
+    const [path, hash = ""] = url.split("#");
+    url = path + (path.includes("?") ? "&" : "?") + "view=list" + (hash ? "#" + hash : "");
+  }
   const location = new URL(url, "https://example.com/");
   location.replace = target => { location.redirect = target; };
   const filename = location.pathname.split("/").at(-1) || "index.html";
@@ -259,7 +264,8 @@ test("Every award opens its own detail page in both languages without arrow icon
   }
 });
 
-test("The header offers a list and graph view, and Back returns to the graph", () => {
+test("The graph is the landing view, and Back returns to the view it came from", () => {
+  assert(/params\.get\("view"\) === "list" \? "list" : "graph"/.test(read("app.js")));
   const page = render("/index.html?lang=ko");
   const buttons = page.document.querySelectorAll("button[data-view]");
   assert.deepEqual(buttons.map(button => button.dataset.view), ["list", "graph"]);
@@ -269,9 +275,9 @@ test("The header offers a list and graph view, and Back returns to the graph", (
     assert(records.some(entry => entry.id === from) && records.some(entry => entry.id === to));
   }
   const detail = render("/detail.html?id=causal-x&lang=ko&from=graph");
-  assert(detail.document.querySelector(".back-link").href.includes("view=graph"));
+  assert(!detail.document.querySelector(".back-link").href.includes("view=list"));
   const plain = render("/detail.html?id=causal-x&lang=ko&from=experience");
-  assert(!plain.document.querySelector(".back-link").href.includes("view=graph"));
+  assert(plain.document.querySelector(".back-link").href.includes("view=list"));
 });
 
 test("Graph labels are short names that fit two lines without truncation", () => {
